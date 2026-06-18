@@ -31,54 +31,86 @@ export function StickyNav({
     }
   };
 
+  const goToCategory = (cat: ToolCategory) => {
+    router.push(`/tools/${cat}`);
+    setView({ type: "tools", category: cat });
+  };
+
   return (
-    <nav className="sticky-nav">
-      <div className="container nav-inner">
-        <button
-          type="button"
-          className={`nav-link-btn${view.type === "flow" ? " nav-active" : ""}`}
-          onClick={() => {
-            router.push("/");
-            setView({ type: "flow" });
-          }}
-        >
-          💰 Money Flow
-        </button>
-        <button
-          type="button"
-          className={`nav-link-btn${view.type === "guide" ? " nav-active" : ""}`}
-          onClick={() => {
-            router.push("/");
-            setView({ type: "guide" });
-          }}
-        >
-          Money Guide
-        </button>
-        {TOOL_CATEGORIES.map((cat) => {
-          const active = view.type === "tools" && view.category === cat.key;
-          const label = CATEGORY_LABELS[cat.key] || cat.label;
-          return (
+    <nav className="sticky-nav" aria-label="Main navigation">
+      <div className="container nav-shell">
+        <div className="nav-primary-row">
+          <div className="nav-primary-tabs">
             <button
-              key={cat.key}
               type="button"
-              className={`nav-link-btn${active ? " nav-active" : ""}`}
+              className={`nav-link-btn nav-tab${view.type === "flow" ? " nav-active" : ""}`}
               onClick={() => {
-                router.push(`/tools/${cat.key}`);
-                setView({ type: "tools", category: cat.key });
+                router.push("/");
+                setView({ type: "flow" });
               }}
             >
-              AI Tools ({label})
+              💰 Money Flow
             </button>
-          );
-        })}
-        <input
-          type="search"
-          id="globalSearch"
-          placeholder="Search tools…"
-          aria-label="Search tools"
-          value={searchQuery}
-          onChange={(e) => handleSearch(e.target.value)}
-        />
+            <button
+              type="button"
+              className={`nav-link-btn nav-tab${view.type === "guide" ? " nav-active" : ""}`}
+              onClick={() => {
+                router.push("/");
+                setView({ type: "guide" });
+              }}
+            >
+              Money Guide
+            </button>
+          </div>
+
+          <label className="nav-mobile-category">
+            <span className="sr-only">AI Tools category</span>
+            <select
+              className="nav-category-select"
+              aria-label="AI Tools category"
+              value={view.type === "tools" ? view.category : ""}
+              onChange={(e) => goToCategory(e.target.value as ToolCategory)}
+            >
+              <option value="" disabled>
+                AI Tools category…
+              </option>
+              {TOOL_CATEGORIES.map((cat) => (
+                <option key={cat.key} value={cat.key}>
+                  {cat.icon} {CATEGORY_LABELS[cat.key] || cat.label}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          <input
+            type="search"
+            id="globalSearch"
+            className="nav-search"
+            placeholder="Search tools…"
+            aria-label="Search tools"
+            value={searchQuery}
+            onChange={(e) => handleSearch(e.target.value)}
+          />
+        </div>
+
+        <div className="nav-category-scroll" role="tablist" aria-label="AI Tools categories">
+          {TOOL_CATEGORIES.map((cat) => {
+            const active = view.type === "tools" && view.category === cat.key;
+            const label = CATEGORY_LABELS[cat.key] || cat.label;
+            return (
+              <button
+                key={cat.key}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                className={`nav-link-btn nav-cat-btn${active ? " nav-active" : ""}`}
+                onClick={() => goToCategory(cat.key)}
+              >
+                {cat.icon} {label}
+              </button>
+            );
+          })}
+        </div>
       </div>
     </nav>
   );
