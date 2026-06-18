@@ -1,0 +1,758 @@
+[
+  {
+    "n": "Practo Ray",
+    "p": "paid",
+    "d": "Clinic EMR appointments billing India",
+    "u": "Small clinic digitization",
+    "$": "Monthly"
+  },
+  {
+    "n": "Practo Pro",
+    "p": "freemium",
+    "d": "Doctor profile patient leads India",
+    "u": "Get new patients online",
+    "$": "Free / paid plans"
+  },
+  {
+    "n": "DocEngage",
+    "p": "paid",
+    "d": "Clinic CRM India",
+    "u": "Patient follow-up automation",
+    "$": "Paid"
+  },
+  {
+    "n": "HealthPlix",
+    "p": "paid",
+    "d": "EMR for small clinics India",
+    "u": "Digital prescriptions records",
+    "$": "Subscription"
+  },
+  {
+    "n": "Lybrate",
+    "p": "freemium",
+    "d": "Doctor consultation platform India",
+    "u": "Online consult extra income",
+    "$": "Commission"
+  },
+  {
+    "n": "Practo Consult",
+    "p": "freemium",
+    "d": "Teleconsult marketplace",
+    "u": "After-hours consult revenue",
+    "$": "Fee share"
+  },
+  {
+    "n": "Clinicea",
+    "p": "paid",
+    "d": "Clinic management cloud",
+    "u": "Appointments billing inventory",
+    "$": "Paid"
+  },
+  {
+    "n": "SimplePractice",
+    "p": "paid",
+    "d": "All-in-one practice mgmt US model",
+    "u": "Therapy/wellness clinic model",
+    "$": "Monthly"
+  },
+  {
+    "n": "Jane App",
+    "p": "paid",
+    "d": "Clinic scheduling billing",
+    "u": "Physio chiro small clinics",
+    "$": "Monthly"
+  },
+  {
+    "n": "ClinicSense",
+    "p": "paid",
+    "d": "Massage physio clinic software",
+    "u": "Appointment-based clinics",
+    "$": "Paid"
+  },
+  {
+    "n": "Kareo",
+    "p": "paid",
+    "d": "Medical billing small practices",
+    "u": "Insurance billing assist US",
+    "$": "Paid"
+  },
+  {
+    "n": "Athenahealth",
+    "p": "paid",
+    "d": "Cloud medical records",
+    "u": "Multi-provider clinic",
+    "$": "Enterprise"
+  },
+  {
+    "n": "DrChrono",
+    "p": "paid",
+    "d": "EHR iPad clinics",
+    "u": "Modern small practice EHR",
+    "$": "Monthly"
+  },
+  {
+    "n": "Epic MyChart (ref)",
+    "p": "paid",
+    "d": "Patient portal standard",
+    "u": "Learn portal best practices",
+    "$": "Enterprise"
+  },
+  {
+    "n": "OpenMRS",
+    "p": "free",
+    "d": "Open-source clinic EMR",
+    "u": "Free clinic records system",
+    "$": "Free OSS"
+  },
+  {
+    "n": "Bahmni",
+    "p": "free",
+    "d": "Open clinic system India",
+    "u": "Low-cost clinic digitization",
+    "$": "Free OSS"
+  },
+  {
+    "n": "ChatGPT",
+    "p": "freemium",
+    "d": "Patient education drafts NOT diagnosis",
+    "u": "Waiting room pamphlets",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Claude",
+    "p": "freemium",
+    "d": "Clinic policy SOP drafts",
+    "u": "Staff procedure documents",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Nabla Copilot",
+    "p": "paid",
+    "d": "AI clinical note assistant",
+    "u": "Reduce doctor documentation time",
+    "$": "Paid"
+  },
+  {
+    "n": "Suki AI",
+    "p": "paid",
+    "d": "Voice AI medical scribe",
+    "u": "Dictation to chart notes",
+    "$": "Paid"
+  },
+  {
+    "n": "Abridge",
+    "p": "paid",
+    "d": "Visit conversation to notes",
+    "u": "Auto visit summaries",
+    "$": "Paid"
+  },
+  {
+    "n": "DeepScribe",
+    "p": "paid",
+    "d": "AI medical scribe",
+    "u": "See more patients same hours",
+    "$": "Paid"
+  },
+  {
+    "n": "Doximity GPT",
+    "p": "freemium",
+    "d": "Medical AI assistant doctors",
+    "u": "Draft referral letters",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Calendly",
+    "p": "freemium",
+    "d": "Online appointment booking",
+    "u": "Self-schedule consult slots",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Acuity",
+    "p": "freemium",
+    "d": "Clinic scheduling",
+    "u": "Specialist appointment calendar",
+    "$": "Free trial"
+  },
+  {
+    "n": "Google Calendar",
+    "p": "free",
+    "d": "Free appointment calendar",
+    "u": "Basic clinic scheduling",
+    "$": "Free"
+  },
+  {
+    "n": "Weave",
+    "p": "paid",
+    "d": "Phones reminders reviews clinics",
+    "u": "Patient communication hub",
+    "$": "Paid"
+  },
+  {
+    "n": "Luma Health",
+    "p": "paid",
+    "d": "Patient engagement scheduling",
+    "u": "Reduce no-shows AI reminders",
+    "$": "Paid"
+  },
+  {
+    "n": "Relatient",
+    "p": "paid",
+    "d": "Patient scheduling engagement",
+    "u": "Digital front door clinic",
+    "$": "Paid"
+  },
+  {
+    "n": "Phreesia",
+    "p": "paid",
+    "d": "Digital intake payments",
+    "u": "Check-in kiosk revenue",
+    "$": "Paid"
+  },
+  {
+    "n": "Solutionreach",
+    "p": "paid",
+    "d": "Patient reminders recall",
+    "u": "Annual checkup recall SMS",
+    "$": "Paid"
+  },
+  {
+    "n": "RevenueWell",
+    "p": "paid",
+    "d": "Dental-style marketing clinics",
+    "u": "Patient recall campaigns",
+    "$": "Paid"
+  },
+  {
+    "n": "Twilio",
+    "p": "paid",
+    "d": "SMS appointment reminders",
+    "u": "Automated reminder texts",
+    "$": "Per message"
+  },
+  {
+    "n": "WhatsApp Business API",
+    "p": "freemium",
+    "d": "Report ready notifications India",
+    "u": "Send lab reports WhatsApp",
+    "$": "API paid"
+  },
+  {
+    "n": "Gupshup",
+    "p": "paid",
+    "d": "WhatsApp clinic bot India",
+    "u": "Book slot via chat",
+    "$": "Paid"
+  },
+  {
+    "n": "Google Business Profile",
+    "p": "free",
+    "d": "Local clinic discovery",
+    "u": "Rank clinic near me",
+    "$": "Free"
+  },
+  {
+    "n": "Semrush Local",
+    "p": "paid",
+    "d": "Local SEO clinic",
+    "u": "Organic patient leads",
+    "$": "Paid"
+  },
+  {
+    "n": "Podium",
+    "p": "paid",
+    "d": "Review requests patients",
+    "u": "Google clinic reviews",
+    "$": "Paid"
+  },
+  {
+    "n": "Birdeye Healthcare",
+    "p": "paid",
+    "d": "Healthcare reputation",
+    "u": "Multi-doctor clinic reviews",
+    "$": "Paid"
+  },
+  {
+    "n": "PatientPop",
+    "p": "paid",
+    "d": "Medical practice marketing",
+    "u": "Website SEO ads bundle",
+    "$": "Paid"
+  },
+  {
+    "n": "DoctorLogic",
+    "p": "paid",
+    "d": "Healthcare digital marketing",
+    "u": "Specialty clinic marketing",
+    "$": "Paid"
+  },
+  {
+    "n": "Meta Ads",
+    "p": "paid",
+    "d": "Local clinic awareness ads",
+    "u": "New clinic launch promos",
+    "$": "Ad spend"
+  },
+  {
+    "n": "Google Ads",
+    "p": "paid",
+    "d": "Search ads specialists",
+    "u": "Capture symptom searches ethical",
+    "$": "Ad spend"
+  },
+  {
+    "n": "Canva",
+    "p": "freemium",
+    "d": "Health camp posters",
+    "u": "Free checkup camp creatives",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Wix Healthcare",
+    "p": "freemium",
+    "d": "Clinic website templates",
+    "u": "Professional clinic web",
+    "$": "Free / paid"
+  },
+  {
+    "n": "WordPress",
+    "p": "free",
+    "d": "Clinic website CMS",
+    "u": "SEO health content blog",
+    "$": "Hosting"
+  },
+  {
+    "n": "WebMD Provider (ref)",
+    "p": "paid",
+    "d": "Directory listing model",
+    "u": "List on health directories",
+    "$": "Paid"
+  },
+  {
+    "n": "Zocdoc",
+    "p": "paid",
+    "d": "Patient booking marketplace US",
+    "u": "Fill empty appointment slots",
+    "$": "Per booking"
+  },
+  {
+    "n": "Practo Reach",
+    "p": "paid",
+    "d": "Clinic visibility India",
+    "u": "Premium listing patient leads",
+    "$": "Paid"
+  },
+  {
+    "n": "QuickBooks",
+    "p": "paid",
+    "d": "Clinic accounting",
+    "u": "Track clinic P&L",
+    "$": "Monthly"
+  },
+  {
+    "n": "Tally",
+    "p": "paid",
+    "d": "Indian clinic GST billing",
+    "u": "Compliance accounting India",
+    "$": "License"
+  },
+  {
+    "n": "Stripe",
+    "p": "paid",
+    "d": "Online consult payments",
+    "u": "Prepay video consult",
+    "$": "2.9%"
+  },
+  {
+    "n": "Razorpay",
+    "p": "paid",
+    "d": "UPI card clinic payments India",
+    "u": "Digital fee collection",
+    "$": "MDR"
+  },
+  {
+    "n": "Zoom",
+    "p": "freemium",
+    "d": "Telemedicine video calls",
+    "u": "Remote follow-up consults",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Doxy.me",
+    "p": "freemium",
+    "d": "HIPAA-style telehealth video",
+    "u": "Simple teleclinic",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Teladoc (partner ref)",
+    "p": "paid",
+    "d": "Telehealth platform model",
+    "u": "White-label telehealth",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Amwell",
+    "p": "paid",
+    "d": "Enterprise telehealth",
+    "u": "Corporate clinic tie-ups",
+    "$": "Enterprise"
+  },
+  {
+    "n": "MDLive",
+    "p": "paid",
+    "d": "Virtual care platform",
+    "u": "Extend hours virtual",
+    "$": "Partnership"
+  },
+  {
+    "n": "Notion AI",
+    "p": "freemium",
+    "d": "Clinic wiki protocols",
+    "u": "Staff onboarding docs",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Loom",
+    "p": "freemium",
+    "d": "Train reception staff",
+    "u": "Video SOP front desk",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Typeform",
+    "p": "freemium",
+    "d": "Patient intake forms",
+    "u": "Pre-visit symptom questionnaire",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Jotform HIPAA",
+    "p": "paid",
+    "d": "Secure medical forms",
+    "u": "Digital patient registration",
+    "$": "Paid"
+  },
+  {
+    "n": "Docusign",
+    "p": "paid",
+    "d": "Consent form e-sign",
+    "u": "Paperless consent",
+    "$": "Paid"
+  },
+  {
+    "n": "HubSpot CRM",
+    "p": "free",
+    "d": "Track corporate health leads",
+    "u": "B2B annual checkup clients",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Freshdesk",
+    "p": "freemium",
+    "d": "Patient query tickets",
+    "u": "Handle appointment changes",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Zendesk",
+    "p": "paid",
+    "d": "Clinic support desk",
+    "u": "Multi-branch patient support",
+    "$": "Paid"
+  },
+  {
+    "n": "Hotjar",
+    "p": "freemium",
+    "d": "Website booking UX",
+    "u": "Fix appointment form drop",
+    "$": "Free / paid"
+  },
+  {
+    "n": "GA4",
+    "p": "free",
+    "d": "Clinic website analytics",
+    "u": "Marketing ROI measure",
+    "$": "Free"
+  },
+  {
+    "n": "Zapier",
+    "p": "freemium",
+    "d": "Form to EMR automation",
+    "u": "New patient workflow",
+    "$": "Free / paid"
+  },
+  {
+    "n": "n8n",
+    "p": "free",
+    "d": "Custom clinic integrations",
+    "u": "Automate report delivery",
+    "$": "Free"
+  },
+  {
+    "n": "Power BI",
+    "p": "freemium",
+    "d": "Clinic ops dashboard",
+    "u": "Daily patient count revenue",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Looker Studio",
+    "p": "free",
+    "d": "Free clinic reports",
+    "u": "Owner weekly dashboard",
+    "$": "Free"
+  },
+  {
+    "n": "InstaHMS",
+    "p": "paid",
+    "d": "Hospital clinic ERP India",
+    "u": "Small hospital management",
+    "$": "Paid"
+  },
+  {
+    "n": "Medixcel",
+    "p": "paid",
+    "d": "Clinic hospital software India",
+    "u": "OPD IPD billing",
+    "$": "Paid"
+  },
+  {
+    "n": "eHospital",
+    "p": "paid",
+    "d": "Healthcare ERP India",
+    "u": "Polyclinic management",
+    "$": "Paid"
+  },
+  {
+    "n": "Cerner (Oracle Health)",
+    "p": "paid",
+    "d": "Enterprise EHR reference",
+    "u": "Large clinic standards",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Allscripts",
+    "p": "paid",
+    "d": "Ambulatory EHR",
+    "u": "Multi-specialty clinic",
+    "$": "Paid"
+  },
+  {
+    "n": "eClinicalWorks",
+    "p": "paid",
+    "d": "Cloud EHR small practices",
+    "u": "Affordable EHR option",
+    "$": "Monthly"
+  },
+  {
+    "n": "NextGen Office",
+    "p": "paid",
+    "d": "Small practice EHR",
+    "u": "Specialty clinic templates",
+    "$": "Paid"
+  },
+  {
+    "n": "ModMed",
+    "p": "paid",
+    "d": "Specialty-specific EHR",
+    "u": "Derm ortho niche clinics",
+    "$": "Paid"
+  },
+  {
+    "n": "RXNT",
+    "p": "paid",
+    "d": "EHR e-prescribing",
+    "u": "Prescription workflow",
+    "$": "Paid"
+  },
+  {
+    "n": "DrFirst",
+    "p": "paid",
+    "d": "E-prescribing network",
+    "u": "Digital Rx integration",
+    "$": "Paid"
+  },
+  {
+    "n": "Quest Diagnostics",
+    "p": "paid",
+    "d": "Lab integration partner",
+    "u": "Outsource lab tests margin",
+    "$": "Partnership"
+  },
+  {
+    "n": "Lal PathLabs Partner",
+    "p": "paid",
+    "d": "Lab collection center India",
+    "u": "Lab franchise income",
+    "$": "Commission"
+  },
+  {
+    "n": "Thyrocare Partner",
+    "p": "paid",
+    "d": "Diagnostic franchise India",
+    "u": "Sample collection center",
+    "$": "Commission"
+  },
+  {
+    "n": "Metropolis Partner",
+    "p": "paid",
+    "d": "Lab partner program",
+    "u": "Clinic lab tie-up revenue",
+    "$": "Commission"
+  },
+  {
+    "n": "1mg Diagnostics",
+    "p": "freemium",
+    "d": "Home sample collection India",
+    "u": "Offer lab home visit",
+    "$": "Commission"
+  },
+  {
+    "n": "PharmEasy Diagnostics",
+    "p": "freemium",
+    "d": "Lab test booking partner",
+    "u": "Diagnostic referral fee",
+    "$": "Commission"
+  },
+  {
+    "n": "Buffer",
+    "p": "freemium",
+    "d": "Health tip social posts",
+    "u": "Educational content only",
+    "$": "Free / paid"
+  },
+  {
+    "n": "CapCut",
+    "p": "free",
+    "d": "Clinic awareness Reels",
+    "u": "Health awareness videos",
+    "$": "Free"
+  },
+  {
+    "n": "Synthesia",
+    "p": "paid",
+    "d": "Multilingual patient education",
+    "u": "Post-op care avatar videos",
+    "$": "Paid"
+  },
+  {
+    "n": "ElevenLabs",
+    "p": "freemium",
+    "d": "IVR voice regional languages",
+    "u": "Phone menu local language",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Surfer SEO",
+    "p": "paid",
+    "d": "Health blog SEO",
+    "u": "Educational content traffic",
+    "$": "Paid"
+  },
+  {
+    "n": "Ahrefs",
+    "p": "paid",
+    "d": "Keyword research health",
+    "u": "Content strategy clinic site",
+    "$": "Paid"
+  },
+  {
+    "n": "Mailchimp",
+    "p": "freemium",
+    "d": "Patient newsletter wellness",
+    "u": "Seasonal health tips email",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Brand24",
+    "p": "freemium",
+    "d": "Monitor clinic mentions",
+    "u": "Online reputation alert",
+    "$": "Trial / paid"
+  },
+  {
+    "n": "Intercom",
+    "p": "paid",
+    "d": "Website chat new patients",
+    "u": "Convert visitors to bookings",
+    "$": "Paid"
+  },
+  {
+    "n": "Tidio",
+    "p": "freemium",
+    "d": "Clinic website chatbot",
+    "u": "FAQ hours services bot",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Microsoft Teams Healthcare",
+    "p": "paid",
+    "d": "Secure team comms clinic",
+    "u": "Staff coordination",
+    "$": "M365"
+  },
+  {
+    "n": "Slack",
+    "p": "freemium",
+    "d": "Clinic team chat",
+    "u": "Front desk doctor coordination",
+    "$": "Free / paid"
+  },
+  {
+    "n": "When I Work",
+    "p": "freemium",
+    "d": "Staff scheduling clinic",
+    "u": "Nurse reception rotas",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Deputy",
+    "p": "freemium",
+    "d": "Shift planning healthcare",
+    "u": "Clinic staff scheduling",
+    "$": "Paid"
+  },
+  {
+    "n": "7shifts",
+    "p": "freemium",
+    "d": "Schedule hourly staff",
+    "u": "Clinic assistant shifts",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Connecteam",
+    "p": "freemium",
+    "d": "Mobile workforce clinic",
+    "u": "Home visit nurse dispatch",
+    "$": "Free / paid"
+  },
+  {
+    "n": "FieldPulse",
+    "p": "paid",
+    "d": "Home visit scheduling",
+    "u": "Doctor home visit routing",
+    "$": "Paid"
+  },
+  {
+    "n": "ServiceTitan (ref)",
+    "p": "paid",
+    "d": "Field service model",
+    "u": "Apply to home healthcare",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Route4Me",
+    "p": "freemium",
+    "d": "Home visit route optimize",
+    "u": "Efficient nurse home rounds",
+    "$": "Free / paid"
+  },
+  {
+    "n": "OptimoRoute",
+    "p": "paid",
+    "d": "Healthcare visit routing",
+    "u": "Home care logistics",
+    "$": "Paid"
+  }
+]

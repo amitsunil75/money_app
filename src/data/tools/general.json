@@ -1,0 +1,786 @@
+[
+  {
+    "n": "ChatGPT",
+    "p": "freemium",
+    "d": "OpenAI general AI assistant",
+    "u": "Writing, coding, consulting",
+    "$": "Free / $20/mo Plus"
+  },
+  {
+    "n": "Claude",
+    "p": "freemium",
+    "d": "Anthropic AI for analysis and writing",
+    "u": "Long-form content, research",
+    "$": "Free / Pro $20/mo"
+  },
+  {
+    "n": "Gemini",
+    "p": "freemium",
+    "d": "Google multimodal AI assistant",
+    "u": "Research, images, integration",
+    "$": "Free / Advanced"
+  },
+  {
+    "n": "Perplexity",
+    "p": "freemium",
+    "d": "AI search with citations",
+    "u": "Research reports, fact-checking",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Microsoft Copilot",
+    "p": "freemium",
+    "d": "AI in Windows, Edge, Office",
+    "u": "Office productivity freelance",
+    "$": "Free / M365 Copilot"
+  },
+  {
+    "n": "Grok",
+    "p": "freemium",
+    "d": "xAI assistant on X platform",
+    "u": "Social trend research",
+    "$": "X Premium"
+  },
+  {
+    "n": "Meta AI",
+    "p": "free",
+    "d": "AI in WhatsApp, Instagram, Facebook",
+    "u": "Social content assistance",
+    "$": "Free"
+  },
+  {
+    "n": "Pi (Inflection)",
+    "p": "free",
+    "d": "Personal conversational AI",
+    "u": "Coaching, brainstorming",
+    "$": "Free"
+  },
+  {
+    "n": "Character.ai",
+    "p": "freemium",
+    "d": "Custom AI character chatbots",
+    "u": "Entertainment, engagement",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Poe",
+    "p": "freemium",
+    "d": "Access multiple AI models in one app",
+    "u": "Compare models for clients",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Cursor",
+    "p": "freemium",
+    "d": "AI code editor for developers",
+    "u": "Build apps and websites faster",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "GitHub Copilot",
+    "p": "paid",
+    "d": "AI pair programmer in IDE",
+    "u": "Freelance development",
+    "$": "$10+/mo"
+  },
+  {
+    "n": "Replit Agent",
+    "p": "freemium",
+    "d": "AI builds apps from prompts",
+    "u": "Quick MVP development",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Bolt.new",
+    "p": "freemium",
+    "d": "AI full-stack app generator",
+    "u": "Sell simple web apps",
+    "$": "Free / paid"
+  },
+  {
+    "n": "v0 (Vercel)",
+    "p": "freemium",
+    "d": "AI UI component generator",
+    "u": "Frontend design freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Lovable",
+    "p": "freemium",
+    "d": "AI full app builder",
+    "u": "Client website projects",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Windsurf",
+    "p": "freemium",
+    "d": "AI IDE for coding",
+    "u": "Development services",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Tabnine",
+    "p": "freemium",
+    "d": "AI code completion",
+    "u": "Developer productivity",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Codeium",
+    "p": "free",
+    "d": "Free AI code completion",
+    "u": "Free coding assistant",
+    "$": "Free / Teams paid"
+  },
+  {
+    "n": "Amazon CodeWhisperer",
+    "p": "free",
+    "d": "AWS AI coding assistant",
+    "u": "Cloud development",
+    "$": "Free for individuals"
+  },
+  {
+    "n": "Notion AI",
+    "p": "freemium",
+    "d": "AI writing inside Notion workspace",
+    "u": "Docs, SOPs, client wikis",
+    "$": "Add-on $10/mo"
+  },
+  {
+    "n": "Otter.ai",
+    "p": "freemium",
+    "d": "AI meeting transcription",
+    "u": "Meeting notes service",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Fireflies.ai",
+    "p": "freemium",
+    "d": "Meeting recorder and summarizer",
+    "u": "Sales call analysis",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Granola",
+    "p": "freemium",
+    "d": "AI meeting notes without bot",
+    "u": "Consultant note-taking",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Krisp",
+    "p": "freemium",
+    "d": "AI noise cancellation for calls",
+    "u": "Better client calls",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Grammarly",
+    "p": "freemium",
+    "d": "AI writing and grammar checker",
+    "u": "Proofreading service",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "QuillBot",
+    "p": "freemium",
+    "d": "AI paraphrasing and summarizing",
+    "u": "Content rewriting",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Wordtune",
+    "p": "freemium",
+    "d": "AI sentence rewriting",
+    "u": "Copy improvement",
+    "$": "Free / paid"
+  },
+  {
+    "n": "DeepL",
+    "p": "freemium",
+    "d": "AI translation superior quality",
+    "u": "Translation freelance",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Google Translate",
+    "p": "free",
+    "d": "Free AI translation",
+    "u": "Basic translation gigs",
+    "$": "Free"
+  },
+  {
+    "n": "ElevenLabs",
+    "p": "freemium",
+    "d": "AI voice synthesis and cloning",
+    "u": "Voiceover, audiobooks",
+    "$": "Free / $5+"
+  },
+  {
+    "n": "Murf.ai",
+    "p": "freemium",
+    "d": "AI voice studio",
+    "u": "Commercial voiceovers",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Descript",
+    "p": "freemium",
+    "d": "Audio/video AI editing",
+    "u": "Podcast production",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Adobe Podcast",
+    "p": "free",
+    "d": "AI audio enhancement free",
+    "u": "Podcast cleanup service",
+    "$": "Free"
+  },
+  {
+    "n": "Auphonic",
+    "p": "freemium",
+    "d": "Auto audio post-production",
+    "u": "Podcast mastering",
+    "$": "Free hrs / paid"
+  },
+  {
+    "n": "Suno",
+    "p": "freemium",
+    "d": "AI music generation from text",
+    "u": "Custom music for videos",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Udio",
+    "p": "freemium",
+    "d": "AI music and song creation",
+    "u": "Background music creation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Mubert",
+    "p": "freemium",
+    "d": "AI royalty-free music",
+    "u": "Stock music for content",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Soundraw",
+    "p": "paid",
+    "d": "AI customizable music generator",
+    "u": "Custom tracks for clients",
+    "$": "Subscription"
+  },
+  {
+    "n": "Whisper (OpenAI)",
+    "p": "free",
+    "d": "Open-source speech-to-text",
+    "u": "Free transcription service",
+    "$": "Free"
+  },
+  {
+    "n": "Rev AI",
+    "p": "freemium",
+    "d": "AI transcription API",
+    "u": "Caption/transcript business",
+    "$": "Per minute"
+  },
+  {
+    "n": "Trint",
+    "p": "paid",
+    "d": "AI transcription for media",
+    "u": "Journalist transcription",
+    "$": "Paid"
+  },
+  {
+    "n": "Tome",
+    "p": "freemium",
+    "d": "AI presentation generator",
+    "u": "Pitch deck service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Gamma",
+    "p": "freemium",
+    "d": "AI slides and documents",
+    "u": "Presentation freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Beautiful.ai",
+    "p": "freemium",
+    "d": "Smart slide design AI",
+    "u": "Corporate presentations",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "SlidesAI",
+    "p": "freemium",
+    "d": "Text to Google Slides",
+    "u": "Quick deck creation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Canva",
+    "p": "freemium",
+    "d": "All-in-one design with Magic Studio",
+    "u": "Design freelance",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Figma",
+    "p": "freemium",
+    "d": "Collaborative design tool + AI",
+    "u": "UI/UX freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Miro",
+    "p": "freemium",
+    "d": "AI whiteboard and brainstorming",
+    "u": "Workshop facilitation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "FigJam AI",
+    "p": "freemium",
+    "d": "AI brainstorming in Figma",
+    "u": "Ideation sessions",
+    "$": "Figma plans"
+  },
+  {
+    "n": "Mem.ai",
+    "p": "freemium",
+    "d": "AI personal knowledge management",
+    "u": "Knowledge base consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Reflect",
+    "p": "paid",
+    "d": "AI networked note-taking",
+    "u": "Productivity coaching",
+    "$": "Paid"
+  },
+  {
+    "n": "Taskade",
+    "p": "freemium",
+    "d": "AI project management",
+    "u": "Team workflow setup",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Motion",
+    "p": "paid",
+    "d": "AI calendar and task scheduling",
+    "u": "Productivity consulting",
+    "$": "Paid"
+  },
+  {
+    "n": "Reclaim.ai",
+    "p": "freemium",
+    "d": "AI calendar optimization",
+    "u": "Time management service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Clockwise",
+    "p": "freemium",
+    "d": "AI focus time scheduling",
+    "u": "Team calendar optimization",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Zapier AI",
+    "p": "freemium",
+    "d": "AI-powered workflow automation",
+    "u": "Automation consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Bardeen",
+    "p": "freemium",
+    "d": "Browser AI automation",
+    "u": "Scrape and automate tasks",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Browse AI",
+    "p": "freemium",
+    "d": "No-code web scraping",
+    "u": "Data collection service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Apify",
+    "p": "freemium",
+    "d": "Web scraping and automation platform",
+    "u": "Data extraction business",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Phantombuster",
+    "p": "freemium",
+    "d": "Social data extraction automation",
+    "u": "Lead generation service",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Hex",
+    "p": "freemium",
+    "d": "AI data notebook for analytics",
+    "u": "Data analysis freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Julius AI",
+    "p": "freemium",
+    "d": "AI data analysis chat",
+    "u": "Excel/data consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "ChatGPT Code Interpreter",
+    "p": "freemium",
+    "d": "Analyze files and data in chat",
+    "u": "Quick data reports",
+    "$": "Plus subscription"
+  },
+  {
+    "n": "Tableau AI",
+    "p": "paid",
+    "d": "AI analytics and visualization",
+    "u": "Business intelligence consulting",
+    "$": "Paid"
+  },
+  {
+    "n": "Power BI Copilot",
+    "p": "paid",
+    "d": "AI in Microsoft analytics",
+    "u": "Dashboard creation service",
+    "$": "M365"
+  },
+  {
+    "n": "Rows",
+    "p": "freemium",
+    "d": "AI spreadsheet with integrations",
+    "u": "Spreadsheet automation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Airtable AI",
+    "p": "freemium",
+    "d": "AI in database/spreadsheet hybrid",
+    "u": "CRM and ops setup",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Coda AI",
+    "p": "freemium",
+    "d": "AI docs with app building",
+    "u": "Client portal creation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Mem0",
+    "p": "freemium",
+    "d": "AI memory layer for apps",
+    "u": "Build AI products",
+    "$": "Open source / paid"
+  },
+  {
+    "n": "LangChain",
+    "p": "free",
+    "d": "Framework for building AI apps",
+    "u": "AI developer freelance",
+    "$": "Free OSS"
+  },
+  {
+    "n": "LlamaIndex",
+    "p": "free",
+    "d": "Data framework for LLM apps",
+    "u": "RAG consulting services",
+    "$": "Free OSS"
+  },
+  {
+    "n": "Hugging Face",
+    "p": "freemium",
+    "d": "Open AI model hub and tools",
+    "u": "Deploy custom AI models",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Replicate",
+    "p": "freemium",
+    "d": "Run AI models via API",
+    "u": "AI API integration service",
+    "$": "Pay per use"
+  },
+  {
+    "n": "Together AI",
+    "p": "freemium",
+    "d": "Open model inference API",
+    "u": "Cheap AI backend",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Groq",
+    "p": "freemium",
+    "d": "Ultra-fast free LLM inference",
+    "u": "Free AI app development",
+    "$": "Free tier generous"
+  },
+  {
+    "n": "OpenRouter",
+    "p": "freemium",
+    "d": "Access all LLMs via one API",
+    "u": "Multi-model AI products",
+    "$": "Pay per use"
+  },
+  {
+    "n": "Anthropic API",
+    "p": "paid",
+    "d": "Claude API for developers",
+    "u": "Build AI SaaS products",
+    "$": "Pay per token"
+  },
+  {
+    "n": "OpenAI API",
+    "p": "paid",
+    "d": "GPT API for applications",
+    "u": "Custom AI tool building",
+    "$": "Pay per token"
+  },
+  {
+    "n": "Google AI Studio",
+    "p": "free",
+    "d": "Free Gemini API access",
+    "u": "Free AI prototyping",
+    "$": "Free tier generous"
+  },
+  {
+    "n": "Midjourney",
+    "p": "paid",
+    "d": "AI image generation",
+    "u": "Art and design commissions",
+    "$": "$10+/mo"
+  },
+  {
+    "n": "Leonardo AI",
+    "p": "freemium",
+    "d": "Game art and image AI",
+    "u": "Illustration freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Ideogram",
+    "p": "freemium",
+    "d": "Text-accurate AI images",
+    "u": "Poster and graphic design",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Adobe Firefly",
+    "p": "freemium",
+    "d": "Commercial-safe AI images",
+    "u": "Client-safe creative work",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Stable Diffusion WebUI",
+    "p": "free",
+    "d": "Local AI image generation",
+    "u": "Unlimited free images",
+    "$": "Free self-hosted"
+  },
+  {
+    "n": "ComfyUI",
+    "p": "free",
+    "d": "Node-based AI image workflow",
+    "u": "Advanced image pipelines",
+    "$": "Free"
+  },
+  {
+    "n": "Civitai",
+    "p": "free",
+    "d": "AI model and LoRA community",
+    "u": "Custom model training",
+    "$": "Free"
+  },
+  {
+    "n": "Runway",
+    "p": "freemium",
+    "d": "Creative AI suite",
+    "u": "Creative agency work",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Synthesia",
+    "p": "paid",
+    "d": "AI avatar video platform",
+    "u": "Training video business",
+    "$": "Paid"
+  },
+  {
+    "n": "HeyGen",
+    "p": "freemium",
+    "d": "AI video avatars",
+    "u": "Marketing video service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Descript",
+    "p": "freemium",
+    "d": "AI audio/video editing",
+    "u": "Content production",
+    "$": "Free / paid"
+  },
+  {
+    "n": "NotebookLM",
+    "p": "free",
+    "d": "Google AI research notebook",
+    "u": "Research summaries, podcasts",
+    "$": "Free"
+  },
+  {
+    "n": "Consensus",
+    "p": "freemium",
+    "d": "AI academic paper search",
+    "u": "Research-based content",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Elicit",
+    "p": "freemium",
+    "d": "AI research assistant",
+    "u": "Literature review service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Semantic Scholar",
+    "p": "free",
+    "d": "AI-powered academic search",
+    "u": "Academic research",
+    "$": "Free"
+  },
+  {
+    "n": "Wolfram Alpha",
+    "p": "freemium",
+    "d": "Computational knowledge engine",
+    "u": "Data and math consulting",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Harvey AI",
+    "p": "paid",
+    "d": "AI for legal professionals",
+    "u": "Legal tech consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Casetext CoCounsel",
+    "p": "paid",
+    "d": "AI legal research",
+    "u": "Legal research freelance",
+    "$": "Paid"
+  },
+  {
+    "n": "Intercom Fin",
+    "p": "paid",
+    "d": "AI customer service agent",
+    "u": "Support bot setup",
+    "$": "Paid"
+  },
+  {
+    "n": "Zendesk AI",
+    "p": "paid",
+    "d": "AI customer support automation",
+    "u": "Helpdesk consulting",
+    "$": "Paid"
+  },
+  {
+    "n": "Freshdesk Freddy",
+    "p": "freemium",
+    "d": "AI support bot",
+    "u": "Small business support setup",
+    "$": "Free / paid"
+  },
+  {
+    "n": "CustomGPT",
+    "p": "paid",
+    "d": "Build custom ChatGPT for business",
+    "u": "Sell AI chatbots to clients",
+    "$": "Paid"
+  },
+  {
+    "n": "Chatbase",
+    "p": "freemium",
+    "d": "Custom AI chatbot from docs",
+    "u": "Website chatbot service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Botpress",
+    "p": "freemium",
+    "d": "Open-source chatbot builder",
+    "u": "Custom bot development",
+    "$": "Free / cloud paid"
+  },
+  {
+    "n": "Voiceflow",
+    "p": "freemium",
+    "d": "AI voice and chat agent builder",
+    "u": "Voice assistant products",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Dify",
+    "p": "free",
+    "d": "Open-source LLM app builder",
+    "u": "Build AI apps for clients",
+    "$": "Free self-host"
+  },
+  {
+    "n": "Flowise",
+    "p": "free",
+    "d": "Open-source LangChain UI builder",
+    "u": "AI workflow products",
+    "$": "Free"
+  },
+  {
+    "n": "n8n AI",
+    "p": "free",
+    "d": "Self-hosted AI workflow automation",
+    "u": "Unlimited AI automations",
+    "$": "Free self-host"
+  },
+  {
+    "n": "Make AI",
+    "p": "freemium",
+    "d": "AI-enhanced visual automations",
+    "u": "Business process automation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "AutoGPT",
+    "p": "free",
+    "d": "Autonomous AI agent framework",
+    "u": "Experimental AI agents",
+    "$": "Free OSS"
+  },
+  {
+    "n": "CrewAI",
+    "p": "free",
+    "d": "Multi-agent AI orchestration",
+    "u": "Build agent teams for clients",
+    "$": "Free OSS"
+  },
+  {
+    "n": "LangGraph",
+    "p": "free",
+    "d": "Stateful AI agent framework",
+    "u": "Complex AI product dev",
+    "$": "Free OSS"
+  }
+]

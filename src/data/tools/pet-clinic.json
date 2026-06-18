@@ -1,0 +1,723 @@
+[
+  {
+    "n": "eVetPractice",
+    "p": "paid",
+    "d": "Vet practice management software",
+    "u": "Pet clinic appointments + records",
+    "$": "Monthly"
+  },
+  {
+    "n": "Provet Cloud",
+    "p": "paid",
+    "d": "Cloud vet PMS global",
+    "u": "Multi-vet clinic ops",
+    "$": "Subscription"
+  },
+  {
+    "n": "Digitail",
+    "p": "paid",
+    "d": "Vet clinic AI assistant notes",
+    "u": "Auto SOAP notes for vets",
+    "$": "Paid"
+  },
+  {
+    "n": "Vetspire",
+    "p": "paid",
+    "d": "AI-powered vet practice platform",
+    "u": "Modern pet clinic software",
+    "$": "Paid"
+  },
+  {
+    "n": "Hippo Manager",
+    "p": "paid",
+    "d": "Vet scheduling and billing",
+    "u": "Small animal clinic billing",
+    "$": "Paid"
+  },
+  {
+    "n": "Shepherd Vet",
+    "p": "paid",
+    "d": "Vet software with AI scribe",
+    "u": "Reduce vet admin time",
+    "$": "Paid"
+  },
+  {
+    "n": "PetDesk",
+    "p": "freemium",
+    "d": "Pet owner app reminders",
+    "u": "Reduce no-shows pet clinic",
+    "$": "Free / paid"
+  },
+  {
+    "n": "AllyDVM",
+    "p": "paid",
+    "d": "Vet client communication",
+    "u": "Pet clinic marketing automation",
+    "$": "Paid"
+  },
+  {
+    "n": "Weave",
+    "p": "paid",
+    "d": "Phone + text for vet clinics",
+    "u": "Pet clinic patient comms",
+    "$": "Paid"
+  },
+  {
+    "n": "Vet2Pet",
+    "p": "paid",
+    "d": "Mobile app for vet clients",
+    "u": "Branded pet clinic app",
+    "$": "Paid"
+  },
+  {
+    "n": "PetExec",
+    "p": "paid",
+    "d": "Boarding daycare grooming software",
+    "u": "Pet service business billing",
+    "$": "Paid"
+  },
+  {
+    "n": "Gingr",
+    "p": "paid",
+    "d": "Pet business management",
+    "u": "Grooming + boarding ops",
+    "$": "Paid"
+  },
+  {
+    "n": "Daysmart Pet",
+    "p": "paid",
+    "d": "Pet grooming scheduling",
+    "u": "Salon-style pet grooming",
+    "$": "Paid"
+  },
+  {
+    "n": "MoeGo",
+    "p": "freemium",
+    "d": "Pet grooming booking app",
+    "u": "Mobile groomer scheduling",
+    "$": "Free / paid"
+  },
+  {
+    "n": "ChatGPT",
+    "p": "freemium",
+    "d": "Pet care tips content, FAQ replies",
+    "u": "Clinic social education posts",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Canva",
+    "p": "freemium",
+    "d": "Vaccination reminder posters",
+    "u": "Pet clinic promo creatives",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Google Business Profile",
+    "p": "free",
+    "d": "Local pet clinic discovery",
+    "u": "Rank vet near me",
+    "$": "Free"
+  },
+  {
+    "n": "Semrush Local",
+    "p": "paid",
+    "d": "Local SEO pet clinic",
+    "u": "Get pet owner Google leads",
+    "$": "Paid"
+  },
+  {
+    "n": "Podium",
+    "p": "paid",
+    "d": "Review requests pet owners",
+    "u": "5-star vet clinic reviews",
+    "$": "Paid"
+  },
+  {
+    "n": "Birdeye",
+    "p": "paid",
+    "d": "Reputation vet practices",
+    "u": "Manage clinic reviews",
+    "$": "Paid"
+  },
+  {
+    "n": "Meta Ads",
+    "p": "paid",
+    "d": "Local pet service ads",
+    "u": "Drive vaccination appointments",
+    "$": "Ad spend"
+  },
+  {
+    "n": "CapCut",
+    "p": "free",
+    "d": "Pet care Reels",
+    "u": "Clinic Instagram pet tips",
+    "$": "Free"
+  },
+  {
+    "n": "ManyChat",
+    "p": "freemium",
+    "d": "WhatsApp appointment bot",
+    "u": "Book vet slot via WhatsApp",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Calendly",
+    "p": "freemium",
+    "d": "Online booking slots",
+    "u": "Self-book vet consultations",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Acuity Scheduling",
+    "p": "freemium",
+    "d": "Appointment scheduling",
+    "u": "Grooming appointment booking",
+    "$": "Free trial"
+  },
+  {
+    "n": "Square Appointments",
+    "p": "freemium",
+    "d": "Booking + payments pets",
+    "u": "Grooming deposit collection",
+    "$": "Free / fees"
+  },
+  {
+    "n": "Stripe",
+    "p": "paid",
+    "d": "Online payment vet services",
+    "u": "Prepay surgery deposits",
+    "$": "2.9% fee"
+  },
+  {
+    "n": "Razorpay",
+    "p": "paid",
+    "d": "UPI India pet clinic",
+    "u": "Collect vet fees digital",
+    "$": "MDR"
+  },
+  {
+    "n": "Vyapar",
+    "p": "freemium",
+    "d": "Billing pet shop products India",
+    "u": "Pet shop retail billing",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Zoho Inventory",
+    "p": "freemium",
+    "d": "Pet food stock tracking",
+    "u": "Clinic retail product inventory",
+    "$": "Free / paid"
+  },
+  {
+    "n": "IDEXX VetLab",
+    "p": "paid",
+    "d": "Lab diagnostics integration",
+    "u": "In-house pet lab workflow",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Antech Diagnostics",
+    "p": "paid",
+    "d": "Reference lab results AI",
+    "u": "Outsource pet lab tests",
+    "$": "Per test"
+  },
+  {
+    "n": "Sound AI Vet (ref)",
+    "p": "paid",
+    "d": "AI radiology assist vets",
+    "u": "Faster x-ray reads upsell",
+    "$": "Enterprise"
+  },
+  {
+    "n": "SignalPET",
+    "p": "paid",
+    "d": "AI radiograph screening dogs/cats",
+    "u": "Add AI x-ray service fee",
+    "$": "Per study"
+  },
+  {
+    "n": "Vetology AI",
+    "p": "paid",
+    "d": "Teleradiology AI for vets",
+    "u": "Remote radiology reports",
+    "$": "Paid"
+  },
+  {
+    "n": "Claude",
+    "p": "freemium",
+    "d": "Client handout drafts",
+    "u": "Post-op care instruction sheets",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Notion AI",
+    "p": "freemium",
+    "d": "Clinic SOPs protocols",
+    "u": "Staff training wiki",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Loom",
+    "p": "freemium",
+    "d": "Train staff on procedures",
+    "u": "Video SOP for vet techs",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Mailchimp",
+    "p": "freemium",
+    "d": "Vaccine reminder emails",
+    "u": "Annual shot reminder campaigns",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Twilio",
+    "p": "paid",
+    "d": "SMS appointment reminders",
+    "u": "Reduce missed vet visits",
+    "$": "Per SMS"
+  },
+  {
+    "n": "SimpleTexting",
+    "p": "paid",
+    "d": "Bulk SMS pet owners",
+    "u": "Clinic broadcast messages",
+    "$": "Monthly"
+  },
+  {
+    "n": "Chewy Affiliate",
+    "p": "free",
+    "d": "Pet product affiliate program",
+    "u": "Recommend products earn commission",
+    "$": "Commission"
+  },
+  {
+    "n": "Amazon Pet Affiliate",
+    "p": "free",
+    "d": "Pet supplies affiliate",
+    "u": "Blog/website pet product income",
+    "$": "Commission"
+  },
+  {
+    "n": "Petco Partners",
+    "p": "free",
+    "d": "Retail affiliate",
+    "u": "Refer pet owners to supplies",
+    "$": "Commission"
+  },
+  {
+    "n": "Trupanion",
+    "p": "free",
+    "d": "Pet insurance affiliate",
+    "u": "Refer insurance earn fee",
+    "$": "Referral"
+  },
+  {
+    "n": "Pumpkin Pet Insurance",
+    "p": "free",
+    "d": "Insurance referral program",
+    "u": "Clinic insurance referrals",
+    "$": "Referral"
+  },
+  {
+    "n": "Figo Pet Insurance",
+    "p": "free",
+    "d": "Affiliate for vet clinics",
+    "u": "Partner revenue stream",
+    "$": "Referral"
+  },
+  {
+    "n": "Whistle",
+    "p": "paid",
+    "d": "Pet GPS health tracker",
+    "u": "Sell trackers at clinic",
+    "$": "Hardware margin"
+  },
+  {
+    "n": "Fi Collar",
+    "p": "paid",
+    "d": "Smart dog collar affiliate",
+    "u": "Recommend to pet owners",
+    "$": "Affiliate"
+  },
+  {
+    "n": "FitBark",
+    "p": "paid",
+    "d": "Pet activity monitor",
+    "u": "Wellness upsell clinic",
+    "$": "Affiliate"
+  },
+  {
+    "n": "TeleVet",
+    "p": "paid",
+    "d": "Telemedicine platform vets",
+    "u": "Online consult extra revenue",
+    "$": "Subscription"
+  },
+  {
+    "n": "AirVet",
+    "p": "paid",
+    "d": "24/7 vet telehealth",
+    "u": "After-hours consult income",
+    "$": "Per consult"
+  },
+  {
+    "n": "Vetster",
+    "p": "freemium",
+    "d": "Marketplace vet telehealth",
+    "u": "Side income online consults",
+    "$": "Platform fee"
+  },
+  {
+    "n": "Pawp",
+    "p": "paid",
+    "d": "Pet telehealth membership",
+    "u": "Partner clinic referrals",
+    "$": "Referral"
+  },
+  {
+    "n": "Photoroom",
+    "p": "freemium",
+    "d": "Pet product photos clinic shop",
+    "u": "Catalog pet food online",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Shopify",
+    "p": "freemium",
+    "d": "Pet clinic online store",
+    "u": "Sell food meds accessories",
+    "$": "Monthly"
+  },
+  {
+    "n": "WooCommerce",
+    "p": "free",
+    "d": "WordPress pet shop",
+    "u": "Clinic e-commerce site",
+    "$": "Hosting"
+  },
+  {
+    "n": "Buffer",
+    "p": "freemium",
+    "d": "Schedule pet tips social",
+    "u": "Build clinic following",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Hootsuite",
+    "p": "freemium",
+    "d": "Multi-account pet clinic",
+    "u": "Manage all social channels",
+    "$": "Paid"
+  },
+  {
+    "n": "Jasper",
+    "p": "paid",
+    "d": "Pet blog content",
+    "u": "SEO pet care articles",
+    "$": "Paid"
+  },
+  {
+    "n": "Surfer SEO",
+    "p": "paid",
+    "d": "Rank pet care keywords",
+    "u": "Clinic website organic leads",
+    "$": "Paid"
+  },
+  {
+    "n": "Ahrefs",
+    "p": "paid",
+    "d": "Keyword research pet niche",
+    "u": "Content strategy clinic blog",
+    "$": "Paid"
+  },
+  {
+    "n": "WordPress",
+    "p": "free",
+    "d": "Pet clinic website CMS",
+    "u": "Local vet web presence",
+    "$": "Free / hosting"
+  },
+  {
+    "n": "Wix",
+    "p": "freemium",
+    "d": "Quick vet website builder",
+    "u": "Launch clinic site fast",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Squarespace",
+    "p": "paid",
+    "d": "Professional clinic website",
+    "u": "Premium pet hospital site",
+    "$": "Monthly"
+  },
+  {
+    "n": "HubSpot CRM",
+    "p": "free",
+    "d": "Track pet owner leads",
+    "u": "New client follow-up",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Zoho CRM",
+    "p": "freemium",
+    "d": "Pet owner pipeline",
+    "u": "Corporate pet care B2B",
+    "$": "Free / paid"
+  },
+  {
+    "n": "QuickBooks",
+    "p": "paid",
+    "d": "Clinic accounting",
+    "u": "Track vet practice P&L",
+    "$": "Monthly"
+  },
+  {
+    "n": "Xero",
+    "p": "paid",
+    "d": "Cloud accounting clinic",
+    "u": "Vet practice books",
+    "$": "Monthly"
+  },
+  {
+    "n": "Tally",
+    "p": "paid",
+    "d": "Indian clinic billing GST",
+    "u": "Pet clinic India accounts",
+    "$": "License"
+  },
+  {
+    "n": "Freshdesk",
+    "p": "freemium",
+    "d": "Support ticket pet queries",
+    "u": "Handle owner questions",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Zendesk",
+    "p": "paid",
+    "d": "Clinic helpdesk",
+    "u": "Multi-branch pet hospital support",
+    "$": "Paid"
+  },
+  {
+    "n": "Intercom",
+    "p": "paid",
+    "d": "Website chat pet owners",
+    "u": "Live chat new clients",
+    "$": "Paid"
+  },
+  {
+    "n": "Tidio",
+    "p": "freemium",
+    "d": "Chatbot clinic website",
+    "u": "FAQ bot vaccinations hours",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Google Ads",
+    "p": "paid",
+    "d": "Search ads vet clinic",
+    "u": "Pay per click new patients",
+    "$": "Ad spend"
+  },
+  {
+    "n": "GA4",
+    "p": "free",
+    "d": "Website traffic analytics",
+    "u": "Measure clinic marketing",
+    "$": "Free"
+  },
+  {
+    "n": "Hotjar",
+    "p": "freemium",
+    "d": "Website behavior pet owners",
+    "u": "Improve booking page",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Zapier",
+    "p": "freemium",
+    "d": "Connect booking to CRM",
+    "u": "Automate new patient workflow",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Make.com",
+    "p": "freemium",
+    "d": "Clinic automation flows",
+    "u": "Reminder + invoice auto",
+    "$": "Free / paid"
+  },
+  {
+    "n": "n8n",
+    "p": "free",
+    "d": "Self-host clinic workflows",
+    "u": "Custom vet integrations",
+    "$": "Free"
+  },
+  {
+    "n": "Docusign",
+    "p": "paid",
+    "d": "Digital consent forms",
+    "u": "Surgery consent e-sign",
+    "$": "Paid"
+  },
+  {
+    "n": "HelloSign",
+    "p": "freemium",
+    "d": "E-sign clinic forms",
+    "u": "Paperless intake forms",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Typeform",
+    "p": "freemium",
+    "d": "Pet intake questionnaires",
+    "u": "Pre-visit symptom form",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Jotform",
+    "p": "freemium",
+    "d": "Custom vet forms",
+    "u": "New patient registration",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Airtable AI",
+    "p": "freemium",
+    "d": "Inventory + patient tracker",
+    "u": "Small clinic lightweight CRM",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Google Sheets Gemini",
+    "p": "free",
+    "d": "Vaccine due list AI",
+    "u": "Free reminder spreadsheet",
+    "$": "Free"
+  },
+  {
+    "n": "Microsoft Copilot",
+    "p": "freemium",
+    "d": "Draft clinic newsletters",
+    "u": "Monthly pet owner update",
+    "$": "M365"
+  },
+  {
+    "n": "ElevenLabs",
+    "p": "freemium",
+    "d": "Voiceover pet care videos",
+    "u": "Multilingual clinic promos",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Synthesia",
+    "p": "paid",
+    "d": "Avatar explain procedures",
+    "u": "Pre-surgery info videos",
+    "$": "Paid"
+  },
+  {
+    "n": "Descript",
+    "p": "freemium",
+    "d": "Edit pet education videos",
+    "u": "YouTube clinic channel",
+    "$": "Free / paid"
+  },
+  {
+    "n": "OpusClip",
+    "p": "freemium",
+    "d": "Clip long vet talks Shorts",
+    "u": "Social pet health tips",
+    "$": "Free credits"
+  },
+  {
+    "n": "Brand24",
+    "p": "freemium",
+    "d": "Monitor clinic mentions",
+    "u": "Track online reputation",
+    "$": "Trial / paid"
+  },
+  {
+    "n": "Yelp for Business",
+    "p": "freemium",
+    "d": "Pet service listings",
+    "u": "Local discovery grooming",
+    "$": "Free / ads"
+  },
+  {
+    "n": "Rover",
+    "p": "freemium",
+    "d": "Pet sitting marketplace",
+    "u": "Refer clients earn side",
+    "$": "Platform fee"
+  },
+  {
+    "n": "Wag",
+    "p": "freemium",
+    "d": "Dog walking platform",
+    "u": "Staff side gig walks",
+    "$": "Platform fee"
+  },
+  {
+    "n": "PetBacker",
+    "p": "freemium",
+    "d": "Asia pet sitting marketplace",
+    "u": "India pet boarding leads",
+    "$": "Commission"
+  },
+  {
+    "n": "Petofy",
+    "p": "freemium",
+    "d": "Pet services India marketplace",
+    "u": "List clinic services online",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Supertails",
+    "p": "paid",
+    "d": "Pet e-com India partner",
+    "u": "Refer to online pet store",
+    "$": "Partnership"
+  },
+  {
+    "n": "Heads Up For Tails",
+    "p": "paid",
+    "d": "Premium pet retail India",
+    "u": "Clinic retail premium products",
+    "$": "Wholesale"
+  },
+  {
+    "n": "PetKonnect",
+    "p": "freemium",
+    "d": "Pet services booking India",
+    "u": "Extra booking channel",
+    "$": "Commission"
+  },
+  {
+    "n": "Vetic",
+    "p": "paid",
+    "d": "Pet clinic chain tech India",
+    "u": "Model modern pet hospitals",
+    "$": "N/A"
+  },
+  {
+    "n": "DCC Pets",
+    "p": "paid",
+    "d": "Pet hospital software India",
+    "u": "Local clinic digitization",
+    "$": "Paid"
+  },
+  {
+    "n": "InstaHMS Vet",
+    "p": "paid",
+    "d": "Hospital mgmt vet module",
+    "u": "Large pet hospital ERP",
+    "$": "Enterprise"
+  }
+]

@@ -1,0 +1,779 @@
+[
+  {
+    "n": "Perfect Corp YouCam",
+    "p": "freemium",
+    "d": "AR makeup try-on, skin analysis app",
+    "u": "Beauty influencer content, salon demos",
+    "$": "Free app / SDK paid"
+  },
+  {
+    "n": "ModiFace (L'Oréal)",
+    "p": "paid",
+    "d": "AR virtual makeup and hair try-on",
+    "u": "Beauty brand AR consulting",
+    "$": "Enterprise SDK"
+  },
+  {
+    "n": "Haut.AI",
+    "p": "paid",
+    "d": "AI skin analysis from selfies",
+    "u": "Skincare consultation service",
+    "$": "B2B SaaS"
+  },
+  {
+    "n": "SkinVision",
+    "p": "freemium",
+    "d": "AI mole and skin spot checker",
+    "u": "Skin health awareness content",
+    "$": "Free scan / premium"
+  },
+  {
+    "n": "Revieve",
+    "p": "paid",
+    "d": "AI beauty advisor for brands",
+    "u": "E-commerce beauty integration",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Tangent AI",
+    "p": "paid",
+    "d": "Personalized skincare recommendation AI",
+    "u": "Skincare quiz funnel business",
+    "$": "B2B"
+  },
+  {
+    "n": "Proven Skincare",
+    "p": "paid",
+    "d": "AI-custom skincare formulations",
+    "u": "Affiliate skincare sales",
+    "$": "Product purchase"
+  },
+  {
+    "n": "Function of Beauty AI",
+    "p": "paid",
+    "d": "Custom haircare formula algorithm",
+    "u": "Personalized beauty affiliate",
+    "$": "Product purchase"
+  },
+  {
+    "n": "Curology",
+    "p": "paid",
+    "d": "AI-assisted dermatology skincare",
+    "u": "Telehealth skincare affiliate",
+    "$": "Subscription"
+  },
+  {
+    "n": "HiMirror",
+    "p": "paid",
+    "d": "Smart mirror with AI skin analysis",
+    "u": "Salon tech consulting",
+    "$": "Hardware + app"
+  },
+  {
+    "n": "Olay Skin Advisor",
+    "p": "free",
+    "d": "AI skin age and concern analysis",
+    "u": "Skincare content creation",
+    "$": "Free"
+  },
+  {
+    "n": "Neutrogena Skin360",
+    "p": "freemium",
+    "d": "3D skin scanning and tracking",
+    "u": "Skincare review videos",
+    "$": "Free app / device"
+  },
+  {
+    "n": "Lumini AI Mirror",
+    "p": "paid",
+    "d": "K-beauty AI skin diagnosis",
+    "u": "K-beauty marketing",
+    "$": "Device purchase"
+  },
+  {
+    "n": "Atolla",
+    "p": "paid",
+    "d": "AI serum customized to skin data",
+    "u": "Custom skincare referrals",
+    "$": "Subscription"
+  },
+  {
+    "n": "Opte (P&G)",
+    "p": "paid",
+    "d": "AI precision skincare applicator",
+    "u": "Luxury beauty tech content",
+    "$": "Device purchase"
+  },
+  {
+    "n": "Sephora Virtual Artist",
+    "p": "free",
+    "d": "AR makeup try-on in Sephora app",
+    "u": "Beauty tutorial affiliate links",
+    "$": "Free"
+  },
+  {
+    "n": "GlamAR",
+    "p": "paid",
+    "d": "AR beauty try-on SDK for apps",
+    "u": "Build beauty try-on apps",
+    "$": "SDK licensing"
+  },
+  {
+    "n": "Banuba",
+    "p": "paid",
+    "d": "Face AR filters and beauty SDK",
+    "u": "Custom filter creation service",
+    "$": "SDK paid"
+  },
+  {
+    "n": "FaceApp",
+    "p": "freemium",
+    "d": "AI age, makeup, hair transformations",
+    "u": "Viral beauty social content",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "BeautyPlus",
+    "p": "freemium",
+    "d": "AI selfie beautification camera",
+    "u": "Photo retouching service",
+    "$": "Free / VIP"
+  },
+  {
+    "n": "Meitu",
+    "p": "free",
+    "d": "AI beauty camera and editor",
+    "u": "Portrait editing freelance",
+    "$": "Free / VIP"
+  },
+  {
+    "n": "Airbrush",
+    "p": "freemium",
+    "d": "AI skin smooth and makeup app",
+    "u": "Influencer photo editing",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Facetune",
+    "p": "freemium",
+    "d": "Professional portrait retouch AI",
+    "u": "Beauty photo editing gigs",
+    "$": "Free / VIP"
+  },
+  {
+    "n": "Lensa AI",
+    "p": "freemium",
+    "d": "AI avatar and magic retouch",
+    "u": "Avatar portrait packages",
+    "$": "Free / paid"
+  },
+  {
+    "n": "YouCam Makeup",
+    "p": "freemium",
+    "d": "Virtual makeup and hair color",
+    "u": "Makeup tutorial content",
+    "$": "Free / premium"
+  },
+  {
+    "n": "YouCam Perfect",
+    "p": "freemium",
+    "d": "AI photo beautify and body edit",
+    "u": "Social media photo service",
+    "$": "Free / premium"
+  },
+  {
+    "n": "Snow",
+    "p": "freemium",
+    "d": "K-beauty camera with AR filters",
+    "u": "Beauty Shorts creation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "B612",
+    "p": "freemium",
+    "d": "AI beauty camera and stickers",
+    "u": "Content creator filters",
+    "$": "Free / paid"
+  },
+  {
+    "n": "VSCO",
+    "p": "freemium",
+    "d": "Aesthetic filters and AI presets",
+    "u": "Sell photo preset packs",
+    "$": "Free / membership"
+  },
+  {
+    "n": "Relens AI",
+    "p": "freemium",
+    "d": "AI portrait and bokeh camera",
+    "u": "Portrait photography service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Remini",
+    "p": "freemium",
+    "d": "AI enhance faces and old photos",
+    "u": "Photo enhancement gigs",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Glowpick AI",
+    "p": "free",
+    "d": "K-beauty product recommendation AI",
+    "u": "Beauty affiliate reviews",
+    "$": "Free"
+  },
+  {
+    "n": "ThinkDirty",
+    "p": "freemium",
+    "d": "Scan beauty product ingredients",
+    "u": "Clean beauty content channel",
+    "$": "Free / paid"
+  },
+  {
+    "n": "EWG Skin Deep",
+    "p": "free",
+    "d": "Ingredient safety database",
+    "u": "Educational beauty content",
+    "$": "Free"
+  },
+  {
+    "n": "INCI Beauty",
+    "p": "freemium",
+    "d": "AI decodes cosmetic ingredients",
+    "u": "Skincare education blog",
+    "$": "Free / paid"
+  },
+  {
+    "n": "StyleSeat AI",
+    "p": "freemium",
+    "d": "Booking platform with style matching",
+    "u": "Salon marketing consulting",
+    "$": "Free / commission"
+  },
+  {
+    "n": "Booksy",
+    "p": "freemium",
+    "d": "Salon/spa booking with AI slots",
+    "u": "Help salons set up booking",
+    "$": "Free / paid plans"
+  },
+  {
+    "n": "Fresha",
+    "p": "freemium",
+    "d": "Beauty business management platform",
+    "u": "Salon admin freelance setup",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Vagaro",
+    "p": "paid",
+    "d": "Salon software with AI marketing",
+    "u": "Salon digital setup service",
+    "$": "Subscription"
+  },
+  {
+    "n": "Phorest",
+    "p": "paid",
+    "d": "Salon AI marketing and booking",
+    "u": "Salon growth consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "GlossGenius",
+    "p": "paid",
+    "d": "Beauty pro booking and payments",
+    "u": "Independent stylist setup",
+    "$": "Subscription"
+  },
+  {
+    "n": "Mangomint",
+    "p": "paid",
+    "d": "Salon/spa AI scheduling software",
+    "u": "Spa business consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Zenoti",
+    "p": "paid",
+    "d": "AI spa and salon enterprise platform",
+    "u": "Chain spa tech consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Olaplex AI Consult",
+    "p": "free",
+    "d": "Hair damage assessment tools",
+    "u": "Haircare content and affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "My Hair AI",
+    "p": "freemium",
+    "d": "AI hair type and product match",
+    "u": "Haircare recommendation blog",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Color Wow AI Shade",
+    "p": "free",
+    "d": "AI hair color matching",
+    "u": "Hair color tutorial content",
+    "$": "Free"
+  },
+  {
+    "n": "Wella Professionals AI",
+    "p": "paid",
+    "d": "AI hair color formulation assist",
+    "u": "Pro salon color consulting",
+    "$": "Pro tools"
+  },
+  {
+    "n": "Perfect Corp Hair AR",
+    "p": "paid",
+    "d": "Virtual hair color and style try-on",
+    "u": "Salon AR demo setup",
+    "$": "SDK"
+  },
+  {
+    "n": "Nail AR (Perfect Corp)",
+    "p": "freemium",
+    "d": "Virtual nail polish try-on",
+    "u": "Nail art content creation",
+    "$": "Free app / SDK"
+  },
+  {
+    "n": "GlamLab",
+    "p": "free",
+    "d": "Maybelline virtual nail try-on",
+    "u": "Nail tutorial affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "Orly AI Color Match",
+    "p": "free",
+    "d": "Nail color recommendation",
+    "u": "Nail product reviews",
+    "$": "Free"
+  },
+  {
+    "n": "Pinterest Beauty AI",
+    "p": "free",
+    "d": "AI beauty idea and product search",
+    "u": "Pinterest affiliate marketing",
+    "$": "Free"
+  },
+  {
+    "n": "Google Beauty Search",
+    "p": "free",
+    "d": "AR makeup try-on in Google Search",
+    "u": "SEO beauty content",
+    "$": "Free"
+  },
+  {
+    "n": "Amazon Beauty AI",
+    "p": "free",
+    "d": "Virtual try-on on Amazon beauty",
+    "u": "Amazon beauty affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "Nykaa AI Shade Finder",
+    "p": "free",
+    "d": "Indian beauty shade matching",
+    "u": "Nykaa affiliate content",
+    "$": "Free"
+  },
+  {
+    "n": "Purplle AI Match",
+    "p": "free",
+    "d": "AI product match for Indian skin",
+    "u": "Beauty review channel India",
+    "$": "Free"
+  },
+  {
+    "n": "Fenty Beauty Shade Finder",
+    "p": "free",
+    "d": "Inclusive shade matching AI",
+    "u": "Inclusive beauty content",
+    "$": "Free"
+  },
+  {
+    "n": "Il Makiage PowerMatch",
+    "p": "free",
+    "d": "AI foundation shade quiz",
+    "u": "Foundation review affiliate",
+    "$": "Free quiz"
+  },
+  {
+    "n": "Findation",
+    "p": "free",
+    "d": "Foundation shade converter database",
+    "u": "Makeup advice content",
+    "$": "Free"
+  },
+  {
+    "n": "MatchCo (Shiseido)",
+    "p": "paid",
+    "d": "Custom foundation from skin scan",
+    "u": "Custom beauty tech content",
+    "$": "Product purchase"
+  },
+  {
+    "n": "Lip Factory AI",
+    "p": "freemium",
+    "d": "AI lip color matching",
+    "u": "Lipstick review videos",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Revea",
+    "p": "paid",
+    "d": "Precision personalized skincare AI",
+    "u": "Premium skincare affiliate",
+    "$": "Subscription"
+  },
+  {
+    "n": "Skin+Me",
+    "p": "paid",
+    "d": "AI dermatologist-formulated skincare",
+    "u": "Skincare subscription affiliate",
+    "$": "Subscription"
+  },
+  {
+    "n": "Apostrophe",
+    "p": "paid",
+    "d": "Online derm with AI triage",
+    "u": "Telehealth skincare referrals",
+    "$": "Consult fees"
+  },
+  {
+    "n": "Dermatica",
+    "p": "paid",
+    "d": "AI-matched prescription skincare",
+    "u": "Skincare affiliate UK/EU",
+    "$": "Subscription"
+  },
+  {
+    "n": "Musely",
+    "p": "paid",
+    "d": "AI custom prescription skincare",
+    "u": "Telehealth beauty referrals",
+    "$": "Product purchase"
+  },
+  {
+    "n": "CeraVe Skin Quiz",
+    "p": "free",
+    "d": "AI skincare routine builder",
+    "u": "Drugstore skincare content",
+    "$": "Free"
+  },
+  {
+    "n": "La Roche-Posay Effaclar AI",
+    "p": "free",
+    "d": "Acne skin analysis tool",
+    "u": "Acne skincare education",
+    "$": "Free"
+  },
+  {
+    "n": "Nivea Skin GPT",
+    "p": "free",
+    "d": "AI skincare advice chatbot",
+    "u": "Skincare Q&A content",
+    "$": "Free"
+  },
+  {
+    "n": "Shiseido Opte Precision",
+    "p": "paid",
+    "d": "AI serum printer for spots",
+    "u": "Luxury tech beauty reviews",
+    "$": "Device"
+  },
+  {
+    "n": "Foreo FAQ AI",
+    "p": "free",
+    "d": "Smart device skincare guidance",
+    "u": "Device review affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "NuFace Smart AI",
+    "p": "paid",
+    "d": "AI-guided microcurrent facial",
+    "u": "Beauty device tutorials",
+    "$": "Device purchase"
+  },
+  {
+    "n": "CurrentBody AI Routine",
+    "p": "free",
+    "d": "LED mask treatment planner",
+    "u": "At-home device content",
+    "$": "Free"
+  },
+  {
+    "n": "Canva Beauty Templates",
+    "p": "freemium",
+    "d": "AI beauty social post templates",
+    "u": "Salon social media packages",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Midjourney Beauty",
+    "p": "paid",
+    "d": "AI beauty campaign imagery",
+    "u": "Beauty brand mockup service",
+    "$": "$10+/mo"
+  },
+  {
+    "n": "Flair AI Beauty",
+    "p": "freemium",
+    "d": "AI product photos for cosmetics",
+    "u": "Beauty e-commerce photography",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Pebblely Beauty",
+    "p": "freemium",
+    "d": "AI cosmetic product backgrounds",
+    "u": "Product listing photo service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Botika Fashion Beauty",
+    "p": "freemium",
+    "d": "AI models for beauty products",
+    "u": "Cosmetics catalog images",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Zmo.ai Beauty",
+    "p": "freemium",
+    "d": "AI model for skincare ads",
+    "u": "Beauty ad creative service",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Casetify AI Design",
+    "p": "freemium",
+    "d": "AI custom phone case beauty designs",
+    "u": "Print-on-demand beauty cases",
+    "$": "Product sales"
+  },
+  {
+    "n": "Printful Beauty POD",
+    "p": "freemium",
+    "d": "AI design + print beauty merchandise",
+    "u": "Beauty merch store",
+    "$": "Free / per order"
+  },
+  {
+    "n": "ChatGPT Beauty Advisor",
+    "p": "freemium",
+    "d": "Custom GPT for skincare routines",
+    "u": "Build paid beauty GPT apps",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Gemini Beauty Analysis",
+    "p": "free",
+    "d": "Multimodal skin and product analysis",
+    "u": "Beauty consultation chatbot",
+    "$": "Free"
+  },
+  {
+    "n": "Claude Beauty Copy",
+    "p": "freemium",
+    "d": "AI writes beauty product descriptions",
+    "u": "E-commerce copywriting",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Jasper Beauty Brand",
+    "p": "paid",
+    "d": "Brand voice for cosmetics marketing",
+    "u": "Beauty brand content agency",
+    "$": "$49+/mo"
+  },
+  {
+    "n": "TikTok Beauty Effects AI",
+    "p": "free",
+    "d": "AI beauty filters on TikTok",
+    "u": "Beauty influencer growth",
+    "$": "Free"
+  },
+  {
+    "n": "Instagram Beauty AI",
+    "p": "free",
+    "d": "Meta AI beauty filter creation",
+    "u": "Brand filter campaigns",
+    "$": "Free"
+  },
+  {
+    "n": "Snapchat AR Beauty",
+    "p": "free",
+    "d": "Lens Studio beauty AR creation",
+    "u": "Custom AR lens service",
+    "$": "Free"
+  },
+  {
+    "n": "Ulta AI Chat",
+    "p": "free",
+    "d": "AI shopping assistant for beauty",
+    "u": "Ulta affiliate content",
+    "$": "Free"
+  },
+  {
+    "n": "Boots AI Advisor",
+    "p": "free",
+    "d": "UK pharmacy beauty recommendation",
+    "u": "UK beauty affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "Douglas AI Beauty Chat",
+    "p": "free",
+    "d": "European beauty AI advisor",
+    "u": "EU beauty content",
+    "$": "Free"
+  },
+  {
+    "n": "Shiseido Optimo AI",
+    "p": "paid",
+    "d": "In-store AI skin consultation",
+    "u": "Retail beauty tech consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "AmorePacific AI Lab",
+    "p": "paid",
+    "d": "K-beauty AI skin research tools",
+    "u": "K-beauty brand consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Estée Lauder AI Lab",
+    "p": "paid",
+    "d": "AI foundation matching technology",
+    "u": "Luxury beauty tech content",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Coty AI Beauty Factory",
+    "p": "paid",
+    "d": "AI fragrance and cosmetics R&D",
+    "u": "Beauty industry consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Beiersdorf AI Derma",
+    "p": "paid",
+    "d": "Nivea/Eucerin AI skin research",
+    "u": "Derm skincare education",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Opulus Beauty AI",
+    "p": "paid",
+    "d": "AI personalized skincare lab",
+    "u": "Luxury skincare reviews",
+    "$": "Device + pods"
+  },
+  {
+    "n": "Typology AI Diagnostic",
+    "p": "free",
+    "d": "Clean beauty skin diagnostic",
+    "u": "Clean beauty affiliate EU",
+    "$": "Free quiz"
+  },
+  {
+    "n": "Noli AI",
+    "p": "free",
+    "d": "AI matches skincare to skin type",
+    "u": "Skincare recommendation site",
+    "$": "Free"
+  },
+  {
+    "n": "AI Beauty Academy",
+    "p": "paid",
+    "d": "Online AI-assisted makeup courses",
+    "u": "Create beauty courses",
+    "$": "Course fees"
+  },
+  {
+    "n": "MUA AI (Makeup Artist)",
+    "p": "freemium",
+    "d": "AI makeup look generator from photo",
+    "u": "Virtual makeup try-on service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Perfect365",
+    "p": "freemium",
+    "d": "Virtual makeup and face reshape",
+    "u": "Beauty app demo content",
+    "$": "Free / VIP"
+  },
+  {
+    "n": "Makeup Genius (L'Oréal)",
+    "p": "free",
+    "d": "AR makeup try-on pioneer app",
+    "u": "Makeup tutorial affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "Visage Technologies",
+    "p": "paid",
+    "d": "Face tracking SDK for beauty AR",
+    "u": "Build custom beauty apps",
+    "$": "SDK license"
+  },
+  {
+    "n": "DeepAR",
+    "p": "freemium",
+    "d": "Web-based AR beauty try-on SDK",
+    "u": "E-commerce AR integration",
+    "$": "Free tier / paid"
+  },
+  {
+    "n": "Wanna Kicks/Nails",
+    "p": "freemium",
+    "d": "AR try-on for fashion and nails",
+    "u": "Fashion-beauty crossover content",
+    "$": "Free app"
+  },
+  {
+    "n": "Epica Beauty AI",
+    "p": "paid",
+    "d": "AI hair and skin analysis device",
+    "u": "Pro beauty diagnostic service",
+    "$": "Hardware"
+  },
+  {
+    "n": "StyleMyHair (Google)",
+    "p": "free",
+    "d": "AI hair color and style preview",
+    "u": "Hair tutorial YouTube content",
+    "$": "Free"
+  },
+  {
+    "n": "AI Nose Beauty Analysis",
+    "p": "freemium",
+    "d": "Facial proportion analysis apps",
+    "u": "Beauty education content",
+    "$": "Varies"
+  },
+  {
+    "n": "FaceShape AI",
+    "p": "free",
+    "d": "AI face shape for hairstyle match",
+    "u": "Hairstyle recommendation blog",
+    "$": "Free"
+  },
+  {
+    "n": "Skincare Hero AI",
+    "p": "freemium",
+    "d": "Routine builder from ingredients",
+    "u": "Skincare affiliate blog",
+    "$": "Free / paid"
+  }
+]

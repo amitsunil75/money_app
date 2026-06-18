@@ -1,0 +1,737 @@
+[
+  {
+    "n": "HubSpot",
+    "p": "freemium",
+    "d": "CRM + marketing automation with Breeze AI",
+    "u": "Manage client marketing funnels",
+    "$": "Free CRM / paid hubs"
+  },
+  {
+    "n": "Salesforce Einstein",
+    "p": "paid",
+    "d": "AI predictions and automation in CRM",
+    "u": "Enterprise sales/marketing",
+    "$": "Enterprise pricing"
+  },
+  {
+    "n": "Jasper",
+    "p": "paid",
+    "d": "AI content with brand voice training",
+    "u": "Content agency at scale",
+    "$": "$49+/mo"
+  },
+  {
+    "n": "Writer",
+    "p": "paid",
+    "d": "Enterprise AI writing with compliance",
+    "u": "Regulated industry copy",
+    "$": "Custom pricing"
+  },
+  {
+    "n": "Copy.ai",
+    "p": "freemium",
+    "d": "Marketing copy generation workflows",
+    "u": "Ad copy freelance gigs",
+    "$": "Free / $36+/mo"
+  },
+  {
+    "n": "Writesonic",
+    "p": "freemium",
+    "d": "SEO articles, ads, landing pages",
+    "u": "Blog writing service",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Surfer SEO",
+    "p": "paid",
+    "d": "Content optimization vs SERP competitors",
+    "u": "SEO content packages",
+    "$": "$89+/mo"
+  },
+  {
+    "n": "Clearscope",
+    "p": "paid",
+    "d": "Content grading and briefs",
+    "u": "Premium SEO writing",
+    "$": "$170+/mo"
+  },
+  {
+    "n": "Ahrefs",
+    "p": "paid",
+    "d": "SEO research, backlinks, keywords",
+    "u": "SEO consulting services",
+    "$": "$99+/mo"
+  },
+  {
+    "n": "Semrush",
+    "p": "freemium",
+    "d": "SEO, PPC, content toolkit",
+    "u": "Full digital marketing audits",
+    "$": "Free limited / $130+"
+  },
+  {
+    "n": "Moz Pro",
+    "p": "paid",
+    "d": "Keyword research and rank tracking",
+    "u": "Local SEO services",
+    "$": "$99+/mo"
+  },
+  {
+    "n": "Klaviyo",
+    "p": "freemium",
+    "d": "AI email for e-commerce, predictive CLV",
+    "u": "E-commerce email setup",
+    "$": "Free tier / paid"
+  },
+  {
+    "n": "ActiveCampaign",
+    "p": "paid",
+    "d": "Automation + predictive sending",
+    "u": "Email funnel building",
+    "$": "$15+/mo"
+  },
+  {
+    "n": "Mailchimp",
+    "p": "freemium",
+    "d": "Email marketing with AI content assist",
+    "u": "Small business email campaigns",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Brevo (Sendinblue)",
+    "p": "freemium",
+    "d": "Email + SMS + CRM",
+    "u": "Affordable email marketing",
+    "$": "Free / paid"
+  },
+  {
+    "n": "ConvertKit",
+    "p": "freemium",
+    "d": "Creator email marketing",
+    "u": "Newsletter monetization",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Drip",
+    "p": "paid",
+    "d": "E-commerce CRM and automation",
+    "u": "Shopify store marketing",
+    "$": "$39+/mo"
+  },
+  {
+    "n": "Zapier",
+    "p": "freemium",
+    "d": "Connect 6000+ apps with AI actions",
+    "u": "Sell automation setups",
+    "$": "Free / $20+/mo"
+  },
+  {
+    "n": "Make (Integromat)",
+    "p": "freemium",
+    "d": "Visual workflow automation",
+    "u": "Complex marketing automations",
+    "$": "Free / paid"
+  },
+  {
+    "n": "n8n",
+    "p": "free",
+    "d": "Self-hosted workflow automation",
+    "u": "Free unlimited automations",
+    "$": "Free self-host / cloud paid"
+  },
+  {
+    "n": "Google Analytics 4",
+    "p": "free",
+    "d": "Web analytics and conversion tracking",
+    "u": "Data reports for clients",
+    "$": "Free"
+  },
+  {
+    "n": "Databox",
+    "p": "freemium",
+    "d": "Marketing KPI dashboards",
+    "u": "Client reporting dashboards",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Looker Studio",
+    "p": "free",
+    "d": "Google free dashboard builder",
+    "u": "Custom client reports",
+    "$": "Free"
+  },
+  {
+    "n": "Revealbot",
+    "p": "paid",
+    "d": "Meta/Google/TikTok ad automation rules",
+    "u": "Ad management service",
+    "$": "$49+/mo"
+  },
+  {
+    "n": "Madgicx",
+    "p": "paid",
+    "d": "Meta ads AI optimization",
+    "u": "Facebook ad agency tool",
+    "$": "$44+/mo"
+  },
+  {
+    "n": "AdCreative.ai",
+    "p": "freemium",
+    "d": "AI ad banners and copy",
+    "u": "Ad creative packages",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Pencil",
+    "p": "paid",
+    "d": "Predictive ad creative testing",
+    "u": "Performance ad agencies",
+    "$": "Paid"
+  },
+  {
+    "n": "Smartly.io",
+    "p": "paid",
+    "d": "Enterprise social ad automation",
+    "u": "Large ad account management",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Triple Whale",
+    "p": "freemium",
+    "d": "E-commerce attribution dashboard",
+    "u": "Shopify analytics consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Northbeam",
+    "p": "paid",
+    "d": "Multi-touch attribution for DTC",
+    "u": "Advanced e-commerce analytics",
+    "$": "Paid"
+  },
+  {
+    "n": "Hyros",
+    "p": "paid",
+    "d": "Ad tracking and attribution",
+    "u": "High-ticket funnel tracking",
+    "$": "Paid"
+  },
+  {
+    "n": "6sense",
+    "p": "paid",
+    "d": "B2B intent data and account ID",
+    "u": "Enterprise B2B marketing",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Bombora",
+    "p": "paid",
+    "d": "B2B intent data provider",
+    "u": "Account-based marketing",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Drift",
+    "p": "paid",
+    "d": "Conversational marketing chatbots",
+    "u": "Website lead capture setup",
+    "$": "Paid"
+  },
+  {
+    "n": "Intercom Fin",
+    "p": "paid",
+    "d": "AI customer support agent",
+    "u": "Support automation consulting",
+    "$": "Paid"
+  },
+  {
+    "n": "Tidio Lyro",
+    "p": "freemium",
+    "d": "AI chatbot for small business",
+    "u": "Chatbot setup gigs",
+    "$": "Free / paid"
+  },
+  {
+    "n": "ManyChat",
+    "p": "freemium",
+    "d": "Instagram/WhatsApp automation",
+    "u": "Social DM automation service",
+    "$": "Free / $15+"
+  },
+  {
+    "n": "Chatfuel",
+    "p": "freemium",
+    "d": "Messenger/Instagram bot builder",
+    "u": "Chatbot freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Hootsuite",
+    "p": "paid",
+    "d": "Social scheduling with OwlyWriter AI",
+    "u": "Social media management",
+    "$": "$99+/mo"
+  },
+  {
+    "n": "Sprout Social",
+    "p": "paid",
+    "d": "Social management + AI assist",
+    "u": "Agency social packages",
+    "$": "$249+/mo"
+  },
+  {
+    "n": "Buffer",
+    "p": "freemium",
+    "d": "Social scheduling with AI assistant",
+    "u": "Affordable SMM service",
+    "$": "Free / $6+"
+  },
+  {
+    "n": "Later",
+    "p": "freemium",
+    "d": "Visual Instagram planner + AI",
+    "u": "Instagram management",
+    "$": "Free / paid"
+  },
+  {
+    "n": "SocialBee",
+    "p": "paid",
+    "d": "AI social content categories",
+    "u": "Content recycling service",
+    "$": "$29+/mo"
+  },
+  {
+    "n": "Flick",
+    "p": "freemium",
+    "d": "Instagram hashtag AI research",
+    "u": "Hashtag strategy service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Lately.ai",
+    "p": "paid",
+    "d": "Long content to social posts AI",
+    "u": "Social repurposing agency",
+    "$": "Paid"
+  },
+  {
+    "n": "Brand24",
+    "p": "freemium",
+    "d": "Social listening and mentions",
+    "u": "Reputation monitoring service",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Mention",
+    "p": "freemium",
+    "d": "Brand mention tracking",
+    "u": "PR monitoring freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "BuzzSumo",
+    "p": "freemium",
+    "d": "Content research and influencers",
+    "u": "Content strategy consulting",
+    "$": "Free limited / paid"
+  },
+  {
+    "n": "SparkToro",
+    "p": "freemium",
+    "d": "Audience research tool",
+    "u": "Audience insight reports",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Frase",
+    "p": "freemium",
+    "d": "AI SEO content research and writing",
+    "u": "SEO article production",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "MarketMuse",
+    "p": "paid",
+    "d": "Content strategy and planning AI",
+    "u": "Enterprise content consulting",
+    "$": "Paid"
+  },
+  {
+    "n": "NeuronWriter",
+    "p": "freemium",
+    "d": "NLP-based content optimization",
+    "u": "Budget SEO writing",
+    "$": "Free / paid"
+  },
+  {
+    "n": "SEOwind",
+    "p": "freemium",
+    "d": "SERP-based content briefs",
+    "u": "SEO brief selling",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Scalenut",
+    "p": "freemium",
+    "d": "AI SEO content cruise mode",
+    "u": "Bulk article service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "GrowthBar",
+    "p": "freemium",
+    "d": "Chrome SEO extension + AI writer",
+    "u": "Quick SEO audits",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Anyword",
+    "p": "freemium",
+    "d": "Predictive copy performance scores",
+    "u": "Ad copy optimization",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Persado",
+    "p": "paid",
+    "d": "AI marketing language optimization",
+    "u": "Enterprise copy testing",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Phrasee",
+    "p": "paid",
+    "d": "AI email subject line optimization",
+    "u": "Email performance consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Optimove",
+    "p": "paid",
+    "d": "CRM marketing AI orchestration",
+    "u": "Retention marketing",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Blueshift",
+    "p": "paid",
+    "d": "Customer data AI personalization",
+    "u": "Personalization consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Segment",
+    "p": "freemium",
+    "d": "Customer data platform",
+    "u": "Data pipeline setup",
+    "$": "Free tier / paid"
+  },
+  {
+    "n": "Rudderstack",
+    "p": "freemium",
+    "d": "Open-source CDP",
+    "u": "Self-hosted analytics stack",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Optimizely",
+    "p": "paid",
+    "d": "A/B testing and experimentation",
+    "u": "Conversion optimization",
+    "$": "Enterprise"
+  },
+  {
+    "n": "VWO",
+    "p": "freemium",
+    "d": "Website A/B testing platform",
+    "u": "CRO freelance services",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Mutiny",
+    "p": "paid",
+    "d": "AI website personalization",
+    "u": "B2B landing page optimization",
+    "$": "Paid"
+  },
+  {
+    "n": "Unbounce",
+    "p": "paid",
+    "d": "AI landing page builder",
+    "u": "Landing page design service",
+    "$": "$99+/mo"
+  },
+  {
+    "n": "Instapage",
+    "p": "paid",
+    "d": "Landing pages with AI copy",
+    "u": "PPC landing pages",
+    "$": "$199+/mo"
+  },
+  {
+    "n": "Leadpages",
+    "p": "paid",
+    "d": "Landing pages and lead gen",
+    "u": "Lead capture setup",
+    "$": "$37+/mo"
+  },
+  {
+    "n": "Typeform AI",
+    "p": "freemium",
+    "d": "Smart forms and surveys",
+    "u": "Lead gen form design",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Tally",
+    "p": "free",
+    "d": "Free form builder with logic",
+    "u": "Form setup for clients",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Hotjar",
+    "p": "freemium",
+    "d": "Heatmaps and session recordings",
+    "u": "UX audit services",
+    "$": "Free / paid"
+  },
+  {
+    "n": "FullStory",
+    "p": "freemium",
+    "d": "Digital experience analytics",
+    "u": "Enterprise UX consulting",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Mixpanel",
+    "p": "freemium",
+    "d": "Product analytics",
+    "u": "App analytics setup",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Amplitude",
+    "p": "freemium",
+    "d": "Product intelligence platform",
+    "u": "Growth analytics consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Customer.io",
+    "p": "paid",
+    "d": "Behavioral messaging automation",
+    "u": "Lifecycle email setup",
+    "$": "Paid"
+  },
+  {
+    "n": "Braze",
+    "p": "paid",
+    "d": "Cross-channel customer engagement",
+    "u": "Mobile marketing automation",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Iterable",
+    "p": "paid",
+    "d": "Growth marketing platform",
+    "u": "Multi-channel campaigns",
+    "$": "Paid"
+  },
+  {
+    "n": "Omnisend",
+    "p": "freemium",
+    "d": "E-commerce email + SMS",
+    "u": "Shopify email setup",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Privy",
+    "p": "freemium",
+    "d": "Pop-ups and email capture",
+    "u": "Conversion pop-up setup",
+    "$": "Free / paid"
+  },
+  {
+    "n": "OptinMonster",
+    "p": "paid",
+    "d": "Lead generation pop-ups",
+    "u": "List building service",
+    "$": "$16+/mo"
+  },
+  {
+    "n": "ConvertFlow",
+    "p": "freemium",
+    "d": "On-site funnels and CTAs",
+    "u": "Funnel CRO service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Clay",
+    "p": "freemium",
+    "d": "AI data enrichment for outreach",
+    "u": "Lead list building service",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Apollo.io",
+    "p": "freemium",
+    "d": "B2B contact database + sequences",
+    "u": "Outbound sales setup",
+    "$": "Free / paid"
+  },
+  {
+    "n": "ZoomInfo",
+    "p": "paid",
+    "d": "B2B contact intelligence",
+    "u": "Enterprise lead gen",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Lavender",
+    "p": "freemium",
+    "d": "AI email coaching for sales",
+    "u": "Cold email optimization",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Regie.ai",
+    "p": "paid",
+    "d": "AI sales content generation",
+    "u": "Sales enablement",
+    "$": "Paid"
+  },
+  {
+    "n": "Gong",
+    "p": "paid",
+    "d": "Revenue intelligence from calls",
+    "u": "Sales coaching analytics",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Outplay",
+    "p": "freemium",
+    "d": "Sales engagement sequences",
+    "u": "SDR workflow setup",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Instantly.ai",
+    "p": "freemium",
+    "d": "Cold email outreach at scale",
+    "u": "Email outreach agency",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Lemlist",
+    "p": "paid",
+    "d": "Personalized cold email campaigns",
+    "u": "B2B outreach service",
+    "$": "$59+/mo"
+  },
+  {
+    "n": "Phantombuster",
+    "p": "freemium",
+    "d": "LinkedIn/social scraping automation",
+    "u": "Lead extraction service",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Taplio",
+    "p": "freemium",
+    "d": "LinkedIn content AI + scheduling",
+    "u": "LinkedIn ghostwriting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Shield Analytics",
+    "p": "freemium",
+    "d": "LinkedIn analytics",
+    "u": "LinkedIn growth consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Canva Magic Studio",
+    "p": "freemium",
+    "d": "AI design for marketing assets",
+    "u": "Social media design service",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Predis.ai",
+    "p": "freemium",
+    "d": "AI social post + ad generator",
+    "u": "Monthly social packages",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Ocoya",
+    "p": "freemium",
+    "d": "AI social media manager",
+    "u": "All-in-one SMM freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "ContentShake AI",
+    "p": "freemium",
+    "d": "Semrush content writing assistant",
+    "u": "Blog content production",
+    "$": "Semrush add-on"
+  },
+  {
+    "n": "ChatGPT",
+    "p": "freemium",
+    "d": "General AI for marketing strategy/copy",
+    "u": "Consulting, content, ideas",
+    "$": "Free / $20/mo Plus"
+  },
+  {
+    "n": "Claude",
+    "p": "freemium",
+    "d": "Long-form marketing content AI",
+    "u": "Premium blog/guide writing",
+    "$": "Free / Pro $20/mo"
+  },
+  {
+    "n": "Gemini",
+    "p": "freemium",
+    "d": "Google AI for ads and content",
+    "u": "Google ecosystem marketing",
+    "$": "Free / Advanced paid"
+  },
+  {
+    "n": "Perplexity",
+    "p": "freemium",
+    "d": "AI research for content/market intel",
+    "u": "Research reports for clients",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Gamma",
+    "p": "freemium",
+    "d": "AI presentations and pitch decks",
+    "u": "Pitch deck design service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Beautiful.ai",
+    "p": "freemium",
+    "d": "Smart presentation builder",
+    "u": "Marketing deck creation",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Tome",
+    "p": "freemium",
+    "d": "AI storytelling presentations",
+    "u": "Sales narrative decks",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Pitch",
+    "p": "freemium",
+    "d": "Collaborative deck builder",
+    "u": "Startup pitch packages",
+    "$": "Free / paid"
+  }
+]

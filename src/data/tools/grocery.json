@@ -1,0 +1,744 @@
+[
+  {
+    "n": "GOFRUGAL Retail",
+    "p": "paid",
+    "d": "Kirana grocery POS India AI reorder",
+    "u": "Grocery shop billing stock",
+    "$": "Subscription"
+  },
+  {
+    "n": "Vyapar",
+    "p": "freemium",
+    "d": "Grocery billing GST India",
+    "u": "Small kirana digitization",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Marg ERP",
+    "p": "paid",
+    "d": "Grocery wholesale retail ERP",
+    "u": "Purchase sales inventory",
+    "$": "License"
+  },
+  {
+    "n": "Petpooja Grocery",
+    "p": "paid",
+    "d": "Retail grocery module",
+    "u": "Mini supermarket billing",
+    "$": "Paid"
+  },
+  {
+    "n": "Zoho Inventory",
+    "p": "freemium",
+    "d": "Expiry batch grocery tracking",
+    "u": "FMCG shelf life alerts",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Sortly",
+    "p": "freemium",
+    "d": "Visual stock grocery store",
+    "u": "Backroom organization",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "inFlow",
+    "p": "freemium",
+    "d": "Reorder point alerts",
+    "u": "Auto purchase triggers",
+    "$": "Free trial"
+  },
+  {
+    "n": "TradeGecko",
+    "p": "paid",
+    "d": "Multi-channel grocery inventory",
+    "u": "Shop + online stock sync",
+    "$": "Paid"
+  },
+  {
+    "n": "Cin7",
+    "p": "paid",
+    "d": "Grocery supply chain sync",
+    "u": "Wholesale + retail grocery",
+    "$": "Paid"
+  },
+  {
+    "n": "Lightspeed Retail",
+    "p": "paid",
+    "d": "Supermarket POS analytics",
+    "u": "Multi-counter grocery",
+    "$": "Monthly"
+  },
+  {
+    "n": "Square for Retail",
+    "p": "freemium",
+    "d": "Grocery POS inventory",
+    "u": "Quick mart billing",
+    "$": "Free / fees"
+  },
+  {
+    "n": "Loyverse",
+    "p": "free",
+    "d": "Free POS grocery",
+    "u": "Zero cost kirana POS",
+    "$": "Free"
+  },
+  {
+    "n": "Khatabook",
+    "p": "freemium",
+    "d": "Udhar credit tracking kirana",
+    "u": "Customer credit ledger",
+    "$": "Free / paid"
+  },
+  {
+    "n": "OkCredit",
+    "p": "free",
+    "d": "Digital khata India",
+    "u": "Replace paper udhar book",
+    "$": "Free"
+  },
+  {
+    "n": "KhataBook + Vyapar",
+    "p": "freemium",
+    "d": "Billing + credit combo",
+    "u": "Full kirana stack",
+    "$": "Free / paid"
+  },
+  {
+    "n": "DMart Ready Partner",
+    "p": "paid",
+    "d": "Quick commerce model ref",
+    "u": "Learn grocery delivery ops",
+    "$": "N/A"
+  },
+  {
+    "n": "Blinkit Seller",
+    "p": "freemium",
+    "d": "Dark store partner India",
+    "u": "Supply quick commerce",
+    "$": "Commission"
+  },
+  {
+    "n": "Swiggy Instamart",
+    "p": "freemium",
+    "d": "Instant grocery listing",
+    "u": "Online grocery orders",
+    "$": "Commission"
+  },
+  {
+    "n": "Zepto Seller",
+    "p": "freemium",
+    "d": "10-min delivery partner",
+    "u": "Urban grocery supply",
+    "$": "Commission"
+  },
+  {
+    "n": "BigBasket Partner",
+    "p": "freemium",
+    "d": "Online grocery supplier",
+    "u": "B2B grocery supply",
+    "$": "Commission"
+  },
+  {
+    "n": "JioMart Partner",
+    "p": "freemium",
+    "d": "Reliance grocery platform India",
+    "u": "List store on JioMart",
+    "$": "Commission"
+  },
+  {
+    "n": "Amazon Fresh Seller",
+    "p": "paid",
+    "d": "Grocery Amazon India",
+    "u": "Expand grocery online",
+    "$": "Fees"
+  },
+  {
+    "n": "Flipkart Grocery",
+    "p": "freemium",
+    "d": "Marketplace grocery India",
+    "u": "Additional sales channel",
+    "$": "Commission"
+  },
+  {
+    "n": "ChatGPT",
+    "p": "freemium",
+    "d": "Offer text WhatsApp broadcast",
+    "u": "Daily vegetable rates message",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Claude",
+    "p": "freemium",
+    "d": "Supplier negotiation emails",
+    "u": "Purchase order drafts",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "WhatsApp Business",
+    "p": "free",
+    "d": "Order catalog broadcast kirana",
+    "u": "Home delivery orders",
+    "$": "Free"
+  },
+  {
+    "n": "Interakt",
+    "p": "freemium",
+    "d": "WhatsApp commerce grocery",
+    "u": "Catalog + cart kirana",
+    "$": "Paid"
+  },
+  {
+    "n": "Dukaan",
+    "p": "freemium",
+    "d": "Online kirana store India",
+    "u": "Digital catalog minutes",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Bikayi",
+    "p": "freemium",
+    "d": "WhatsApp grocery shop",
+    "u": "Neighborhood online orders",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Shopify",
+    "p": "freemium",
+    "d": "Organic specialty grocery online",
+    "u": "Premium grocery e-com",
+    "$": "Monthly"
+  },
+  {
+    "n": "WooCommerce",
+    "p": "free",
+    "d": "WordPress grocery store",
+    "u": "Local organic delivery site",
+    "$": "Hosting"
+  },
+  {
+    "n": "Prediko",
+    "p": "paid",
+    "d": "AI demand forecast",
+    "u": "Predict rice atta demand",
+    "$": "Paid"
+  },
+  {
+    "n": "Inventory Planner",
+    "p": "paid",
+    "d": "Reorder AI recommendations",
+    "u": "Reduce stockouts wastage",
+    "$": "Paid"
+  },
+  {
+    "n": "Relex Solutions",
+    "p": "paid",
+    "d": "Grocery replenishment AI",
+    "u": "Enterprise supermarket",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Blue Yonder",
+    "p": "paid",
+    "d": "Supply chain grocery",
+    "u": "Chain store forecasting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Afresh",
+    "p": "paid",
+    "d": "Fresh produce forecasting AI",
+    "u": "Reduce vegetable spoilage",
+    "$": "Paid"
+  },
+  {
+    "n": "Shelf Engine",
+    "p": "paid",
+    "d": "Produce order automation",
+    "u": "Auto produce purchase orders",
+    "$": "Paid"
+  },
+  {
+    "n": "Crisp",
+    "p": "paid",
+    "d": "Demand forecasting platform",
+    "u": "FMCG demand predict",
+    "$": "Paid"
+  },
+  {
+    "n": "Microsoft Copilot Excel",
+    "p": "freemium",
+    "d": "Purchase sheet formulas",
+    "u": "Weekly stock reorder calc",
+    "$": "M365"
+  },
+  {
+    "n": "Google Sheets Gemini",
+    "p": "free",
+    "d": "AI inventory spreadsheet",
+    "u": "Free stock tracking",
+    "$": "Free"
+  },
+  {
+    "n": "Power BI",
+    "p": "freemium",
+    "d": "Grocery sales dashboard",
+    "u": "Daily category revenue view",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Looker Studio",
+    "p": "free",
+    "d": "Free owner reports",
+    "u": "Weekly P&L dashboard",
+    "$": "Free"
+  },
+  {
+    "n": "Tally",
+    "p": "paid",
+    "d": "Grocery accounts GST India",
+    "u": "Financial compliance",
+    "$": "License"
+  },
+  {
+    "n": "QuickBooks",
+    "p": "paid",
+    "d": "Grocery store accounting",
+    "u": "Expense revenue tracking",
+    "$": "Monthly"
+  },
+  {
+    "n": "Zapier",
+    "p": "freemium",
+    "d": "Low stock WhatsApp alert",
+    "u": "Auto notify reorder",
+    "$": "Free / paid"
+  },
+  {
+    "n": "n8n",
+    "p": "free",
+    "d": "Purchase automation",
+    "u": "Connect POS to supplier email",
+    "$": "Free"
+  },
+  {
+    "n": "Procurify",
+    "p": "paid",
+    "d": "Purchase order control",
+    "u": "Approve distributor orders",
+    "$": "Paid"
+  },
+  {
+    "n": "Precoro",
+    "p": "paid",
+    "d": "PO invoice workflow",
+    "u": "Streamline buying process",
+    "$": "Paid"
+  },
+  {
+    "n": "Coupa",
+    "p": "paid",
+    "d": "Spend management",
+    "u": "Optimize supplier spend",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Oracle NetSuite",
+    "p": "paid",
+    "d": "Grocery chain ERP",
+    "u": "Multi-branch grocery",
+    "$": "Enterprise"
+  },
+  {
+    "n": "SAP Retail",
+    "p": "paid",
+    "d": "Supermarket enterprise",
+    "u": "Large format grocery",
+    "$": "Enterprise"
+  },
+  {
+    "n": "NCR Voyix",
+    "p": "paid",
+    "d": "Supermarket POS enterprise",
+    "u": "Hypermarket systems",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Toshiba Global Commerce",
+    "p": "paid",
+    "d": "Retail scale grocery",
+    "u": "Enterprise checkout",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Trax",
+    "p": "paid",
+    "d": "Shelf audit AI",
+    "u": "FMCG shelf compliance service",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Viso AI",
+    "p": "paid",
+    "d": "Shelf monitoring vision",
+    "u": "Out-of-stock detection",
+    "$": "Paid"
+  },
+  {
+    "n": "Focal Systems",
+    "p": "paid",
+    "d": "Shelf camera AI",
+    "u": "Real-time shelf alerts",
+    "$": "Paid"
+  },
+  {
+    "n": "Standard AI",
+    "p": "paid",
+    "d": "Autonomous checkout vision",
+    "u": "Future frictionless store tech",
+    "$": "Enterprise"
+  },
+  {
+    "n": "AiFi",
+    "p": "paid",
+    "d": "Autonomous store technology",
+    "u": "Smart mini mart setup consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Amazon Just Walk Out",
+    "p": "paid",
+    "d": "Cashierless store tech",
+    "u": "Premium store automation",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Paytm Soundbox",
+    "p": "paid",
+    "d": "UPI payment alert kirana",
+    "u": "Counter payment confirmation",
+    "$": "Device fee"
+  },
+  {
+    "n": "PhonePe Soundbox",
+    "p": "paid",
+    "d": "UPI audio confirmation",
+    "u": "Avoid payment disputes",
+    "$": "Device"
+  },
+  {
+    "n": "Pine Labs",
+    "p": "paid",
+    "d": "Card UPI POS India",
+    "u": "Accept all payments",
+    "$": "MDR"
+  },
+  {
+    "n": "Razorpay POS",
+    "p": "paid",
+    "d": "Billing payments India",
+    "u": "Integrated checkout",
+    "$": "MDR"
+  },
+  {
+    "n": "Shiprocket",
+    "p": "freemium",
+    "d": "Parcel delivery grocery",
+    "u": "Ship non-perishable online",
+    "$": "Per ship"
+  },
+  {
+    "n": "Dunzo Merchant",
+    "p": "freemium",
+    "d": "Hyperlocal delivery",
+    "u": "30-min neighborhood delivery",
+    "$": "Commission"
+  },
+  {
+    "n": "Porter",
+    "p": "freemium",
+    "d": "Bulk goods transport India",
+    "u": "Stock delivery from wholesale",
+    "$": "Per trip"
+  },
+  {
+    "n": "Canva",
+    "p": "freemium",
+    "d": "Sale posters festival",
+    "u": "Diwali grocery offer creatives",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Meta Ads",
+    "p": "paid",
+    "d": "Local grocery delivery ads",
+    "u": "Promote home delivery",
+    "$": "Ad spend"
+  },
+  {
+    "n": "Google Ads",
+    "p": "paid",
+    "d": "Search grocery near me",
+    "u": "Local discovery ads",
+    "$": "Ad spend"
+  },
+  {
+    "n": "Google Business Profile",
+    "p": "free",
+    "d": "Local kirana discovery",
+    "u": "Maps listing grocery",
+    "$": "Free"
+  },
+  {
+    "n": "ManyChat",
+    "p": "freemium",
+    "d": "Reorder bot regular customers",
+    "u": "Weekly basket WhatsApp order",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Mailchimp",
+    "p": "freemium",
+    "d": "Email offers premium grocery",
+    "u": "Organic store newsletter",
+    "$": "Free / paid"
+  },
+  {
+    "n": "CapCut",
+    "p": "free",
+    "d": "Fresh arrival Reels",
+    "u": "Show daily vegetable stock",
+    "$": "Free"
+  },
+  {
+    "n": "Photoroom",
+    "p": "freemium",
+    "d": "Product photos catalog",
+    "u": "WhatsApp catalog images",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Notion AI",
+    "p": "freemium",
+    "d": "Supplier contact price list",
+    "u": "Purchase reference wiki",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Airtable AI",
+    "p": "freemium",
+    "d": "Price comparison suppliers",
+    "u": "Track best distributor rates",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Expensify",
+    "p": "freemium",
+    "d": "Scan distributor invoices",
+    "u": "Track purchase expenses",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Ramp",
+    "p": "freemium",
+    "d": "Business card grocery buying",
+    "u": "Separate purchase expenses",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Bill.com",
+    "p": "paid",
+    "d": "Pay supplier bills",
+    "u": "Automate distributor payments",
+    "$": "Paid"
+  },
+  {
+    "n": "FreshBooks",
+    "p": "paid",
+    "d": "Invoice B2B grocery supply",
+    "u": "Wholesale customer billing",
+    "$": "Monthly"
+  },
+  {
+    "n": "Margin Edge (ref)",
+    "p": "paid",
+    "d": "Food cost model apply grocery",
+    "u": "Margin per category analysis",
+    "$": "Paid"
+  },
+  {
+    "n": "POS Nation",
+    "p": "paid",
+    "d": "Grocery POS specialist",
+    "u": "Weighted item barcode scale",
+    "$": "Paid"
+  },
+  {
+    "n": "IT Retail",
+    "p": "paid",
+    "d": "Grocery POS solutions",
+    "u": "Scale integration billing",
+    "$": "Paid"
+  },
+  {
+    "n": "ScaleMaster",
+    "p": "paid",
+    "d": "Weigh scale POS integration",
+    "u": "Accurate per-kg billing",
+    "$": "Hardware"
+  },
+  {
+    "n": "Mettler Toledo",
+    "p": "paid",
+    "d": "Retail scales labeling",
+    "u": "Pre-pack weighed items",
+    "$": "Hardware"
+  },
+  {
+    "n": "ESL Solutions",
+    "p": "paid",
+    "d": "Electronic shelf labels",
+    "u": "Dynamic price updates",
+    "$": "Capital"
+  },
+  {
+    "n": "Pricer",
+    "p": "paid",
+    "d": "Digital shelf labels AI",
+    "u": "Reduce price change labor",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Ses-imagotag",
+    "p": "paid",
+    "d": "Smart shelf labels",
+    "u": "Modern supermarket upgrade",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Jasper",
+    "p": "paid",
+    "d": "Product description bulk",
+    "u": "Online listing copy FMCG",
+    "$": "Paid"
+  },
+  {
+    "n": "Copy.ai",
+    "p": "freemium",
+    "d": "Promo copy offers",
+    "u": "Festival sale text",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Buffer",
+    "p": "freemium",
+    "d": "Schedule offer posts",
+    "u": "Daily deal announcements",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Loyalty Lion",
+    "p": "paid",
+    "d": "Points loyalty grocery",
+    "u": "Repeat customer rewards",
+    "$": "Paid"
+  },
+  {
+    "n": "Smile.io",
+    "p": "freemium",
+    "d": "Kirana loyalty Shopify",
+    "u": "Online grocery retention",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Paytronix",
+    "p": "paid",
+    "d": "Grocery loyalty programs",
+    "u": "Membership discount card",
+    "$": "Paid"
+  },
+  {
+    "n": "AppCard",
+    "p": "paid",
+    "d": "Supermarket loyalty AI",
+    "u": "Personalized offers",
+    "$": "Paid"
+  },
+  {
+    "n": "Upside",
+    "p": "freemium",
+    "d": "Cashback grocery partner",
+    "u": "Drive foot traffic partnership",
+    "$": "Partnership"
+  },
+  {
+    "n": "Ibotta",
+    "p": "free",
+    "d": "Rebate affiliate model",
+    "u": "Promote brands earn fee",
+    "$": "Commission"
+  },
+  {
+    "n": "Fetch Rewards",
+    "p": "free",
+    "d": "Receipt scan rewards ref",
+    "u": "Customer engagement app tie-in",
+    "$": "Partnership"
+  },
+  {
+    "n": "Basket (app ref)",
+    "p": "free",
+    "d": "Price compare groceries",
+    "u": "Competitive pricing intel",
+    "$": "Free app"
+  },
+  {
+    "n": "Walmart Luminate (ref)",
+    "p": "paid",
+    "d": "Supplier data insights",
+    "u": "FMCG supplier analytics consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "NielsenIQ",
+    "p": "paid",
+    "d": "FMCG market data",
+    "u": "Category trend reports sell",
+    "$": "Subscription"
+  },
+  {
+    "n": "Circana",
+    "p": "paid",
+    "d": "Retail measurement data",
+    "u": "Merchandising consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Spins",
+    "p": "paid",
+    "d": "Natural grocery data US",
+    "u": "Organic niche insights",
+    "$": "Paid"
+  },
+  {
+    "n": "FruitSmart AI (concept)",
+    "p": "paid",
+    "d": "Produce quality vision",
+    "u": "Reduce spoilage sorting",
+    "$": "Custom"
+  },
+  {
+    "n": "Impact Analytics",
+    "p": "paid",
+    "d": "Retail AI forecasting",
+    "u": "Enterprise grocery AI consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Antuit.ai",
+    "p": "paid",
+    "d": "Retail supply chain AI",
+    "u": "Demand supply optimization",
+    "$": "Enterprise"
+  }
+]

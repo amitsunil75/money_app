@@ -1,0 +1,870 @@
+[
+  {
+    "n": "QuickBooks",
+    "p": "paid",
+    "d": "Small business accounting AI insights",
+    "u": "Shop P&L expense income",
+    "$": "Monthly"
+  },
+  {
+    "n": "Xero",
+    "p": "paid",
+    "d": "Cloud accounting invoicing",
+    "u": "Retail restaurant books",
+    "$": "Monthly"
+  },
+  {
+    "n": "FreshBooks",
+    "p": "paid",
+    "d": "Simple expense invoicing",
+    "u": "Solo shop owner accounting",
+    "$": "Monthly"
+  },
+  {
+    "n": "Wave",
+    "p": "free",
+    "d": "Free accounting invoicing",
+    "u": "Zero cost shop books",
+    "$": "Free"
+  },
+  {
+    "n": "Zoho Books",
+    "p": "freemium",
+    "d": "Indian GST accounting",
+    "u": "Shop GST filing prep",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Tally Prime",
+    "p": "paid",
+    "d": "India SME accounting standard",
+    "u": "Shop CA-ready accounts",
+    "$": "License"
+  },
+  {
+    "n": "Busy Accounting",
+    "p": "paid",
+    "d": "Indian business accounting",
+    "u": "Inventory linked accounts",
+    "$": "License"
+  },
+  {
+    "n": "Marg Accounting",
+    "p": "paid",
+    "d": "Integrated billing accounts India",
+    "u": "POS + books one system",
+    "$": "License"
+  },
+  {
+    "n": "Vyapar",
+    "p": "freemium",
+    "d": "Billing + basic reports India",
+    "u": "Micro shop finance track",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Khatabook",
+    "p": "freemium",
+    "d": "Credit + payment tracking",
+    "u": "Customer supplier udhar",
+    "$": "Free / paid"
+  },
+  {
+    "n": "OkCredit",
+    "p": "free",
+    "d": "Digital ledger India",
+    "u": "Track who owes shop",
+    "$": "Free"
+  },
+  {
+    "n": "Expensify",
+    "p": "freemium",
+    "d": "Receipt scan expense AI",
+    "u": "Scan shop purchase bills",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Ramp",
+    "p": "freemium",
+    "d": "Corporate card + expense AI",
+    "u": "Track shop card spending",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Brex",
+    "p": "freemium",
+    "d": "Business card expense automation",
+    "u": "Startup shop expense control",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Divvy",
+    "p": "paid",
+    "d": "Budget cards expense",
+    "u": "Department budget shop staff",
+    "$": "Paid"
+  },
+  {
+    "n": "Airbase",
+    "p": "paid",
+    "d": "Spend management AP",
+    "u": "Approve shop purchases",
+    "$": "Paid"
+  },
+  {
+    "n": "Spendesk",
+    "p": "paid",
+    "d": "Expense cards invoices EU",
+    "u": "Multi-employee shop expenses",
+    "$": "Paid"
+  },
+  {
+    "n": "Pleo",
+    "p": "paid",
+    "d": "Smart company cards",
+    "u": "Staff purchase control",
+    "$": "Paid"
+  },
+  {
+    "n": "Mint (Intuit)",
+    "p": "free",
+    "d": "Personal finance track ref",
+    "u": "Owner personal vs business split",
+    "$": "Free"
+  },
+  {
+    "n": "YNAB",
+    "p": "paid",
+    "d": "Budget every rupee method",
+    "u": "Strict shop cash flow budget",
+    "$": "Paid"
+  },
+  {
+    "n": "Monarch Money",
+    "p": "paid",
+    "d": "AI financial dashboard",
+    "u": "Aggregate accounts view",
+    "$": "Paid"
+  },
+  {
+    "n": "Copilot Money",
+    "p": "paid",
+    "d": "AI personal finance iOS",
+    "u": "Owner finance clarity",
+    "$": "Paid"
+  },
+  {
+    "n": "Rocket Money",
+    "p": "freemium",
+    "d": "Subscription cancel + budget",
+    "u": "Cut unused shop SaaS",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Truebill/Rocket",
+    "p": "freemium",
+    "d": "Find hidden subscriptions",
+    "u": "Reduce monthly tool costs",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Plaid",
+    "p": "paid",
+    "d": "Bank account connect API",
+    "u": "Build custom finance dashboard",
+    "$": "API"
+  },
+  {
+    "n": "Teller",
+    "p": "freemium",
+    "d": "Bank API open banking",
+    "u": "Auto import transactions",
+    "$": "Free tier"
+  },
+  {
+    "n": "Stripe Revenue Recognition",
+    "p": "paid",
+    "d": "Revenue accounting automation",
+    "u": "E-com shop revenue books",
+    "$": "Paid"
+  },
+  {
+    "n": "Bench",
+    "p": "paid",
+    "d": "Bookkeeping service AI-assisted",
+    "u": "Outsource shop bookkeeping",
+    "$": "Monthly"
+  },
+  {
+    "n": "Pilot",
+    "p": "paid",
+    "d": "Startup bookkeeping",
+    "u": "Done-for-you shop accounts",
+    "$": "Monthly"
+  },
+  {
+    "n": "inDinero",
+    "p": "paid",
+    "d": "Accounting CFO services",
+    "u": "Growing shop finance team",
+    "$": "Paid"
+  },
+  {
+    "n": "Botkeeper",
+    "p": "paid",
+    "d": "AI bookkeeping automation",
+    "u": "Automated categorization",
+    "$": "Paid"
+  },
+  {
+    "n": "Docyt",
+    "p": "paid",
+    "d": "AI accounting automation",
+    "u": "Real-time shop books",
+    "$": "Paid"
+  },
+  {
+    "n": "Dext",
+    "p": "paid",
+    "d": "Receipt invoice capture",
+    "u": "Supplier bill OCR",
+    "$": "Paid"
+  },
+  {
+    "n": "Hubdoc",
+    "p": "paid",
+    "d": "Document fetch accounting",
+    "u": "Auto pull utility bills",
+    "$": "Paid"
+  },
+  {
+    "n": "Bill.com",
+    "p": "paid",
+    "d": "Pay bills AP automation",
+    "u": "Pay distributors on time",
+    "$": "Paid"
+  },
+  {
+    "n": "Melio",
+    "p": "freemium",
+    "d": "Free B2B bill pay US model",
+    "u": "Schedule supplier payments",
+    "$": "Free / fees"
+  },
+  {
+    "n": "Tipalti",
+    "p": "paid",
+    "d": "Mass payment AP",
+    "u": "Multi-supplier payments",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Stampli",
+    "p": "paid",
+    "d": "AI invoice processing",
+    "u": "Approve pay invoices fast",
+    "$": "Paid"
+  },
+  {
+    "n": "MineralTree",
+    "p": "paid",
+    "d": "AP automation",
+    "u": "Invoice workflow shop",
+    "$": "Paid"
+  },
+  {
+    "n": "Coupa Pay",
+    "p": "paid",
+    "d": "Business payments platform",
+    "u": "Enterprise purchase pay",
+    "$": "Enterprise"
+  },
+  {
+    "n": "American Express Business",
+    "p": "paid",
+    "d": "Credit card rewards business",
+    "u": "Shop purchases earn points",
+    "$": "Annual fee"
+  },
+  {
+    "n": "Chase Ink Business",
+    "p": "paid",
+    "d": "Business credit card US",
+    "u": "Cashback shop inventory buys",
+    "$": "Annual fee"
+  },
+  {
+    "n": "HDFC Business Regalia",
+    "p": "paid",
+    "d": "Indian business credit card",
+    "u": "Shop expenses credit line",
+    "$": "Annual fee"
+  },
+  {
+    "n": "ICICI Business Card",
+    "p": "paid",
+    "d": "India SME credit card",
+    "u": "Purchase float 45 days",
+    "$": "Annual fee"
+  },
+  {
+    "n": "SBI Business Card",
+    "p": "paid",
+    "d": "India business credit",
+    "u": "Working capital purchases",
+    "$": "Annual fee"
+  },
+  {
+    "n": "Ramp Bill Pay",
+    "p": "freemium",
+    "d": "Pay bills from dashboard",
+    "u": "One place pay all suppliers",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Plastiq",
+    "p": "paid",
+    "d": "Pay any bill with card",
+    "u": "Credit card pay rent supplier",
+    "$": "Fee per payment"
+  },
+  {
+    "n": "ChatGPT",
+    "p": "freemium",
+    "d": "Explain P&L simple language",
+    "u": "Understand shop finances",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Claude",
+    "p": "freemium",
+    "d": "Draft CA query summaries",
+    "u": "Prepare tax question list",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Microsoft Copilot Excel",
+    "p": "freemium",
+    "d": "AI formulas expense sheets",
+    "u": "Build shop budget spreadsheet",
+    "$": "M365"
+  },
+  {
+    "n": "Google Sheets Gemini",
+    "p": "free",
+    "d": "Natural language spreadsheet",
+    "u": "Free expense tracker build",
+    "$": "Free"
+  },
+  {
+    "n": "Julius AI",
+    "p": "freemium",
+    "d": "Analyze CSV bank data",
+    "u": "Upload statement get insights",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Power BI",
+    "p": "freemium",
+    "d": "Shop finance dashboard",
+    "u": "Visualize daily cash flow",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Tableau",
+    "p": "paid",
+    "d": "Advanced finance analytics",
+    "u": "Multi-store financial BI",
+    "$": "Paid"
+  },
+  {
+    "n": "Looker Studio",
+    "p": "free",
+    "d": "Free P&L dashboard",
+    "u": "Connect Sheets live reports",
+    "$": "Free"
+  },
+  {
+    "n": "Fathom",
+    "p": "paid",
+    "d": "Financial analysis Xero/QBO",
+    "u": "Shop KPI tracking",
+    "$": "Paid"
+  },
+  {
+    "n": "Jirav",
+    "p": "paid",
+    "d": "FP&A forecasting SMB",
+    "u": "12-month shop cash forecast",
+    "$": "Paid"
+  },
+  {
+    "n": "Float",
+    "p": "paid",
+    "d": "Cash flow forecasting",
+    "u": "Will shop run out of cash",
+    "$": "Paid"
+  },
+  {
+    "n": "Pulse",
+    "p": "paid",
+    "d": "Cash flow app QBO",
+    "u": "Daily cash position",
+    "$": "Paid"
+  },
+  {
+    "n": "Runway",
+    "p": "freemium",
+    "d": "Financial modeling startup model",
+    "u": "Scenario plan shop expansion",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Causal",
+    "p": "freemium",
+    "d": "Financial modeling AI",
+    "u": "Model new branch ROI",
+    "$": "Free / paid"
+  },
+  {
+    "n": "PlanGuru",
+    "p": "paid",
+    "d": "Budget forecasting SMB",
+    "u": "Annual shop budget plan",
+    "$": "Paid"
+  },
+  {
+    "n": "LivePlan",
+    "p": "paid",
+    "d": "Business plan financials",
+    "u": "Bank loan business plan",
+    "$": "Paid"
+  },
+  {
+    "n": "Upmetrics",
+    "p": "freemium",
+    "d": "AI business plan writer",
+    "u": "Shop loan application plan",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Cleo",
+    "p": "freemium",
+    "d": "AI budgeting chatbot consumer",
+    "u": "Personal finance habit model",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Credit Karma",
+    "p": "free",
+    "d": "Credit score monitor",
+    "u": "Track business credit health",
+    "$": "Free"
+  },
+  {
+    "n": "Experian Business",
+    "p": "paid",
+    "d": "Business credit reports",
+    "u": "Monitor shop credit score",
+    "$": "Paid"
+  },
+  {
+    "n": "Dun & Bradstreet",
+    "p": "paid",
+    "d": "Business credit profile",
+    "u": "Build supplier credit trust",
+    "$": "Paid"
+  },
+  {
+    "n": "Nav",
+    "p": "freemium",
+    "d": "Business credit + loans match",
+    "u": "Find shop working capital loan",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Kabbage (Amex)",
+    "p": "paid",
+    "d": "Line of credit SMB",
+    "u": "Inventory purchase credit line",
+    "$": "Interest"
+  },
+  {
+    "n": "OnDeck",
+    "p": "paid",
+    "d": "Business term loans",
+    "u": "Shop expansion loan",
+    "$": "Interest"
+  },
+  {
+    "n": "Bajaj Finserv Business Loan",
+    "p": "paid",
+    "d": "India SME loans",
+    "u": "Kirana expansion capital",
+    "$": "Interest"
+  },
+  {
+    "n": "HDFC Business Loan",
+    "p": "paid",
+    "d": "India working capital",
+    "u": "Stock purchase loan",
+    "$": "Interest"
+  },
+  {
+    "n": "KhataBook Capital",
+    "p": "paid",
+    "d": "Loans for merchants India",
+    "u": "GST based shop loans",
+    "$": "Interest"
+  },
+  {
+    "n": "Indifi",
+    "p": "paid",
+    "d": "SMB loans India platform",
+    "u": "Restaurant retail finance",
+    "$": "Interest"
+  },
+  {
+    "n": "Lendingkart",
+    "p": "paid",
+    "d": "MSME loans India",
+    "u": "Quick shop inventory loan",
+    "$": "Interest"
+  },
+  {
+    "n": "GST Portal India",
+    "p": "free",
+    "d": "Official GST filing",
+    "u": "Compliance shop returns",
+    "$": "Free"
+  },
+  {
+    "n": "ClearTax",
+    "p": "freemium",
+    "d": "GST ITR filing India AI",
+    "u": "File shop GST easily",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Tax2Win",
+    "p": "freemium",
+    "d": "Tax filing India",
+    "u": "Owner ITR + business",
+    "$": "Free / paid"
+  },
+  {
+    "n": "TurboTax Business",
+    "p": "paid",
+    "d": "US business tax filing",
+    "u": "Annual tax prep shop",
+    "$": "Seasonal"
+  },
+  {
+    "n": "H&R Block Business",
+    "p": "paid",
+    "d": "Business tax services",
+    "u": "Outsource tax filing",
+    "$": "Paid"
+  },
+  {
+    "n": "Avalara",
+    "p": "paid",
+    "d": "Sales tax automation",
+    "u": "Multi-state tax compliance",
+    "$": "Paid"
+  },
+  {
+    "n": "TaxJar",
+    "p": "paid",
+    "d": "Sales tax calculation",
+    "u": "E-com shop tax auto",
+    "$": "Paid"
+  },
+  {
+    "n": "Stripe Tax",
+    "p": "paid",
+    "d": "Automatic tax calculation",
+    "u": "Online shop tax compliance",
+    "$": "Per transaction"
+  },
+  {
+    "n": "Notion AI",
+    "p": "freemium",
+    "d": "Expense policy docs",
+    "u": "Staff spending rules wiki",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Zapier",
+    "p": "freemium",
+    "d": "Bank to spreadsheet sync",
+    "u": "Auto daily transaction log",
+    "$": "Free / paid"
+  },
+  {
+    "n": "n8n",
+    "p": "free",
+    "d": "Custom finance automations",
+    "u": "Alert big credit card charge",
+    "$": "Free"
+  },
+  {
+    "n": "Make.com",
+    "p": "freemium",
+    "d": "Connect QBO to Slack alerts",
+    "u": "Daily sales summary auto",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Tally integration Zapier",
+    "p": "paid",
+    "d": "Sync Tally data",
+    "u": "Automate Indian shop reports",
+    "$": "Via Zapier"
+  },
+  {
+    "n": "Synder",
+    "p": "paid",
+    "d": "E-commerce accounting sync",
+    "u": "Amazon Shopify to QBO",
+    "$": "Paid"
+  },
+  {
+    "n": "A2X",
+    "p": "paid",
+    "d": "Amazon accounting automation",
+    "u": "Marketplace seller books",
+    "$": "Paid"
+  },
+  {
+    "n": "Link My Books",
+    "p": "paid",
+    "d": "Amazon eBay to Xero QBO",
+    "u": "Seller accounting auto",
+    "$": "Paid"
+  },
+  {
+    "n": "Gusto",
+    "p": "paid",
+    "d": "Payroll shop staff",
+    "u": "Pay employees + tax",
+    "$": "Monthly"
+  },
+  {
+    "n": "RazorpayX Payroll",
+    "p": "paid",
+    "d": "India payroll automation",
+    "u": "Shop staff salary + compliance",
+    "$": "Paid"
+  },
+  {
+    "n": "GreytHR",
+    "p": "paid",
+    "d": "India HR payroll",
+    "u": "Small shop team payroll",
+    "$": "Paid"
+  },
+  {
+    "n": "Wallet by BudgetBakers",
+    "p": "freemium",
+    "d": "Expense budget app",
+    "u": "Personal shop expense split",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Money Manager",
+    "p": "free",
+    "d": "Simple expense tracker app",
+    "u": "Daily shop cash in out",
+    "$": "Free"
+  },
+  {
+    "n": "Monefy",
+    "p": "freemium",
+    "d": "Visual expense tracker",
+    "u": "Quick daily expense log",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Spendee",
+    "p": "freemium",
+    "d": "Shared wallet shop partners",
+    "u": "Partners track joint expenses",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Goodbudget",
+    "p": "freemium",
+    "d": "Envelope budgeting method",
+    "u": "Allocate shop expense envelopes",
+    "$": "Free / paid"
+  },
+  {
+    "n": "PocketGuard",
+    "p": "freemium",
+    "d": "AI how much safe to spend",
+    "u": "Owner personal safe spend",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Personal Capital",
+    "p": "free",
+    "d": "Wealth dashboard",
+    "u": "Owner net worth track",
+    "$": "Free"
+  },
+  {
+    "n": "Toshl Finance",
+    "p": "freemium",
+    "d": "Fun expense tracking",
+    "u": "Tag shop vs personal",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Banktrack",
+    "p": "paid",
+    "d": "Multi-bank dashboard India",
+    "u": "All accounts one view",
+    "$": "Paid"
+  },
+  {
+    "n": "Perfios",
+    "p": "paid",
+    "d": "Bank statement analysis India",
+    "u": "Loan application statement analysis",
+    "$": "Paid"
+  },
+  {
+    "n": "Finbox",
+    "p": "paid",
+    "d": "Bank data API India lending",
+    "u": "Cash flow based lending",
+    "$": "API"
+  },
+  {
+    "n": "Cred",
+    "p": "freemium",
+    "d": "Credit card bill pay rewards India",
+    "u": "Pay CC bills get rewards",
+    "$": "Free app"
+  },
+  {
+    "n": "Cheq",
+    "p": "free",
+    "d": "Credit card bill pay India",
+    "u": "Manage multiple CC bills",
+    "$": "Free"
+  },
+  {
+    "n": "BillDesk",
+    "p": "paid",
+    "d": "Bill payment platform India",
+    "u": "Pay utilities shop bills",
+    "$": "Fees"
+  },
+  {
+    "n": "Paytm Bill Pay",
+    "p": "free",
+    "d": "Utility credit card bills India",
+    "u": "One app pay all bills",
+    "$": "Free"
+  },
+  {
+    "n": "PhonePe Bill Pay",
+    "p": "free",
+    "d": "CC utility bill payment India",
+    "u": "Never miss CC due date",
+    "$": "Free"
+  },
+  {
+    "n": "CRED Mint (ref)",
+    "p": "freemium",
+    "d": "CC rewards model",
+    "u": "Optimize card payments",
+    "$": "Free"
+  },
+  {
+    "n": "TallyPrime Reports",
+    "p": "paid",
+    "d": "Built-in financial reports India",
+    "u": "Balance sheet P&L shop",
+    "$": "With Tally"
+  },
+  {
+    "n": "SAP Concur",
+    "p": "paid",
+    "d": "Enterprise expense travel",
+    "u": "Multi-branch expense policy",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Expensya",
+    "p": "paid",
+    "d": "Expense report automation",
+    "u": "Field staff expense reports",
+    "$": "Paid"
+  },
+  {
+    "n": "Certify",
+    "p": "paid",
+    "d": "Expense management Emburse",
+    "u": "Corporate card reconciliation",
+    "$": "Paid"
+  },
+  {
+    "n": "Concur Expense",
+    "p": "paid",
+    "d": "Receipt to report AI",
+    "u": "Automated expense reports",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Foreceipt",
+    "p": "free",
+    "d": "Receipt scan expense app",
+    "u": "Mobile snap shop receipts",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Receipt Bank (Dext)",
+    "p": "paid",
+    "d": "Receipt to accounting",
+    "u": "Zero manual data entry",
+    "$": "Paid"
+  },
+  {
+    "n": "Shoeboxed",
+    "p": "paid",
+    "d": "Mail receipts digitize",
+    "u": "Outsource receipt scanning",
+    "$": "Paid"
+  },
+  {
+    "n": "Everlance",
+    "p": "freemium",
+    "d": "Mileage expense track",
+    "u": "Delivery vehicle expense log",
+    "$": "Free / paid"
+  },
+  {
+    "n": "MileIQ",
+    "p": "paid",
+    "d": "Automatic mileage log",
+    "u": "Shop delivery trip deduction",
+    "$": "Paid"
+  },
+  {
+    "n": "Gridlex",
+    "p": "freemium",
+    "d": "All-in-one CRM accounting",
+    "u": "Small shop unified platform",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Odoo Accounting",
+    "p": "freemium",
+    "d": "Open ERP accounting module",
+    "u": "Shop ERP + finance one",
+    "$": "Free OSS / paid"
+  }
+]

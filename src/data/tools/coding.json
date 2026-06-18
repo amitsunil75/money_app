@@ -1,0 +1,772 @@
+[
+  {
+    "n": "Cursor",
+    "p": "freemium",
+    "d": "AI-native code editor with agent mode",
+    "u": "Freelance dev 3x faster",
+    "$": "Free / Pro $20/mo"
+  },
+  {
+    "n": "GitHub Copilot",
+    "p": "paid",
+    "d": "AI pair programmer in VS Code, JetBrains",
+    "u": "Bill more dev hours to clients",
+    "$": "$10+/mo"
+  },
+  {
+    "n": "Codeium",
+    "p": "free",
+    "d": "Free AI autocomplete for 70+ languages",
+    "u": "Zero-cost coding assistant",
+    "$": "Free / Teams paid"
+  },
+  {
+    "n": "Tabnine",
+    "p": "freemium",
+    "d": "Privacy-focused AI code completion",
+    "u": "Enterprise dev consulting",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Amazon Q Developer",
+    "p": "freemium",
+    "d": "AWS AI coding and cloud assistant",
+    "u": "Cloud freelance projects",
+    "$": "Free tier / paid"
+  },
+  {
+    "n": "Replit Agent",
+    "p": "freemium",
+    "d": "Build full apps from natural language",
+    "u": "Sell quick MVPs to clients",
+    "$": "Free / Replit plans"
+  },
+  {
+    "n": "Bolt.new",
+    "p": "freemium",
+    "d": "Full-stack app generator in browser",
+    "u": "Prototype websites for pay",
+    "$": "Free / paid tokens"
+  },
+  {
+    "n": "v0 (Vercel)",
+    "p": "freemium",
+    "d": "AI React/Tailwind UI generator",
+    "u": "Frontend component freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Lovable",
+    "p": "freemium",
+    "d": "AI full-stack web app builder",
+    "u": "Client web apps without team",
+    "$": "Free / subscription"
+  },
+  {
+    "n": "Windsurf (Codeium)",
+    "p": "freemium",
+    "d": "Agentic IDE with cascade flows",
+    "u": "Solo developer agency",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Cody (Sourcegraph)",
+    "p": "freemium",
+    "d": "AI that understands entire codebase",
+    "u": "Large codebase consulting",
+    "$": "Free / Enterprise"
+  },
+  {
+    "n": "Continue.dev",
+    "p": "free",
+    "d": "Open-source Copilot alternative",
+    "u": "Custom AI dev setup",
+    "$": "Free OSS"
+  },
+  {
+    "n": "Aider",
+    "p": "free",
+    "d": "Terminal AI pair programming",
+    "u": "CLI-focused dev workflow",
+    "$": "Free / API costs"
+  },
+  {
+    "n": "Phind",
+    "p": "freemium",
+    "d": "AI search engine for developers",
+    "u": "Debug faster, take more gigs",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Blackbox AI",
+    "p": "freemium",
+    "d": "Code search, autocomplete, agent",
+    "u": "Quick code generation service",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Mutable.ai",
+    "p": "freemium",
+    "d": "AI wiki and codebase documentation",
+    "u": "Code documentation freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Sweep AI",
+    "p": "freemium",
+    "d": "AI handles GitHub issues and PRs",
+    "u": "Open-source maintenance gigs",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Devin (Cognition)",
+    "p": "paid",
+    "d": "Autonomous AI software engineer",
+    "u": "High-end automation projects",
+    "$": "Enterprise"
+  },
+  {
+    "n": "JetBrains AI Assistant",
+    "p": "paid",
+    "d": "AI in IntelliJ, PyCharm, WebStorm",
+    "u": "Professional Java/Python dev",
+    "$": "Subscription add-on"
+  },
+  {
+    "n": "Visual Studio IntelliCode",
+    "p": "free",
+    "d": "Microsoft AI-assisted development",
+    "u": "Free .NET/C# assistance",
+    "$": "Free"
+  },
+  {
+    "n": "Sourcery",
+    "p": "freemium",
+    "d": "AI code refactoring for Python",
+    "u": "Code quality consulting",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Bito AI",
+    "p": "freemium",
+    "d": "AI code assistant for teams",
+    "u": "Team dev productivity setup",
+    "$": "Free / paid"
+  },
+  {
+    "n": "AskCodi",
+    "p": "freemium",
+    "d": "AI code generation workspace",
+    "u": "Multi-language freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "CodeGPT",
+    "p": "freemium",
+    "d": "GPT extension for VS Code",
+    "u": "Budget Copilot alternative",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Supermaven",
+    "p": "freemium",
+    "d": "Fast million-token context completion",
+    "u": "Large file editing gigs",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Pieces for Developers",
+    "p": "freemium",
+    "d": "AI code snippet manager + copilot",
+    "u": "Developer productivity consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Fig",
+    "p": "freemium",
+    "d": "Terminal autocomplete with AI",
+    "u": "DevOps workflow speed",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Warp Terminal",
+    "p": "freemium",
+    "d": "AI-powered modern terminal",
+    "u": "DevOps freelance efficiency",
+    "$": "Free / paid"
+  },
+  {
+    "n": "GitLab Duo",
+    "p": "paid",
+    "d": "AI across GitLab DevSecOps",
+    "u": "Enterprise pipeline consulting",
+    "$": "Ultimate tier"
+  },
+  {
+    "n": "GitHub Copilot Workspace",
+    "p": "paid",
+    "d": "Issue to PR autonomous workflow",
+    "u": "End-to-end feature delivery",
+    "$": "Copilot plans"
+  },
+  {
+    "n": "OpenAI Codex",
+    "p": "paid",
+    "d": "Cloud-based coding agent API",
+    "u": "Build coding automation products",
+    "$": "API usage"
+  },
+  {
+    "n": "Claude Code",
+    "p": "paid",
+    "d": "Anthropic terminal coding agent",
+    "u": "Complex refactoring projects",
+    "$": "Claude Pro/API"
+  },
+  {
+    "n": "Gemini Code Assist",
+    "p": "freemium",
+    "d": "Google AI coding in IDE and cloud",
+    "u": "GCP project development",
+    "$": "Free / paid"
+  },
+  {
+    "n": "MCP (Model Context Protocol)",
+    "p": "free",
+    "d": "Connect AI to dev tools standard",
+    "u": "Build AI dev integrations",
+    "$": "Free OSS"
+  },
+  {
+    "n": "LangChain",
+    "p": "free",
+    "d": "Framework for LLM applications",
+    "u": "AI app freelance development",
+    "$": "Free OSS"
+  },
+  {
+    "n": "LlamaIndex",
+    "p": "free",
+    "d": "Data framework for RAG apps",
+    "u": "Custom AI search products",
+    "$": "Free OSS"
+  },
+  {
+    "n": "Dify",
+    "p": "free",
+    "d": "Open-source LLM app builder",
+    "u": "Deploy AI apps for clients",
+    "$": "Free self-host"
+  },
+  {
+    "n": "Flowise",
+    "p": "free",
+    "d": "Visual LangChain flow builder",
+    "u": "No-code AI backend setup",
+    "$": "Free"
+  },
+  {
+    "n": "AutoGen (Microsoft)",
+    "p": "free",
+    "d": "Multi-agent conversation framework",
+    "u": "Agent system consulting",
+    "$": "Free OSS"
+  },
+  {
+    "n": "CrewAI",
+    "p": "free",
+    "d": "Role-based AI agent orchestration",
+    "u": "Automated workflow products",
+    "$": "Free OSS"
+  },
+  {
+    "n": "LangGraph",
+    "p": "free",
+    "d": "Stateful agent workflow graphs",
+    "u": "Complex AI product dev",
+    "$": "Free OSS"
+  },
+  {
+    "n": "Hugging Face",
+    "p": "freemium",
+    "d": "Model hub, Spaces, Inference API",
+    "u": "Deploy ML models for clients",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Replicate",
+    "p": "freemium",
+    "d": "Run ML models via simple API",
+    "u": "AI backend integration service",
+    "$": "Pay per run"
+  },
+  {
+    "n": "Modal",
+    "p": "freemium",
+    "d": "Serverless GPU for AI code",
+    "u": "Scale AI apps cheaply",
+    "$": "Free credits / usage"
+  },
+  {
+    "n": "Together AI",
+    "p": "freemium",
+    "d": "Fast open-model inference API",
+    "u": "Cheap LLM backend for apps",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Groq",
+    "p": "freemium",
+    "d": "Ultra-fast LLM inference chip",
+    "u": "Real-time AI app development",
+    "$": "Generous free tier"
+  },
+  {
+    "n": "OpenRouter",
+    "p": "freemium",
+    "d": "One API for all LLM models",
+    "u": "Multi-model SaaS products",
+    "$": "Pay per token"
+  },
+  {
+    "n": "Supabase",
+    "p": "freemium",
+    "d": "Postgres backend with AI vectors",
+    "u": "Full-stack app freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Firebase Studio",
+    "p": "freemium",
+    "d": "Google full-stack with Gemini AI",
+    "u": "Mobile/web app projects",
+    "$": "Free tier / paid"
+  },
+  {
+    "n": "Vercel v0 + Deploy",
+    "p": "freemium",
+    "d": "Generate and deploy React apps",
+    "u": "Landing page client work",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Netlify AI",
+    "p": "freemium",
+    "d": "Deploy and build with AI assist",
+    "u": "Static site freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Railway",
+    "p": "freemium",
+    "d": "Simple cloud deploy for devs",
+    "u": "Host client apps quickly",
+    "$": "Free credits / usage"
+  },
+  {
+    "n": "Render",
+    "p": "freemium",
+    "d": "Cloud hosting with easy deploy",
+    "u": "Backend hosting for clients",
+    "$": "Free tier / paid"
+  },
+  {
+    "n": "Docker AI",
+    "p": "freemium",
+    "d": "AI assists Dockerfile and compose",
+    "u": "DevOps container consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Kubernetes GPT",
+    "p": "free",
+    "d": "AI troubleshoots K8s clusters",
+    "u": "Cloud infrastructure gigs",
+    "$": "Free OSS"
+  },
+  {
+    "n": "Terraform AI",
+    "p": "freemium",
+    "d": "AI generates infrastructure as code",
+    "u": "IaC consulting services",
+    "$": "Various tools"
+  },
+  {
+    "n": "Pulumi AI",
+    "p": "freemium",
+    "d": "Natural language to cloud infra",
+    "u": "Cloud setup freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Snyk AI",
+    "p": "freemium",
+    "d": "AI security scanning for code",
+    "u": "Security audit services",
+    "$": "Free / paid"
+  },
+  {
+    "n": "SonarQube AI",
+    "p": "freemium",
+    "d": "AI code quality and security",
+    "u": "Code review consulting",
+    "$": "Free / Enterprise"
+  },
+  {
+    "n": "CodeRabbit",
+    "p": "freemium",
+    "d": "AI pull request reviewer",
+    "u": "Dev team quality setup",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Graphite",
+    "p": "freemium",
+    "d": "AI stacked PRs and code review",
+    "u": "Engineering workflow consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Mintlify",
+    "p": "freemium",
+    "d": "AI documentation generator",
+    "u": "API docs freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Swimm",
+    "p": "freemium",
+    "d": "AI code documentation sync",
+    "u": "Dev docs as a service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Documatic",
+    "p": "freemium",
+    "d": "Auto-generate code documentation",
+    "u": "Documentation packages",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Testim",
+    "p": "paid",
+    "d": "AI-powered test automation",
+    "u": "QA automation consulting",
+    "$": "Paid"
+  },
+  {
+    "n": "Mabl",
+    "p": "paid",
+    "d": "AI end-to-end test automation",
+    "u": "Test suite setup service",
+    "$": "Paid"
+  },
+  {
+    "n": "Diffblue Cover",
+    "p": "paid",
+    "d": "AI generates Java unit tests",
+    "u": "Java test coverage gigs",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Codium AI",
+    "p": "freemium",
+    "d": "AI test generation for code",
+    "u": "Test writing freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Qodo (Codium)",
+    "p": "freemium",
+    "d": "AI code integrity and tests",
+    "u": "Quality assurance dev work",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Meticulous AI",
+    "p": "freemium",
+    "d": "AI visual regression testing",
+    "u": "Frontend QA services",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Playwright Codegen AI",
+    "p": "free",
+    "d": "Microsoft browser test recorder",
+    "u": "E2E test setup freelance",
+    "$": "Free"
+  },
+  {
+    "n": "Cypress AI",
+    "p": "freemium",
+    "d": "AI assists frontend testing",
+    "u": "Web app testing gigs",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Postman AI",
+    "p": "freemium",
+    "d": "AI API testing and documentation",
+    "u": "API development freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Hoppscotch AI",
+    "p": "free",
+    "d": "Open API client with AI",
+    "u": "API testing consulting",
+    "$": "Free"
+  },
+  {
+    "n": "Swagger AI",
+    "p": "freemium",
+    "d": "AI OpenAPI spec generation",
+    "u": "API design services",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Figma Dev Mode AI",
+    "p": "freemium",
+    "d": "Design to code handoff AI",
+    "u": "Design-to-code freelance",
+    "$": "Figma plans"
+  },
+  {
+    "n": "Anima",
+    "p": "freemium",
+    "d": "Figma/Sketch to React code",
+    "u": "UI implementation gigs",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Locofy",
+    "p": "freemium",
+    "d": "Design to production frontend code",
+    "u": "Fast frontend delivery",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Builder.io",
+    "p": "freemium",
+    "d": "Visual headless CMS with AI",
+    "u": "Marketing site development",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Webflow AI",
+    "p": "freemium",
+    "d": "AI site builder and CMS",
+    "u": "No-code client websites",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Framer AI",
+    "p": "freemium",
+    "d": "Prompt to website design",
+    "u": "Premium landing pages",
+    "$": "Free / paid"
+  },
+  {
+    "n": "10Web AI",
+    "p": "freemium",
+    "d": "AI WordPress site builder",
+    "u": "WordPress freelance",
+    "$": "Trial / paid"
+  },
+  {
+    "n": "Durable AI",
+    "p": "freemium",
+    "d": "Instant business website generator",
+    "u": "Quick site packages",
+    "$": "Free / paid"
+  },
+  {
+    "n": "SQL AI (AI2SQL)",
+    "p": "freemium",
+    "d": "Natural language to SQL queries",
+    "u": "Database consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Text2SQL",
+    "p": "freemium",
+    "d": "AI converts questions to SQL",
+    "u": "Data analyst freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Chat2DB",
+    "p": "freemium",
+    "d": "AI database client and SQL gen",
+    "u": "DB admin services",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Snowflake Copilot",
+    "p": "paid",
+    "d": "AI SQL in Snowflake data cloud",
+    "u": "Data engineering consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Databricks AI",
+    "p": "paid",
+    "d": "ML and data AI on lakehouse",
+    "u": "Data science freelance",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Hex AI",
+    "p": "freemium",
+    "d": "AI data notebook for analytics",
+    "u": "Analytics dashboard gigs",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Julius AI",
+    "p": "freemium",
+    "d": "Chat-based data analysis",
+    "u": "Excel/data report service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Unity Muse",
+    "p": "paid",
+    "d": "AI for Unity game development",
+    "u": "Indie game dev freelance",
+    "$": "Unity subscription"
+  },
+  {
+    "n": "Unity Sentis",
+    "p": "free",
+    "d": "Run AI models in Unity games",
+    "u": "Game AI integration",
+    "$": "Free"
+  },
+  {
+    "n": "Roblox Studio AI",
+    "p": "freemium",
+    "d": "AI assists Roblox game creation",
+    "u": "Roblox dev commissions",
+    "$": "Free / marketplace"
+  },
+  {
+    "n": "Scenario",
+    "p": "freemium",
+    "d": "AI game asset generation",
+    "u": "Game art freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Blockade Labs",
+    "p": "freemium",
+    "d": "AI 360 skybox for games",
+    "u": "Game environment art",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Scratch AI extensions",
+    "p": "free",
+    "d": "AI blocks for beginner coding",
+    "u": "Kids coding tutoring",
+    "$": "Free"
+  },
+  {
+    "n": "GitHub Spark",
+    "p": "freemium",
+    "d": "Natural language micro app builder",
+    "u": "Micro-SaaS products",
+    "$": "Copilot tier"
+  },
+  {
+    "n": "Same.dev",
+    "p": "freemium",
+    "d": "Clone any website with AI",
+    "u": "Landing page replication",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Marblism",
+    "p": "freemium",
+    "d": "AI SaaS boilerplate generator",
+    "u": "Launch SaaS for clients fast",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Create.xyz",
+    "p": "freemium",
+    "d": "AI mini-app builder",
+    "u": "Simple tool products",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Tempo Labs",
+    "p": "freemium",
+    "d": "AI React IDE with visual edit",
+    "u": "React component freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Softgen",
+    "p": "freemium",
+    "d": "AI full-stack with Firebase",
+    "u": "Firebase app projects",
+    "$": "Free / paid"
+  },
+  {
+    "n": "GPT Engineer",
+    "p": "free",
+    "d": "Open-source AI app generator",
+    "u": "Custom AI tool building",
+    "$": "Free / API costs"
+  },
+  {
+    "n": "MetaGPT",
+    "p": "free",
+    "d": "Multi-agent software company sim",
+    "u": "Automated dev experiments",
+    "$": "Free OSS"
+  },
+  {
+    "n": "OpenDevin",
+    "p": "free",
+    "d": "Open-source autonomous coder",
+    "u": "Self-hosted dev agent",
+    "$": "Free OSS"
+  },
+  {
+    "n": "Plandex",
+    "p": "free",
+    "d": "AI coding agent for large tasks",
+    "u": "Complex project automation",
+    "$": "Free / API"
+  },
+  {
+    "n": "Mentat",
+    "p": "free",
+    "d": "Open-source AI coding assistant",
+    "u": "Multi-file edit automation",
+    "$": "Free OSS"
+  },
+  {
+    "n": "Refact.ai",
+    "p": "freemium",
+    "d": "Open-source self-hosted copilot",
+    "u": "Private AI coding setup",
+    "$": "Free / Enterprise"
+  },
+  {
+    "n": "Tabby",
+    "p": "free",
+    "d": "Self-hosted code completion server",
+    "u": "Team AI coding infra",
+    "$": "Free OSS"
+  },
+  {
+    "n": "FauxPilot",
+    "p": "free",
+    "d": "Self-hosted Copilot alternative",
+    "u": "Privacy coding for clients",
+    "$": "Free OSS"
+  }
+]

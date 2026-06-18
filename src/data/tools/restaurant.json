@@ -1,0 +1,744 @@
+[
+  {
+    "n": "Toast POS",
+    "p": "paid",
+    "d": "Restaurant POS, kitchen display, AI insights",
+    "u": "Full restaurant billing stack",
+    "$": "Monthly"
+  },
+  {
+    "n": "Petpooja",
+    "p": "freemium",
+    "d": "Indian restaurant POS, Zomato/Swiggy sync",
+    "u": "Local restaurant billing India",
+    "$": "Free tier / paid"
+  },
+  {
+    "n": "Posist",
+    "p": "paid",
+    "d": "Cloud restaurant POS multi-outlet",
+    "u": "Chain restaurant management",
+    "$": "Subscription"
+  },
+  {
+    "n": "Restroworks",
+    "p": "paid",
+    "d": "Restaurant ERP inventory recipes",
+    "u": "Food cost control AI reports",
+    "$": "Paid"
+  },
+  {
+    "n": "UrbanPiper",
+    "p": "paid",
+    "d": "Aggregator order hub Swiggy/Zomato",
+    "u": "Single dashboard all delivery apps",
+    "$": "Paid"
+  },
+  {
+    "n": "Rista",
+    "p": "paid",
+    "d": "QSR POS and analytics India",
+    "u": "Quick service restaurant ops",
+    "$": "Paid"
+  },
+  {
+    "n": "ChatGPT",
+    "p": "freemium",
+    "d": "Menu descriptions, reply templates",
+    "u": "Write menu copy and offers",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Canva",
+    "p": "freemium",
+    "d": "Menu design, festival posters",
+    "u": "Restaurant promo creatives",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "MenuTiger",
+    "p": "freemium",
+    "d": "QR digital menu builder",
+    "u": "Contactless restaurant menu",
+    "$": "Free / paid"
+  },
+  {
+    "n": "GloriaFood",
+    "p": "freemium",
+    "d": "Free online ordering for restaurants",
+    "u": "Own website orders no commission",
+    "$": "Free / paid add-ons"
+  },
+  {
+    "n": "Owner.com",
+    "p": "paid",
+    "d": "Restaurant website + SEO AI",
+    "u": "Direct orders bypass aggregators",
+    "$": "Monthly"
+  },
+  {
+    "n": "Popmenu",
+    "p": "paid",
+    "d": "AI menu marketing for restaurants",
+    "u": "Engage diners online",
+    "$": "Paid"
+  },
+  {
+    "n": "MarketMan",
+    "p": "paid",
+    "d": "Restaurant inventory and purchasing",
+    "u": "Track ingredient costs",
+    "$": "Paid"
+  },
+  {
+    "n": "Apicbase",
+    "p": "paid",
+    "d": "Recipe costing and inventory",
+    "u": "Fine dining food cost AI",
+    "$": "Paid"
+  },
+  {
+    "n": "MarginEdge",
+    "p": "paid",
+    "d": "Invoice scanning restaurant AP",
+    "u": "Automate supplier bills",
+    "$": "Paid"
+  },
+  {
+    "n": "BlueCart",
+    "p": "freemium",
+    "d": "Restaurant ordering from suppliers",
+    "u": "Streamline purchase orders",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Choco",
+    "p": "freemium",
+    "d": "WhatsApp supplier ordering EU/global",
+    "u": "Restaurant purchase chat orders",
+    "$": "Free / paid"
+  },
+  {
+    "n": "7shifts",
+    "p": "freemium",
+    "d": "AI staff scheduling restaurants",
+    "u": "Optimize waiter shifts",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Deputy",
+    "p": "freemium",
+    "d": "Shift scheduling and timesheets",
+    "u": "Restaurant labor planning",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "HotSchedules",
+    "p": "paid",
+    "d": "Restaurant workforce management",
+    "u": "Large restaurant staff AI schedule",
+    "$": "Paid"
+  },
+  {
+    "n": "Harri",
+    "p": "paid",
+    "d": "Hospitality hiring platform",
+    "u": "Recruit restaurant staff",
+    "$": "Paid"
+  },
+  {
+    "n": "Wingstop AI (ref)",
+    "p": "paid",
+    "d": "Voice AI ordering drive-thru model",
+    "u": "Inspire phone order automation",
+    "$": "Enterprise"
+  },
+  {
+    "n": "SoundHound for Restaurants",
+    "p": "paid",
+    "d": "Voice AI phone orders",
+    "u": "Automate restaurant phone-in orders",
+    "$": "Paid"
+  },
+  {
+    "n": "Presto Voice",
+    "p": "paid",
+    "d": "Drive-thru and phone AI ordering",
+    "u": "Reduce staff order taking",
+    "$": "Paid"
+  },
+  {
+    "n": "Kea",
+    "p": "paid",
+    "d": "AI phone ordering for restaurants",
+    "u": "Never miss phone orders",
+    "$": "Paid"
+  },
+  {
+    "n": "Conversica",
+    "p": "paid",
+    "d": "AI follow-up for catering leads",
+    "u": "Catering inquiry automation",
+    "$": "Paid"
+  },
+  {
+    "n": "OpenTable",
+    "p": "freemium",
+    "d": "Reservations and guest CRM",
+    "u": "Fine dining table bookings",
+    "$": "Free / fees"
+  },
+  {
+    "n": "Resy",
+    "p": "freemium",
+    "d": "Reservation platform",
+    "u": "Premium restaurant bookings",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Tock",
+    "p": "paid",
+    "d": "Prepaid reservations experiences",
+    "u": "Tasting menu prepaid seats",
+    "$": "Fees"
+  },
+  {
+    "n": "Zomato Base",
+    "p": "freemium",
+    "d": "Restaurant partner dashboard India",
+    "u": "Manage delivery listings",
+    "$": "Commission model"
+  },
+  {
+    "n": "Swiggy Partner",
+    "p": "freemium",
+    "d": "Delivery partner app India",
+    "u": "Restaurant delivery orders",
+    "$": "Commission"
+  },
+  {
+    "n": "Uber Eats Manager",
+    "p": "free",
+    "d": "Delivery analytics dashboard",
+    "u": "Track delivery performance",
+    "$": "Commission"
+  },
+  {
+    "n": "DoorDash Storefront",
+    "p": "freemium",
+    "d": "Own ordering page",
+    "u": "Direct delivery orders",
+    "$": "Fees"
+  },
+  {
+    "n": "Otter",
+    "p": "paid",
+    "d": "Delivery app order aggregator",
+    "u": "One tablet all delivery apps",
+    "$": "Monthly"
+  },
+  {
+    "n": "Deliverect",
+    "p": "paid",
+    "d": "Multi-channel restaurant orders",
+    "u": "Sync menu all platforms",
+    "$": "Paid"
+  },
+  {
+    "n": "ChowNow",
+    "p": "paid",
+    "d": "Commission-free online ordering",
+    "u": "Restaurant branded ordering",
+    "$": "Monthly"
+  },
+  {
+    "n": "Square Online",
+    "p": "freemium",
+    "d": "Restaurant online ordering",
+    "u": "Pickup and delivery own site",
+    "$": "Free / fees"
+  },
+  {
+    "n": "Clover POS",
+    "p": "paid",
+    "d": "Restaurant POS with apps",
+    "u": "Cafe/restaurant billing",
+    "$": "Hardware+software"
+  },
+  {
+    "n": "TouchBistro",
+    "p": "paid",
+    "d": "iPad POS for restaurants",
+    "u": "Full-service restaurant POS",
+    "$": "Monthly"
+  },
+  {
+    "n": "Lightspeed Restaurant",
+    "p": "paid",
+    "d": "Restaurant POS and floor plans",
+    "u": "Table service management",
+    "$": "Monthly"
+  },
+  {
+    "n": "Revel Systems",
+    "p": "paid",
+    "d": "Enterprise restaurant POS",
+    "u": "Multi-location restaurant chain",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Upserve",
+    "p": "paid",
+    "d": "POS + guest intelligence",
+    "u": "Restaurant CRM from POS data",
+    "$": "Paid"
+  },
+  {
+    "n": "BentoBox",
+    "p": "paid",
+    "d": "Restaurant website + ordering",
+    "u": "SEO website for restaurant",
+    "$": "Monthly"
+  },
+  {
+    "n": "SpotHopper",
+    "p": "paid",
+    "d": "Restaurant marketing websites",
+    "u": "Local restaurant web presence",
+    "$": "Monthly"
+  },
+  {
+    "n": "Milestone",
+    "p": "paid",
+    "d": "Restaurant local SEO",
+    "u": "Rank restaurant near me",
+    "$": "Paid"
+  },
+  {
+    "n": "Birdeye Restaurants",
+    "p": "paid",
+    "d": "Review generation dining",
+    "u": "Get Google restaurant reviews",
+    "$": "Paid"
+  },
+  {
+    "n": "Grade.us",
+    "p": "paid",
+    "d": "Review requests for restaurants",
+    "u": "Boost restaurant ratings",
+    "$": "Paid"
+  },
+  {
+    "n": "Yelp Guest Manager",
+    "p": "paid",
+    "d": "Waitlist and reservations",
+    "u": "Walk-in restaurant queue",
+    "$": "Paid"
+  },
+  {
+    "n": "Google Food Ordering",
+    "p": "free",
+    "d": "Order with Google integration",
+    "u": "Restaurant discover on Maps",
+    "$": "Free"
+  },
+  {
+    "n": "Meta Ads for Restaurants",
+    "p": "paid",
+    "d": "Local restaurant Facebook ads",
+    "u": "Drive dine-in and delivery",
+    "$": "Ad spend"
+  },
+  {
+    "n": "AdCreative.ai",
+    "p": "freemium",
+    "d": "Food ad creative variants",
+    "u": "Restaurant delivery ad images",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "CapCut",
+    "p": "free",
+    "d": "Food Reels and promo videos",
+    "u": "Restaurant Instagram content",
+    "$": "Free"
+  },
+  {
+    "n": "Pictory",
+    "p": "freemium",
+    "d": "Menu item promo videos",
+    "u": "Daily special video posts",
+    "$": "Trial / paid"
+  },
+  {
+    "n": "Photoroom",
+    "p": "freemium",
+    "d": "Food photo enhancement",
+    "u": "Delivery app menu photos",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Adobe Lightroom",
+    "p": "paid",
+    "d": "Food photography edit AI",
+    "u": "Professional menu photography",
+    "$": "Paid"
+  },
+  {
+    "n": "Plate IQ",
+    "p": "paid",
+    "d": "Invoice OCR for restaurants",
+    "u": "Scan supplier invoices auto",
+    "$": "Paid"
+  },
+  {
+    "n": "xtraCHEF",
+    "p": "paid",
+    "d": "Recipe costing Toast integration",
+    "u": "Track dish profitability",
+    "$": "Paid"
+  },
+  {
+    "n": "Craftable",
+    "p": "paid",
+    "d": "Bev inventory restaurants bars",
+    "u": "Bar liquor cost control",
+    "$": "Paid"
+  },
+  {
+    "n": "BevSpot",
+    "p": "paid",
+    "d": "Bar inventory AI",
+    "u": "Reduce bar wastage",
+    "$": "Paid"
+  },
+  {
+    "n": "WISK",
+    "p": "paid",
+    "d": "AI bar inventory counting",
+    "u": "Nightclub bar stock audit",
+    "$": "Paid"
+  },
+  {
+    "n": "Partender",
+    "p": "paid",
+    "d": "Mobile bar inventory",
+    "u": "Quick bar stock counts",
+    "$": "Paid"
+  },
+  {
+    "n": "Compeat",
+    "p": "paid",
+    "d": "Restaurant accounting suite",
+    "u": "Full back-office restaurant",
+    "$": "Paid"
+  },
+  {
+    "n": "Restaurant365",
+    "p": "paid",
+    "d": "Accounting + ops cloud",
+    "u": "Multi-unit restaurant finance",
+    "$": "Paid"
+  },
+  {
+    "n": "QuickBooks Restaurant",
+    "p": "paid",
+    "d": "Books for food business",
+    "u": "Restaurant P&L tracking",
+    "$": "Monthly"
+  },
+  {
+    "n": "Zenput",
+    "p": "paid",
+    "d": "Ops checklists restaurants",
+    "u": "Franchise quality audits",
+    "$": "Paid"
+  },
+  {
+    "n": "Jolt",
+    "p": "paid",
+    "d": "Digital ops lists QSR",
+    "u": "Opening/closing checklists",
+    "$": "Paid"
+  },
+  {
+    "n": "CrunchTime",
+    "p": "paid",
+    "d": "Enterprise restaurant ops",
+    "u": "Large chain food ops",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Supy",
+    "p": "paid",
+    "d": "Inventory Middle East/global restaurants",
+    "u": "Purchase and wastage AI",
+    "$": "Paid"
+  },
+  {
+    "n": "Tenzo",
+    "p": "paid",
+    "d": "Restaurant sales forecasting",
+    "u": "Predict daily covers",
+    "$": "Paid"
+  },
+  {
+    "n": "Fourth",
+    "p": "paid",
+    "d": "Hospitality workforce AI",
+    "u": "Hotel restaurant labor AI",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Prewave",
+    "p": "paid",
+    "d": "Supply chain risk alerts",
+    "u": "Restaurant supplier disruption",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Notion AI",
+    "p": "freemium",
+    "d": "SOP recipe docs training",
+    "u": "Restaurant staff training wiki",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Loom",
+    "p": "freemium",
+    "d": "Video train kitchen staff",
+    "u": "Record cooking SOP videos",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Whatsapp Business",
+    "p": "free",
+    "d": "Customer orders and broadcast",
+    "u": "Restaurant bulk offer messages",
+    "$": "Free"
+  },
+  {
+    "n": "Gupshup",
+    "p": "paid",
+    "d": "WhatsApp API restaurant bots",
+    "u": "Automate table booking WhatsApp",
+    "$": "Paid"
+  },
+  {
+    "n": "Twilio",
+    "p": "paid",
+    "d": "SMS reservation reminders",
+    "u": "Reduce restaurant no-shows",
+    "$": "Pay per message"
+  },
+  {
+    "n": "Mailchimp",
+    "p": "freemium",
+    "d": "Email offers to diners",
+    "u": "Restaurant loyalty email",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Klaviyo",
+    "p": "freemium",
+    "d": "Restaurant e-commerce email",
+    "u": "Meal kit subscription emails",
+    "$": "Free tier / paid"
+  },
+  {
+    "n": "Punchh",
+    "p": "paid",
+    "d": "Restaurant loyalty AI",
+    "u": "Repeat customer rewards app",
+    "$": "Paid"
+  },
+  {
+    "n": "Paytronix",
+    "p": "paid",
+    "d": "Loyalty and gift cards dining",
+    "u": "Restaurant loyalty program",
+    "$": "Paid"
+  },
+  {
+    "n": "Thanx",
+    "p": "paid",
+    "d": "Mobile loyalty restaurants",
+    "u": "Drive repeat visits",
+    "$": "Paid"
+  },
+  {
+    "n": "Incentivio",
+    "p": "paid",
+    "d": "Restaurant mobile app ordering",
+    "u": "Branded restaurant app",
+    "$": "Paid"
+  },
+  {
+    "n": "Olo",
+    "p": "paid",
+    "d": "Enterprise restaurant ordering",
+    "u": "Chain digital ordering",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Paytm DQR Restaurant",
+    "p": "free",
+    "d": "UPI on table India",
+    "u": "Restaurant table payment QR",
+    "$": "Free"
+  },
+  {
+    "n": "Razorpay QR",
+    "p": "free",
+    "d": "UPI payments India restaurants",
+    "u": "Collect dine-in payments",
+    "$": "MDR"
+  },
+  {
+    "n": "Petpooja Captain",
+    "p": "freemium",
+    "d": "Captain ordering app",
+    "u": "Waiter table order app",
+    "$": "With POS"
+  },
+  {
+    "n": "Zomato Hyperpure",
+    "p": "paid",
+    "d": "Restaurant ingredient supply India",
+    "u": "Purchase raw materials",
+    "$": "Marketplace"
+  },
+  {
+    "n": "NinjaCart B2B",
+    "p": "paid",
+    "d": "Fresh produce supply restaurants",
+    "u": "Source vegetables bulk",
+    "$": "Marketplace"
+  },
+  {
+    "n": "Supy Purchase",
+    "p": "paid",
+    "d": "AI purchase suggestions kitchen",
+    "u": "Smart reorder ingredients",
+    "$": "Paid"
+  },
+  {
+    "n": "Gemini in Google Docs",
+    "p": "free",
+    "d": "Draft catering proposals",
+    "u": "Banquet event quotes",
+    "$": "Free / Workspace"
+  },
+  {
+    "n": "Claude",
+    "p": "freemium",
+    "d": "Allergen menu compliance text",
+    "u": "Menu legal disclaimer drafts",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Perplexity",
+    "p": "freemium",
+    "d": "Research food trends",
+    "u": "Seasonal menu ideas",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Midjourney",
+    "p": "paid",
+    "d": "Food styling concept images",
+    "u": "Menu design mockups",
+    "$": "Paid"
+  },
+  {
+    "n": "Leonardo.ai",
+    "p": "freemium",
+    "d": "Food promo image generation",
+    "u": "Social post food visuals",
+    "$": "Free credits"
+  },
+  {
+    "n": "Descript",
+    "p": "freemium",
+    "d": "Edit restaurant promo videos",
+    "u": "Chef interview videos",
+    "$": "Free / paid"
+  },
+  {
+    "n": "OpusClip",
+    "p": "freemium",
+    "d": "Clip cooking videos to Shorts",
+    "u": "Repurpose kitchen content",
+    "$": "Free credits"
+  },
+  {
+    "n": "Jasper",
+    "p": "paid",
+    "d": "Brand voice for restaurant chain",
+    "u": "Consistent social captions",
+    "$": "Paid"
+  },
+  {
+    "n": "Buffer",
+    "p": "freemium",
+    "d": "Schedule food posts",
+    "u": "Daily special announcements",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Hootsuite",
+    "p": "freemium",
+    "d": "Multi-location social",
+    "u": "Chain restaurant marketing",
+    "$": "Paid"
+  },
+  {
+    "n": "Sprout Social",
+    "p": "paid",
+    "d": "Social analytics dining brands",
+    "u": "Measure restaurant social ROI",
+    "$": "Paid"
+  },
+  {
+    "n": "Brand24",
+    "p": "freemium",
+    "d": "Monitor restaurant mentions",
+    "u": "Track food blogger reviews",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Mention",
+    "p": "freemium",
+    "d": "Social listening restaurants",
+    "u": "Alert on brand mentions",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Hotjar",
+    "p": "freemium",
+    "d": "Analyze ordering website UX",
+    "u": "Fix restaurant checkout drop",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Google Analytics 4",
+    "p": "free",
+    "d": "Track online order funnel",
+    "u": "Restaurant website analytics",
+    "$": "Free"
+  },
+  {
+    "n": "Mixpanel",
+    "p": "freemium",
+    "d": "App order event analytics",
+    "u": "Restaurant app user behavior",
+    "$": "Free tier"
+  },
+  {
+    "n": "Amplitude",
+    "p": "freemium",
+    "d": "Product analytics ordering app",
+    "u": "Optimize reorder flow",
+    "$": "Free tier"
+  }
+]

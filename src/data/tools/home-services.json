@@ -1,0 +1,779 @@
+[
+  {
+    "n": "ServiceTitan",
+    "p": "paid",
+    "d": "AI dispatch HVAC plumbing electrical",
+    "u": "Full home service business OS",
+    "$": "Monthly"
+  },
+  {
+    "n": "Housecall Pro",
+    "p": "paid",
+    "d": "Scheduling invoicing field service",
+    "u": "Carpenter electrician job mgmt",
+    "$": "Monthly"
+  },
+  {
+    "n": "Jobber",
+    "p": "freemium",
+    "d": "Quotes scheduling payments trades",
+    "u": "Small contractor all-in-one",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "FieldPulse",
+    "p": "paid",
+    "d": "Contractor CRM scheduling",
+    "u": "Paint electric carpentry jobs",
+    "$": "Paid"
+  },
+  {
+    "n": "ServiceM8",
+    "p": "freemium",
+    "d": "Job management mobile trades",
+    "u": "On-site quote to invoice",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Tradify",
+    "p": "paid",
+    "d": "Trade business software",
+    "u": "Electrician plumber scheduler",
+    "$": "Paid"
+  },
+  {
+    "n": "simPRO",
+    "p": "paid",
+    "d": "Enterprise field service",
+    "u": "Large renovation contractor",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Buildertrend",
+    "p": "paid",
+    "d": "Construction project mgmt",
+    "u": "House renovation projects",
+    "$": "Paid"
+  },
+  {
+    "n": "CoConstruct",
+    "p": "paid",
+    "d": "Custom home builder software",
+    "u": "High-end house works",
+    "$": "Paid"
+  },
+  {
+    "n": "Procore",
+    "p": "paid",
+    "d": "Construction management enterprise",
+    "u": "Commercial contractor projects",
+    "$": "Enterprise"
+  },
+  {
+    "n": "PlanSwift",
+    "p": "paid",
+    "d": "AI takeoff estimating",
+    "u": "Faster paint/material estimates",
+    "$": "Paid"
+  },
+  {
+    "n": "STACK",
+    "p": "paid",
+    "d": "Cloud estimating takeoff",
+    "u": "Carpentry bid estimates",
+    "$": "Paid"
+  },
+  {
+    "n": "Bluebeam",
+    "p": "paid",
+    "d": "PDF markup construction",
+    "u": "Plan review carpentry cuts",
+    "$": "Paid"
+  },
+  {
+    "n": "MagicPlan",
+    "p": "freemium",
+    "d": "LiDAR floor plans phone",
+    "u": "Instant site measurements quotes",
+    "$": "Free / paid"
+  },
+  {
+    "n": "RoomSketcher",
+    "p": "freemium",
+    "d": "Floor plan 3D render",
+    "u": "Show client renovation vision",
+    "$": "Free / paid"
+  },
+  {
+    "n": "SketchUp AI",
+    "p": "freemium",
+    "d": "3D modeling carpentry design",
+    "u": "Custom furniture design sell",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "AutoCAD",
+    "p": "paid",
+    "d": "Technical drawings electric/plans",
+    "u": "Professional plan drafting service",
+    "$": "Subscription"
+  },
+  {
+    "n": "Revit",
+    "p": "paid",
+    "d": "BIM for construction",
+    "u": "Architect contractor collaboration",
+    "$": "Paid"
+  },
+  {
+    "n": "ChatGPT",
+    "p": "freemium",
+    "d": "Quote emails material lists",
+    "u": "Draft client proposals fast",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Claude",
+    "p": "freemium",
+    "d": "Scope of work documents",
+    "u": "Renovation contract drafts",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Canva",
+    "p": "freemium",
+    "d": "Before/after promo flyers",
+    "u": "Local service marketing",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Google Business Profile",
+    "p": "free",
+    "d": "Local carpenter electrician rank",
+    "u": "Get near me leads",
+    "$": "Free"
+  },
+  {
+    "n": "Angi Leads",
+    "p": "paid",
+    "d": "Home service lead marketplace US",
+    "u": "Buy qualified job leads",
+    "$": "Per lead"
+  },
+  {
+    "n": "Thumbtack",
+    "p": "freemium",
+    "d": "Local pro lead gen",
+    "u": "Pay per paint/electric lead",
+    "$": "Per lead"
+  },
+  {
+    "n": "HomeAdvisor",
+    "p": "paid",
+    "d": "Contractor leads",
+    "u": "Home repair job leads",
+    "$": "Per lead"
+  },
+  {
+    "n": "Urban Company Partner",
+    "p": "freemium",
+    "d": "Home services marketplace India",
+    "u": "Join as carpenter painter partner",
+    "$": "Commission"
+  },
+  {
+    "n": "Housejoy Partner",
+    "p": "freemium",
+    "d": "Home services India",
+    "u": "Get assigned local jobs",
+    "$": "Commission"
+  },
+  {
+    "n": "NoBroker Home Services",
+    "p": "freemium",
+    "d": "Painting carpentry India",
+    "u": "Platform job flow",
+    "$": "Commission"
+  },
+  {
+    "n": "JustDial Home Services",
+    "p": "paid",
+    "d": "Local leads India",
+    "u": "Phone leads carpenter electric",
+    "$": "Paid listing"
+  },
+  {
+    "n": "Sulekha Services",
+    "p": "freemium",
+    "d": "Local service listings India",
+    "u": "Renovation leads",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Meta Ads",
+    "p": "paid",
+    "d": "Local home service ads",
+    "u": "Target homeowners radius",
+    "$": "Ad spend"
+  },
+  {
+    "n": "Google Local Services Ads",
+    "p": "paid",
+    "d": "Verified contractor ads",
+    "u": "Pay per lead Google guaranteed",
+    "$": "Per lead"
+  },
+  {
+    "n": "Semrush Local",
+    "p": "paid",
+    "d": "SEO electrician carpenter",
+    "u": "Organic local job leads",
+    "$": "Paid"
+  },
+  {
+    "n": "Podium",
+    "p": "paid",
+    "d": "Review requests homeowners",
+    "u": "5-star Google trades reviews",
+    "$": "Paid"
+  },
+  {
+    "n": "Birdeye",
+    "p": "paid",
+    "d": "Reputation home services",
+    "u": "Multi-crew review mgmt",
+    "$": "Paid"
+  },
+  {
+    "n": "CompanyCam",
+    "p": "paid",
+    "d": "Job site photo documentation AI",
+    "u": "Before/after proof marketing",
+    "$": "Paid"
+  },
+  {
+    "n": "JobNimbus",
+    "p": "paid",
+    "d": "Roofing contractor CRM model",
+    "u": "Apply CRM to paint jobs",
+    "$": "Paid"
+  },
+  {
+    "n": "AccuLynx",
+    "p": "paid",
+    "d": "Contractor sales pipeline",
+    "u": "Track quote to close",
+    "$": "Paid"
+  },
+  {
+    "n": "Roofr",
+    "p": "freemium",
+    "d": "Instant roofing estimates aerial",
+    "u": "Model for instant paint quotes",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Hover",
+    "p": "paid",
+    "d": "3D model from photos exterior",
+    "u": "Exterior paint measure auto",
+    "$": "Paid"
+  },
+  {
+    "n": "EagleView",
+    "p": "paid",
+    "d": "Aerial measurements",
+    "u": "Roof exterior measure service",
+    "$": "Paid"
+  },
+  {
+    "n": "Pillar",
+    "p": "paid",
+    "d": "AI estimating construction",
+    "u": "Material cost estimate AI",
+    "$": "Paid"
+  },
+  {
+    "n": "Togal.AI",
+    "p": "paid",
+    "d": "AI takeoff from plans",
+    "u": "Speed up carpentry bids",
+    "$": "Paid"
+  },
+  {
+    "n": "OpenSpace",
+    "p": "paid",
+    "d": "360 job site capture AI",
+    "u": "Document renovation progress",
+    "$": "Paid"
+  },
+  {
+    "n": "Procore AI",
+    "p": "paid",
+    "d": "Construction insights",
+    "u": "Large project analytics",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Autodesk Construction Cloud",
+    "p": "paid",
+    "d": "Project collaboration",
+    "u": "Subcontractor coordination",
+    "$": "Paid"
+  },
+  {
+    "n": "QuickBooks",
+    "p": "paid",
+    "d": "Contractor accounting",
+    "u": "Job costing P&L",
+    "$": "Monthly"
+  },
+  {
+    "n": "FreshBooks",
+    "p": "paid",
+    "d": "Invoicing trades",
+    "u": "Send paint job invoices",
+    "$": "Monthly"
+  },
+  {
+    "n": "Wave",
+    "p": "free",
+    "d": "Free invoicing accounting",
+    "u": "Solo carpenter billing",
+    "$": "Free"
+  },
+  {
+    "n": "Stripe",
+    "p": "paid",
+    "d": "Card payments on site",
+    "u": "Collect deposit mobile",
+    "$": "2.9%"
+  },
+  {
+    "n": "Square",
+    "p": "freemium",
+    "d": "POS invoicing field",
+    "u": "On-site payment collection",
+    "$": "Free / fees"
+  },
+  {
+    "n": "Razorpay",
+    "p": "paid",
+    "d": "UPI invoice India",
+    "u": "Digital payment home services",
+    "$": "MDR"
+  },
+  {
+    "n": "Calendly",
+    "p": "freemium",
+    "d": "Book site visit slots",
+    "u": "Self-schedule estimate visits",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Acuity",
+    "p": "freemium",
+    "d": "Appointment scheduling trades",
+    "u": "Electrician visit booking",
+    "$": "Paid"
+  },
+  {
+    "n": "Route4Me",
+    "p": "freemium",
+    "d": "Optimize daily job routes",
+    "u": "More jobs per day electric",
+    "$": "Free / paid"
+  },
+  {
+    "n": "OptimoRoute",
+    "p": "paid",
+    "d": "Field crew routing",
+    "u": "Multi-job day planning",
+    "$": "Paid"
+  },
+  {
+    "n": "Workiz",
+    "p": "paid",
+    "d": "Field service CRM calls",
+    "u": "Track leads calls jobs",
+    "$": "Paid"
+  },
+  {
+    "n": "CallRail",
+    "p": "paid",
+    "d": "Call tracking marketing",
+    "u": "Which ad brings carpentry calls",
+    "$": "Paid"
+  },
+  {
+    "n": "Invoca",
+    "p": "paid",
+    "d": "AI call analytics",
+    "u": "Analyze booking call quality",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Dialpad AI",
+    "p": "paid",
+    "d": "AI call summaries",
+    "u": "Auto log client call notes",
+    "$": "Paid"
+  },
+  {
+    "n": "Otter.ai",
+    "p": "freemium",
+    "d": "Transcribe site visit notes",
+    "u": "Client requirement capture",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Notion AI",
+    "p": "freemium",
+    "d": "Job checklists SOPs",
+    "u": "Standardize carpentry steps",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "SafetyCulture",
+    "p": "freemium",
+    "d": "Site safety checklists",
+    "u": "Electric work safety audits",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Procore Safety",
+    "p": "paid",
+    "d": "Construction safety mgmt",
+    "u": "Compliance documentation",
+    "$": "Paid"
+  },
+  {
+    "n": "CapCut",
+    "p": "free",
+    "d": "Before/after Reels",
+    "u": "Showcase paint carpentry work",
+    "$": "Free"
+  },
+  {
+    "n": "Pictory",
+    "p": "freemium",
+    "d": "Project timelapse promo",
+    "u": "Renovation marketing video",
+    "$": "Trial"
+  },
+  {
+    "n": "Midjourney",
+    "p": "paid",
+    "d": "Concept interior visuals",
+    "u": "Sell design before build",
+    "$": "Paid"
+  },
+  {
+    "n": "Interior AI",
+    "p": "freemium",
+    "d": "Room redesign render",
+    "u": "Upsell design consultation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Planner 5D",
+    "p": "freemium",
+    "d": "Home design 3D",
+    "u": "Client kitchen remodel preview",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Homestyler",
+    "p": "free",
+    "d": "Interior design tool",
+    "u": "Free room mockups upsell",
+    "$": "Free"
+  },
+  {
+    "n": "Cedreo",
+    "p": "paid",
+    "d": "3D home design contractors",
+    "u": "Sell renovation design package",
+    "$": "Paid"
+  },
+  {
+    "n": "Chief Architect",
+    "p": "paid",
+    "d": "Residential design software",
+    "u": "Custom cabinet design service",
+    "$": "Paid"
+  },
+  {
+    "n": "2020 Design",
+    "p": "paid",
+    "d": "Kitchen bath design",
+    "u": "Modular kitchen sales",
+    "$": "Paid"
+  },
+  {
+    "n": "EasyPaint",
+    "p": "freemium",
+    "d": "Paint color visualizer apps",
+    "u": "Help clients pick colors",
+    "$": "Free apps"
+  },
+  {
+    "n": "Sherwin-Williams ColorSnap",
+    "p": "free",
+    "d": "Paint color match app",
+    "u": "Professional color consultation",
+    "$": "Free"
+  },
+  {
+    "n": "Benjamin Moore Personal Color Viewer",
+    "p": "free",
+    "d": "Room paint preview",
+    "u": "Upsell premium paint",
+    "$": "Free"
+  },
+  {
+    "n": "Zapier",
+    "p": "freemium",
+    "d": "Lead form to CRM",
+    "u": "Auto new job pipeline",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Make.com",
+    "p": "freemium",
+    "d": "Quote approval automation",
+    "u": "Client sign → schedule crew",
+    "$": "Free / paid"
+  },
+  {
+    "n": "n8n",
+    "p": "free",
+    "d": "Custom contractor workflows",
+    "u": "Integrate Jobber + accounting",
+    "$": "Free"
+  },
+  {
+    "n": "HubSpot CRM",
+    "p": "free",
+    "d": "Track renovation leads",
+    "u": "Pipeline big house projects",
+    "$": "Free"
+  },
+  {
+    "n": "Pipedrive",
+    "p": "paid",
+    "d": "Sales pipeline contractor",
+    "u": "Follow up quotes",
+    "$": "Paid"
+  },
+  {
+    "n": "Monday.com",
+    "p": "paid",
+    "d": "Project boards renovation",
+    "u": "House works milestone track",
+    "$": "Paid"
+  },
+  {
+    "n": "Asana",
+    "p": "freemium",
+    "d": "Task manage sub-trades",
+    "u": "Coordinate plumber electrician paint",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Trello",
+    "p": "free",
+    "d": "Simple job boards",
+    "u": "Free project tracking",
+    "$": "Free"
+  },
+  {
+    "n": "ClickUp",
+    "p": "freemium",
+    "d": "All-in-one job projects",
+    "u": "Renovation task management",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Loom",
+    "p": "freemium",
+    "d": "Video walkthrough quotes",
+    "u": "Remote estimate videos",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Docusign",
+    "p": "paid",
+    "d": "Contract e-sign",
+    "u": "Renovation agreement digital",
+    "$": "Paid"
+  },
+  {
+    "n": "PandaDoc",
+    "p": "paid",
+    "d": "Proposal quote e-sign",
+    "u": "Professional carpentry proposals",
+    "$": "Paid"
+  },
+  {
+    "n": "Qwilr",
+    "p": "paid",
+    "d": "Interactive proposals",
+    "u": "Premium house works quotes",
+    "$": "Paid"
+  },
+  {
+    "n": "Buffer",
+    "p": "freemium",
+    "d": "Schedule project photos",
+    "u": "Portfolio social marketing",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Houzz Pro",
+    "p": "paid",
+    "d": "Remodeling marketing CRM",
+    "u": "Interior renovation leads",
+    "$": "Paid"
+  },
+  {
+    "n": "Houzz",
+    "p": "freemium",
+    "d": "Portfolio discovery homeowners",
+    "u": "Showcase carpentry portfolio",
+    "$": "Free / ads"
+  },
+  {
+    "n": "Pinterest",
+    "p": "free",
+    "d": "Design inspiration boards",
+    "u": "Drive traffic portfolio site",
+    "$": "Free"
+  },
+  {
+    "n": "Instagram",
+    "p": "free",
+    "d": "Visual portfolio trades",
+    "u": "Local paint work showcase",
+    "$": "Free"
+  },
+  {
+    "n": "WhatsApp Business",
+    "p": "free",
+    "d": "Client updates photos",
+    "u": "Daily progress to homeowner",
+    "$": "Free"
+  },
+  {
+    "n": "Telegram",
+    "p": "free",
+    "d": "Crew group coordination",
+    "u": "Site supervisor updates",
+    "$": "Free"
+  },
+  {
+    "n": "Slack",
+    "p": "freemium",
+    "d": "Subcontractor comms",
+    "u": "Multi-trade project chat",
+    "$": "Free / paid"
+  },
+  {
+    "n": "ToolSense",
+    "p": "paid",
+    "d": "Tool equipment tracking",
+    "u": "Track carpenter tool inventory",
+    "$": "Paid"
+  },
+  {
+    "n": "Fleetio",
+    "p": "paid",
+    "d": "Van fleet maintenance",
+    "u": "Service vehicle fleet mgmt",
+    "$": "Paid"
+  },
+  {
+    "n": "Samsara",
+    "p": "paid",
+    "d": "GPS fleet dashcam",
+    "u": "Track crews optimize dispatch",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Housecall Pro AI",
+    "p": "paid",
+    "d": "AI CSR booking calls",
+    "u": "Never miss lead calls",
+    "$": "Add-on"
+  },
+  {
+    "n": "ServiceTitan Marketing Pro",
+    "p": "paid",
+    "d": "AI marketing automation trades",
+    "u": "Seasonal AC paint campaigns",
+    "$": "Add-on"
+  },
+  {
+    "n": "Scorpion",
+    "p": "paid",
+    "d": "Home services marketing",
+    "u": "Full marketing agency trades",
+    "$": "Paid"
+  },
+  {
+    "n": "Leadhub",
+    "p": "paid",
+    "d": "Contractor lead CRM",
+    "u": "Centralize Angi Thumbtack leads",
+    "$": "Paid"
+  },
+  {
+    "n": "Improveit 360",
+    "p": "paid",
+    "d": "Home improvement CRM",
+    "u": "Window paint remodel sales",
+    "$": "Paid"
+  },
+  {
+    "n": "MarketSharp",
+    "p": "paid",
+    "d": "Remodeling sales CRM",
+    "u": "In-home sales presentation",
+    "$": "Paid"
+  },
+  {
+    "n": "SalesRabbit",
+    "p": "paid",
+    "d": "Door-to-door canvassing",
+    "u": "Neighborhood electric upsell",
+    "$": "Paid"
+  },
+  {
+    "n": "Spotio",
+    "p": "paid",
+    "d": "Field sales tracking",
+    "u": "Track door knocking results",
+    "$": "Paid"
+  },
+  {
+    "n": "Enerflo",
+    "p": "paid",
+    "d": "Solar sales platform model",
+    "u": "Apply sales flow to electric upsells",
+    "$": "Paid"
+  },
+  {
+    "n": "Aurora Solar",
+    "p": "paid",
+    "d": "Solar design proposal",
+    "u": "Model for electric panel quotes",
+    "$": "Paid"
+  },
+  {
+    "n": "Scanifly",
+    "p": "paid",
+    "d": "Drone site survey 3D",
+    "u": "Roof measure drone service",
+    "$": "Paid"
+  }
+]

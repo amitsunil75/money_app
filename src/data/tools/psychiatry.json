@@ -1,0 +1,814 @@
+[
+  {
+    "n": "Woebot Health",
+    "p": "freemium",
+    "d": "AI CBT chatbot for mental health",
+    "u": "Mental health app reviews",
+    "$": "Free / enterprise"
+  },
+  {
+    "n": "Wysa",
+    "p": "freemium",
+    "d": "AI emotional support and CBT exercises",
+    "u": "Wellness app affiliate content",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Youper",
+    "p": "freemium",
+    "d": "AI emotional health assistant",
+    "u": "Mental health tech blog",
+    "$": "Free / paid"
+  },
+  {
+    "n": "MindDoc",
+    "p": "freemium",
+    "d": "AI mood tracking and mental health",
+    "u": "Depression awareness content",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Sanvello",
+    "p": "freemium",
+    "d": "AI CBT, meditation, mood tracking",
+    "u": "Anxiety app affiliate",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Calm",
+    "p": "freemium",
+    "d": "AI personalized meditation and sleep",
+    "u": "Calm affiliate marketing",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Headspace",
+    "p": "freemium",
+    "d": "AI-guided mindfulness and therapy",
+    "u": "Headspace referral income",
+    "$": "Free / subscription"
+  },
+  {
+    "n": "BetterHelp",
+    "p": "paid",
+    "d": "Online therapy with AI matching",
+    "u": "Therapy affiliate referrals",
+    "$": "Weekly fees"
+  },
+  {
+    "n": "Talkspace",
+    "p": "paid",
+    "d": "AI-matched licensed therapist platform",
+    "u": "Talkspace affiliate program",
+    "$": "Subscription"
+  },
+  {
+    "n": "Cerebral",
+    "p": "paid",
+    "d": "AI-assisted psychiatry and therapy",
+    "u": "Telepsychiatry affiliate",
+    "$": "Subscription"
+  },
+  {
+    "n": "Brightside Health",
+    "p": "paid",
+    "d": "AI psychiatry for anxiety/depression",
+    "u": "Mental health referral content",
+    "$": "Subscription"
+  },
+  {
+    "n": "Mindstrong",
+    "p": "paid",
+    "d": "AI digital mental health platform",
+    "u": "Digital health consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Ginger (Headspace)",
+    "p": "paid",
+    "d": "AI mental health coaching and therapy",
+    "u": "Employer wellness content",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Lyra Health",
+    "p": "paid",
+    "d": "AI-matched evidence-based mental care",
+    "u": "EAP consulting freelance",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Spring Health",
+    "p": "paid",
+    "d": "AI precision mental health matching",
+    "u": "Workplace wellness consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Modern Health",
+    "p": "paid",
+    "d": "AI global mental health platform",
+    "u": "HR wellness setup service",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Headspace Care",
+    "p": "paid",
+    "d": "AI therapy and psychiatry access",
+    "u": "Corporate wellness affiliate",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Teladoc Mental Health",
+    "p": "paid",
+    "d": "AI triage for psychiatry visits",
+    "u": "Telehealth mental health content",
+    "$": "Visit fees"
+  },
+  {
+    "n": "MDLive Psychiatry",
+    "p": "paid",
+    "d": "AI-assisted online psychiatrist",
+    "u": "Online psychiatry reviews",
+    "$": "Visit fees"
+  },
+  {
+    "n": "Amwell Psychiatry",
+    "p": "paid",
+    "d": "Virtual psychiatry with AI intake",
+    "u": "Telehealth affiliate",
+    "$": "Visit fees"
+  },
+  {
+    "n": "Doctor on Demand Psychiatry",
+    "p": "paid",
+    "d": "AI intake online psychiatrist",
+    "u": "Mental health app comparison",
+    "$": "Visit fees"
+  },
+  {
+    "n": "Hims/Hers Mental Health",
+    "p": "paid",
+    "d": "AI psychiatry and medication online",
+    "u": "Telehealth affiliate marketing",
+    "$": "Subscription"
+  },
+  {
+    "n": "Done ADHD",
+    "p": "paid",
+    "d": "AI ADHD assessment and treatment",
+    "u": "ADHD content affiliate",
+    "$": "Subscription"
+  },
+  {
+    "n": "Frida ADHD",
+    "p": "paid",
+    "d": "AI ADHD diagnosis and care Canada",
+    "u": "ADHD awareness content",
+    "$": "Subscription"
+  },
+  {
+    "n": "Mindful ADHD",
+    "p": "paid",
+    "d": "AI ADHD coaching and support",
+    "u": "ADHD coaching referrals",
+    "$": "Subscription"
+  },
+  {
+    "n": "Inflow ADHD",
+    "p": "freemium",
+    "d": "AI CBT-based ADHD management app",
+    "u": "ADHD app affiliate",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Tiimo ADHD",
+    "p": "freemium",
+    "d": "AI visual planner for ADHD/neurodivergent",
+    "u": "Productivity app content",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Goblin Tools AI",
+    "p": "free",
+    "d": "AI task breakdown for executive dysfunction",
+    "u": "Neurodivergent tools content",
+    "$": "Free"
+  },
+  {
+    "n": "Replika",
+    "p": "freemium",
+    "d": "AI companion for emotional support",
+    "u": "AI companion app reviews",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Character.ai",
+    "p": "freemium",
+    "d": "Custom AI characters for conversation",
+    "u": "AI entertainment content",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Pi (Inflection AI)",
+    "p": "free",
+    "d": "Supportive AI personal chat",
+    "u": "AI wellness conversation content",
+    "$": "Free"
+  },
+  {
+    "n": "Chai AI",
+    "p": "freemium",
+    "d": "AI chatbot companions",
+    "u": "AI app review channel",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Paradot AI",
+    "p": "freemium",
+    "d": "AI companion with memory",
+    "u": "Companion AI comparisons",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Nomi AI",
+    "p": "freemium",
+    "d": "AI companion for loneliness",
+    "u": "Mental wellness tech blog",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Earkick AI",
+    "p": "freemium",
+    "d": "AI anxiety tracker panda companion",
+    "u": "Anxiety app reviews",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Rosebud AI Journal",
+    "p": "freemium",
+    "d": "AI therapy journal with insights",
+    "u": "Journaling app affiliate",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Reflectly AI",
+    "p": "freemium",
+    "d": "AI mood journal and mindfulness",
+    "u": "Self-care app content",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Daylio AI",
+    "p": "freemium",
+    "d": "AI mood and activity tracking",
+    "u": "Mood tracking app reviews",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Bearable AI",
+    "p": "freemium",
+    "d": "AI symptom and mood correlation",
+    "u": "Health tracking content",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Moodfit AI",
+    "p": "freemium",
+    "d": "AI CBT tools and mood tracking",
+    "u": "Depression app affiliate",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "MindShift CBT AI",
+    "p": "free",
+    "d": "AI anxiety management CBT app",
+    "u": "Anxiety resource content",
+    "$": "Free"
+  },
+  {
+    "n": "CBT Thought Diary",
+    "p": "freemium",
+    "d": "AI cognitive behavioral therapy journal",
+    "u": "CBT education content",
+    "$": "Free / paid"
+  },
+  {
+    "n": "MindDoc (Depression)",
+    "p": "freemium",
+    "d": "AI depression and anxiety screening",
+    "u": "Mental health screening edu",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "MoodMission",
+    "p": "freemium",
+    "d": "AI evidence-based mood improvement",
+    "u": "Psychology app reviews",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Happify",
+    "p": "freemium",
+    "d": "AI science-based happiness activities",
+    "u": "Positive psychology content",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "SuperBetter",
+    "p": "free",
+    "d": "AI gamified mental resilience",
+    "u": "Gamification wellness content",
+    "$": "Free"
+  },
+  {
+    "n": "Fabulous AI Coach",
+    "p": "freemium",
+    "d": "AI habit and mental wellness coach",
+    "u": "Habit app affiliate",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Noom Mood",
+    "p": "paid",
+    "d": "AI stress and anxiety management",
+    "u": "Noom affiliate extension",
+    "$": "Subscription"
+  },
+  {
+    "n": "Insight Timer AI",
+    "p": "freemium",
+    "d": "AI personalized meditation paths",
+    "u": "Meditation affiliate",
+    "$": "Free / Member"
+  },
+  {
+    "n": "Ten Percent Happier AI",
+    "p": "freemium",
+    "d": "AI meditation coaching",
+    "u": "Mindfulness course affiliate",
+    "$": "Free / subscription"
+  },
+  {
+    "n": "Balance AI Meditation",
+    "p": "freemium",
+    "d": "AI personalized meditation app",
+    "u": "Meditation app reviews",
+    "$": "Free year / paid"
+  },
+  {
+    "n": "Waking Up AI",
+    "p": "paid",
+    "d": "AI-enhanced Sam Harris meditation",
+    "u": "Premium meditation affiliate",
+    "$": "Subscription"
+  },
+  {
+    "n": "Simple Habit AI",
+    "p": "freemium",
+    "d": "AI 5-minute meditation sessions",
+    "u": "Busy professional wellness content",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Breathe AI",
+    "p": "free",
+    "d": "AI breathing exercises for anxiety",
+    "u": "Breathwork tutorial content",
+    "$": "Free"
+  },
+  {
+    "n": "Breathwrk AI",
+    "p": "freemium",
+    "d": "AI guided breathing for calm",
+    "u": "Breathwork app affiliate",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Oak Meditation AI",
+    "p": "free",
+    "d": "Free AI meditation and breathing",
+    "u": "Free wellness resource lists",
+    "$": "Free"
+  },
+  {
+    "n": "Rootd AI Panic",
+    "p": "freemium",
+    "d": "AI panic attack relief app",
+    "u": "Anxiety relief content",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "DARE AI Anxiety",
+    "p": "freemium",
+    "d": "AI anxiety recovery program app",
+    "u": "Anxiety recovery affiliate",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Clear Fear AI",
+    "p": "free",
+    "d": "Free AI CBT for phobias and anxiety",
+    "u": "Phobia education content",
+    "$": "Free"
+  },
+  {
+    "n": "MindEase AI",
+    "p": "freemium",
+    "d": "AI social anxiety exposure therapy",
+    "u": "Social anxiety resource blog",
+    "$": "Free / paid"
+  },
+  {
+    "n": "TalkLife AI",
+    "p": "freemium",
+    "d": "AI-moderated peer support community",
+    "u": "Peer support platform reviews",
+    "$": "Free / paid"
+  },
+  {
+    "n": "7 Cups AI",
+    "p": "freemium",
+    "d": "AI + volunteer emotional support chat",
+    "u": "Support service content",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Crisis Text Line AI",
+    "p": "free",
+    "d": "AI assists crisis counselor routing",
+    "u": "Crisis resource education",
+    "$": "Free"
+  },
+  {
+    "n": "BetterStop Suicide",
+    "p": "free",
+    "d": "AI suicide prevention app",
+    "u": "Crisis awareness content",
+    "$": "Free"
+  },
+  {
+    "n": "Stay Alive AI",
+    "p": "free",
+    "d": "Suicide prevention resource app UK",
+    "u": "Mental health resource lists",
+    "$": "Free"
+  },
+  {
+    "n": "MY3 Suicide Safety",
+    "p": "free",
+    "d": "AI safety plan for crisis",
+    "u": "Crisis planning education",
+    "$": "Free"
+  },
+  {
+    "n": "notOK Panic Button",
+    "p": "free",
+    "d": "AI alerts contacts in mental crisis",
+    "u": "Safety app reviews",
+    "$": "Free"
+  },
+  {
+    "n": "PTSD Coach AI",
+    "p": "free",
+    "d": "VA AI PTSD management app",
+    "u": "PTSD resource content",
+    "$": "Free"
+  },
+  {
+    "n": "PE Coach AI",
+    "p": "free",
+    "d": "AI prolonged exposure therapy PTSD",
+    "u": "Trauma therapy education",
+    "$": "Free"
+  },
+  {
+    "n": "Mindfulness Coach VA",
+    "p": "free",
+    "d": "Government AI mindfulness for veterans",
+    "u": "Veteran wellness content",
+    "$": "Free"
+  },
+  {
+    "n": "Virtual Hope Box",
+    "p": "free",
+    "d": "AI coping tools for distress",
+    "u": "Coping skills education",
+    "$": "Free"
+  },
+  {
+    "n": "EMDR Therapy AI Apps",
+    "p": "freemium",
+    "d": "AI-guided EMDR bilateral stimulation",
+    "u": "Trauma therapy app reviews",
+    "$": "Varies"
+  },
+  {
+    "n": "Remind PTSD AI",
+    "p": "freemium",
+    "d": "AI PTSD symptom tracking",
+    "u": "Trauma recovery content",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Talkiatry",
+    "p": "paid",
+    "d": "Online psychiatry with AI scheduling",
+    "u": "Psychiatry affiliate referrals",
+    "$": "Insurance/fees"
+  },
+  {
+    "n": "Mindful Care",
+    "p": "paid",
+    "d": "AI psychiatric urgent care telehealth",
+    "u": "Psychiatric care content",
+    "$": "Fees"
+  },
+  {
+    "n": "Circle Medical",
+    "p": "paid",
+    "d": "AI primary and mental health care",
+    "u": "Telehealth affiliate",
+    "$": "Subscription"
+  },
+  {
+    "n": "Mantra Health",
+    "p": "paid",
+    "d": "AI college student mental health",
+    "u": "Campus wellness consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Uwill",
+    "p": "paid",
+    "d": "AI college counseling platform",
+    "u": "Education wellness content",
+    "$": "Enterprise"
+  },
+  {
+    "n": "TimelyCare",
+    "p": "paid",
+    "d": "AI virtual health for students",
+    "u": "Student health affiliate",
+    "$": "Enterprise"
+  },
+  {
+    "n": "PsychHub",
+    "p": "freemium",
+    "d": "AI mental health education platform",
+    "u": "Mental health course creation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "TherapyNotes AI",
+    "p": "paid",
+    "d": "AI clinical notes for therapists",
+    "u": "Therapist admin consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "SimplePractice AI",
+    "p": "paid",
+    "d": "AI practice management for therapists",
+    "u": "Therapy practice setup",
+    "$": "Subscription"
+  },
+  {
+    "n": "TheraNest AI",
+    "p": "paid",
+    "d": "AI mental health EHR platform",
+    "u": "Clinic software consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Owl Practice AI",
+    "p": "paid",
+    "d": "AI billing for mental health pros",
+    "u": "Billing setup freelance",
+    "$": "Subscription"
+  },
+  {
+    "n": "ICANotes AI",
+    "p": "paid",
+    "d": "AI behavioral health documentation",
+    "u": "Clinical documentation service",
+    "$": "Subscription"
+  },
+  {
+    "n": "Valant AI",
+    "p": "paid",
+    "d": "AI psychiatry EHR and outcomes",
+    "u": "Psychiatry IT consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Blueprint AI",
+    "p": "paid",
+    "d": "AI therapy assessment and outcomes",
+    "u": "Measurement-based care consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Lifestance AI",
+    "p": "paid",
+    "d": "AI psychiatry appointment matching",
+    "u": "Psychiatry referral content",
+    "$": "Clinical fees"
+  },
+  {
+    "n": "Psychology Today AI",
+    "p": "freemium",
+    "d": "AI therapist finder directory",
+    "u": "Therapist directory affiliate",
+    "$": "Free / listing fees"
+  },
+  {
+    "n": "Zocdoc Psychiatry",
+    "p": "free",
+    "d": "AI psychiatrist booking search",
+    "u": "Healthcare booking affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "Headway",
+    "p": "paid",
+    "d": "AI in-network therapist matching",
+    "u": "Insurance therapy affiliate",
+    "$": "Copay/fees"
+  },
+  {
+    "n": "Alma",
+    "p": "paid",
+    "d": "AI therapist matching with insurance",
+    "u": "Therapy referral content",
+    "$": "Fees"
+  },
+  {
+    "n": "Grow Therapy",
+    "p": "paid",
+    "d": "AI insurance therapist marketplace",
+    "u": "Therapist platform reviews",
+    "$": "Fees"
+  },
+  {
+    "n": "SonderMind",
+    "p": "paid",
+    "d": "AI personalized therapist matching",
+    "u": "Mental health marketplace content",
+    "$": "Fees"
+  },
+  {
+    "n": "Two Chairs AI",
+    "p": "paid",
+    "d": "AI therapy matching with measurement",
+    "u": "Premium therapy content",
+    "$": "Fees"
+  },
+  {
+    "n": "Open Path Collective",
+    "p": "paid",
+    "d": "Affordable therapy with AI search",
+    "u": "Budget therapy resource lists",
+    "$": "Membership"
+  },
+  {
+    "n": "ChatGPT Therapy (not replacement)",
+    "p": "freemium",
+    "d": "AI emotional support conversations",
+    "u": "AI wellness content creation",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Claude Mental Health Writing",
+    "p": "freemium",
+    "d": "AI psychoeducation content writing",
+    "u": "Mental health blog freelance",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Gemini Wellness Coach",
+    "p": "free",
+    "d": "AI general wellness conversations",
+    "u": "Wellness newsletter content",
+    "$": "Free"
+  },
+  {
+    "n": "ElevenLabs Therapy Audio",
+    "p": "freemium",
+    "d": "AI voice for guided meditations",
+    "u": "Create meditation products",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Medito AI",
+    "p": "free",
+    "d": "Free AI meditation app nonprofit",
+    "u": "Free resource recommendation",
+    "$": "Free"
+  },
+  {
+    "n": "Smiling Mind AI",
+    "p": "free",
+    "d": "Free youth mindfulness AI program",
+    "u": "School wellness content",
+    "$": "Free"
+  },
+  {
+    "n": "Mindful Schools AI",
+    "p": "freemium",
+    "d": "AI mindfulness curriculum for schools",
+    "u": "Education consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "InnerHour Self-Care AI",
+    "p": "freemium",
+    "d": "India AI mental health app",
+    "u": "India mental health affiliate",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Wysa India",
+    "p": "freemium",
+    "d": "AI therapist chatbot India",
+    "u": "India wellness app content",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "YourDOST AI",
+    "p": "freemium",
+    "d": "India AI counseling platform",
+    "u": "India counseling affiliate",
+    "$": "Free / paid"
+  },
+  {
+    "n": "MindPeers AI",
+    "p": "freemium",
+    "d": "India workplace mental health AI",
+    "u": "Corporate wellness India",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Amaha Health AI",
+    "p": "freemium",
+    "d": "India AI psychiatry (formerly InnerHour)",
+    "u": "India psychiatry content",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Veda Rehab AI",
+    "p": "paid",
+    "d": "AI addiction recovery support India",
+    "u": "Recovery awareness content",
+    "$": "Program fees"
+  },
+  {
+    "n": "Pear Therapeutics",
+    "p": "paid",
+    "d": "FDA-cleared digital therapeutics mental",
+    "u": "Digital therapeutics education",
+    "$": "Prescription"
+  },
+  {
+    "n": "Akili Interactive",
+    "p": "paid",
+    "d": "FDA ADHD digital treatment game",
+    "u": "Digital medicine content",
+    "$": "Prescription"
+  },
+  {
+    "n": "Big Health (Sleepio/Daylight)",
+    "p": "paid",
+    "d": "AI insomnia and anxiety digital therapy",
+    "u": "Digital CBT affiliate",
+    "$": "Subscription"
+  },
+  {
+    "n": "SilverCloud Health",
+    "p": "paid",
+    "d": "AI iCBT mental health platform",
+    "u": "Digital therapy consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Greenspace AI",
+    "p": "paid",
+    "d": "AI mental health outcome measurement",
+    "u": "Clinical outcomes consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Neuroflow AI",
+    "p": "paid",
+    "d": "AI behavioral health in primary care",
+    "u": "Integrated care consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Ginger.io Assessment",
+    "p": "paid",
+    "d": "AI mental health screening enterprise",
+    "u": "Workplace screening setup",
+    "$": "Enterprise"
+  }
+]

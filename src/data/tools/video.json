@@ -1,0 +1,723 @@
+[
+  {
+    "n": "Runway ML",
+    "p": "freemium",
+    "d": "AI video generation, Gen-4 model, VFX, inpainting",
+    "u": "Sell cinematic B-roll, creative ads",
+    "$": "Free credits / $12+/mo"
+  },
+  {
+    "n": "Descript",
+    "p": "freemium",
+    "d": "Edit video by editing transcript, filler word removal",
+    "u": "Podcast/video editing freelance",
+    "$": "Free 1hr/mo / $24/mo"
+  },
+  {
+    "n": "CapCut",
+    "p": "free",
+    "d": "Mobile/desktop editor, auto captions, AI effects",
+    "u": "YouTube Shorts, TikTok, client reels",
+    "$": "Free / $10/mo Pro"
+  },
+  {
+    "n": "Pictory",
+    "p": "freemium",
+    "d": "Blog/script to video automation",
+    "u": "Content repurposing service",
+    "$": "Trial / $19+/mo"
+  },
+  {
+    "n": "Synthesia",
+    "p": "paid",
+    "d": "AI avatar presenter videos, 130+ languages",
+    "u": "Corporate training videos",
+    "$": "~$18+/mo"
+  },
+  {
+    "n": "VEED.io",
+    "p": "freemium",
+    "d": "Browser video editor, subtitles, dubbing",
+    "u": "Quick social video edits",
+    "$": "Free limited / $12+/mo"
+  },
+  {
+    "n": "OpusClip",
+    "p": "freemium",
+    "d": "Long video to viral short clips with virality score",
+    "u": "Repurpose podcasts for creators",
+    "$": "60 free credits / $29/mo"
+  },
+  {
+    "n": "HeyGen",
+    "p": "freemium",
+    "d": "AI avatars, lip-sync, 175+ language dubbing",
+    "u": "UGC-style ads for brands",
+    "$": "Free tier / custom paid"
+  },
+  {
+    "n": "InVideo AI",
+    "p": "freemium",
+    "d": "Prompt-to-video with stock footage",
+    "u": "Marketing videos on demand",
+    "$": "Free watermark / paid"
+  },
+  {
+    "n": "Luma Dream Machine",
+    "p": "freemium",
+    "d": "Text/image to cinematic video clips",
+    "u": "Creative stock for editors",
+    "$": "Free renders / paid"
+  },
+  {
+    "n": "Google Veo",
+    "p": "freemium",
+    "d": "Google's text-to-video, high quality",
+    "u": "YouTube Shorts native generation",
+    "$": "Free tiers via Google AI"
+  },
+  {
+    "n": "Adobe Firefly Video",
+    "p": "freemium",
+    "d": "Commercial-safe AI video in Creative Cloud",
+    "u": "Agency-safe client work",
+    "$": "$9.99+/mo"
+  },
+  {
+    "n": "Kling AI",
+    "p": "freemium",
+    "d": "Realistic AI video, daily free credits",
+    "u": "Short-form content creation",
+    "$": "Free daily / paid packs"
+  },
+  {
+    "n": "Pika",
+    "p": "freemium",
+    "d": "Creative video effects and generation",
+    "u": "Meme/viral effect videos",
+    "$": "80 free credits/mo"
+  },
+  {
+    "n": "Hailuo (MiniMax)",
+    "p": "freemium",
+    "d": "Fluid motion AI video generation",
+    "u": "Social media clips",
+    "$": "Free trial credits"
+  },
+  {
+    "n": "Seedance",
+    "p": "freemium",
+    "d": "Character-consistent AI video",
+    "u": "Branded character content",
+    "$": "Free daily credits"
+  },
+  {
+    "n": "Wan 2.2",
+    "p": "free",
+    "d": "Open-source video model, self-hostable",
+    "u": "Unlimited free local generation",
+    "$": "$0 self-hosted"
+  },
+  {
+    "n": "Vidu",
+    "p": "freemium",
+    "d": "Multi-shot narrative AI video",
+    "u": "Story-driven Shorts",
+    "$": "Free trial / credits"
+  },
+  {
+    "n": "LTX Studio",
+    "p": "freemium",
+    "d": "Full AI filmmaking suite, storyboard to video",
+    "u": "Indie film pre-visualization",
+    "$": "Free tier / paid"
+  },
+  {
+    "n": "Filmora AI",
+    "p": "freemium",
+    "d": "Consumer editor with AI polish tools",
+    "u": "Beginner freelance editing",
+    "$": "Free trial / ~$50/yr"
+  },
+  {
+    "n": "DaVinci Resolve",
+    "p": "free",
+    "d": "Pro editor, Magic Mask, voice isolation AI",
+    "u": "Professional video services",
+    "$": "Free / $295 Studio"
+  },
+  {
+    "n": "Adobe Premiere Pro",
+    "p": "paid",
+    "d": "Industry NLE with AI auto-reframe, captions",
+    "u": "Pro editing gigs",
+    "$": "~$23+/mo"
+  },
+  {
+    "n": "Final Cut Pro",
+    "p": "paid",
+    "d": "Mac pro editor with magnetic mask AI",
+    "u": "Mac-based video production",
+    "$": "$299 one-time"
+  },
+  {
+    "n": "Topaz Video AI",
+    "p": "paid",
+    "d": "AI upscaling, denoise, slow-mo enhancement",
+    "u": "Restore/enhance client footage",
+    "$": "~$199 one-time"
+  },
+  {
+    "n": "Clipchamp",
+    "p": "free",
+    "d": "Microsoft web editor, built into Windows",
+    "u": "Quick edits, no install",
+    "$": "Free / M365 premium"
+  },
+  {
+    "n": "Wisecut",
+    "p": "freemium",
+    "d": "Auto-edits talking-head, removes silences",
+    "u": "Automated YouTube editing",
+    "$": "Free limited / $15/mo"
+  },
+  {
+    "n": "Gling",
+    "p": "freemium",
+    "d": "AI cuts silences and bad takes for YouTubers",
+    "u": "YouTube editor assistant",
+    "$": "1hr free / $20/mo"
+  },
+  {
+    "n": "Captions.ai",
+    "p": "freemium",
+    "d": "Mobile AI captions, eye contact, dubbing",
+    "u": "Creator Shorts with captions",
+    "$": "Free basic / $10/mo"
+  },
+  {
+    "n": "Eddie AI",
+    "p": "freemium",
+    "d": "Rough cut from raw footage in minutes",
+    "u": "Fast first-pass editing",
+    "$": "Freemium"
+  },
+  {
+    "n": "Capsule",
+    "p": "paid",
+    "d": "Branded video production workflow automation",
+    "u": "Brand video at scale",
+    "$": "Paid plans"
+  },
+  {
+    "n": "Fliki",
+    "p": "freemium",
+    "d": "Text to video with AI voices and stock",
+    "u": "Faceless YouTube channels",
+    "$": "Free mins / paid"
+  },
+  {
+    "n": "Colossyan",
+    "p": "paid",
+    "d": "Enterprise AI presenter videos",
+    "u": "L&D and corporate content",
+    "$": "Custom pricing"
+  },
+  {
+    "n": "D-ID",
+    "p": "freemium",
+    "d": "Talking head from single photo",
+    "u": "Quick avatar videos",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Elai.io",
+    "p": "freemium",
+    "d": "AI avatars from PPT/text",
+    "u": "Training video creation",
+    "$": "1 min free / paid"
+  },
+  {
+    "n": "Hour One",
+    "p": "paid",
+    "d": "AI human presenters for enterprise",
+    "u": "Enterprise video at scale",
+    "$": "Paid"
+  },
+  {
+    "n": "Tavus",
+    "p": "paid",
+    "d": "Personalized AI video at scale",
+    "u": "Sales outreach videos",
+    "$": "Paid"
+  },
+  {
+    "n": "DeepBrain AI",
+    "p": "paid",
+    "d": "Realistic AI anchors and chatbots",
+    "u": "News-style video content",
+    "$": "Paid"
+  },
+  {
+    "n": "Steve.ai",
+    "p": "freemium",
+    "d": "Animated explainer videos from script",
+    "u": "Explainer videos for startups",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Animoto",
+    "p": "freemium",
+    "d": "Template-based video maker",
+    "u": "Simple promo videos",
+    "$": "Free watermark / paid"
+  },
+  {
+    "n": "Biteable",
+    "p": "freemium",
+    "d": "Drag-drop marketing videos",
+    "u": "Small business promos",
+    "$": "Free / $49+/mo"
+  },
+  {
+    "n": "Renderforest",
+    "p": "freemium",
+    "d": "Logo intros, explainers, mockups",
+    "u": "Intro/outro packages",
+    "$": "Free watermark / paid"
+  },
+  {
+    "n": "Promo.com",
+    "p": "freemium",
+    "d": "Marketing video templates for social",
+    "u": "Social ad creatives",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Lumen5",
+    "p": "freemium",
+    "d": "Blog post to video converter",
+    "u": "Content marketing videos",
+    "$": "Free / $19+/mo"
+  },
+  {
+    "n": "Wave.video",
+    "p": "freemium",
+    "d": "Live streaming + video editing cloud",
+    "u": "Social video + streaming",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Kapwing",
+    "p": "freemium",
+    "d": "Collaborative online video editor",
+    "u": "Team content creation",
+    "$": "Free / $16+/mo"
+  },
+  {
+    "n": "FlexClip",
+    "p": "freemium",
+    "d": "Simple online video maker",
+    "u": "Quick social clips",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Canva Video",
+    "p": "freemium",
+    "d": "Video editing inside Canva",
+    "u": "Social media video bundles",
+    "$": "Free / Pro $13/mo"
+  },
+  {
+    "n": "Submagic",
+    "p": "paid",
+    "d": "Auto captions with emoji and B-roll",
+    "u": "Viral Shorts formatting",
+    "$": "~$20+/mo"
+  },
+  {
+    "n": "2short.ai",
+    "p": "freemium",
+    "d": "Extract Shorts from long YouTube videos",
+    "u": "Clip repurposing service",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Klap",
+    "p": "freemium",
+    "d": "YouTube to TikTok/Shorts converter",
+    "u": "Multi-platform clipping",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Vizard",
+    "p": "freemium",
+    "d": "AI clip generator with templates",
+    "u": "Podcast clipping agency",
+    "$": "Free mins / paid"
+  },
+  {
+    "n": "Munch",
+    "p": "paid",
+    "d": "AI extracts viral moments from long content",
+    "u": "Creator clipping tool",
+    "$": "Paid"
+  },
+  {
+    "n": "AutoPod",
+    "p": "paid",
+    "d": "Premiere/DaVinci podcast auto-editor",
+    "u": "Podcast editing speed",
+    "$": "$200+/plugins"
+  },
+  {
+    "n": "FireCut",
+    "p": "paid",
+    "d": "Premiere Pro AI editing plugin",
+    "u": "Pro editor workflow",
+    "$": "Paid plugin"
+  },
+  {
+    "n": "Typeframes",
+    "p": "freemium",
+    "d": "Text to animated video frames",
+    "u": "Product demo videos",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Creatomate",
+    "p": "freemium",
+    "d": "API video generation from templates",
+    "u": "Automated video at scale",
+    "$": "Free trial / API paid"
+  },
+  {
+    "n": "Shotstack",
+    "p": "freemium",
+    "d": "Developer video editing API",
+    "u": "Build video SaaS products",
+    "$": "Free tier / usage"
+  },
+  {
+    "n": "Haiper",
+    "p": "freemium",
+    "d": "AI video from text and images",
+    "u": "Creative short clips",
+    "$": "Free credits"
+  },
+  {
+    "n": "Genmo",
+    "p": "freemium",
+    "d": "Open creative AI video generation",
+    "u": "Experimental content",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Moonvalley",
+    "p": "freemium",
+    "d": "Cinematic AI video generation",
+    "u": "Film-style B-roll",
+    "$": "Free waitlist/credits"
+  },
+  {
+    "n": "Pixverse",
+    "p": "freemium",
+    "d": "AI video with motion effects",
+    "u": "Social effect videos",
+    "$": "Free daily credits"
+  },
+  {
+    "n": "Pollo AI",
+    "p": "freemium",
+    "d": "Multi-model AI video aggregator",
+    "u": "Compare models cheaply",
+    "$": "Free credits"
+  },
+  {
+    "n": "DomoAI",
+    "p": "freemium",
+    "d": "Style transfer and video-to-video AI",
+    "u": "Anime/style viral videos",
+    "$": "Discord free / paid"
+  },
+  {
+    "n": "GoEnhance",
+    "p": "freemium",
+    "d": "Video style transfer and enhancement",
+    "u": "Creative transformations",
+    "$": "Free credits"
+  },
+  {
+    "n": "PowerDirector AI",
+    "p": "freemium",
+    "d": "Consumer editor with AI tools",
+    "u": "Budget client edits",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Movavi Video Editor",
+    "p": "freemium",
+    "d": "Easy editor with AI background removal",
+    "u": "Beginner editing gigs",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "VN Video Editor",
+    "p": "free",
+    "d": "Free mobile/desktop editor",
+    "u": "Mobile-first Shorts",
+    "$": "Free"
+  },
+  {
+    "n": "Kdenlive",
+    "p": "free",
+    "d": "Open-source pro editor",
+    "u": "Free pro editing stack",
+    "$": "Free"
+  },
+  {
+    "n": "OpenShot",
+    "p": "free",
+    "d": "Simple cross-platform editor",
+    "u": "Basic freelance edits",
+    "$": "Free"
+  },
+  {
+    "n": "Shotcut",
+    "p": "free",
+    "d": "Open-source flexible editor",
+    "u": "No-cost editing pipeline",
+    "$": "Free"
+  },
+  {
+    "n": "Lightworks",
+    "p": "freemium",
+    "d": "Hollywood-grade free editor (720p)",
+    "u": "Film-style editing",
+    "$": "Free / paid 4K"
+  },
+  {
+    "n": "iMovie",
+    "p": "free",
+    "d": "Apple free editor for Mac/iOS",
+    "u": "Mac user video edits",
+    "$": "Free"
+  },
+  {
+    "n": "Animaker",
+    "p": "freemium",
+    "d": "Animated character video maker",
+    "u": "Explainer animations",
+    "$": "Free / $15+/mo"
+  },
+  {
+    "n": "Vyond",
+    "p": "paid",
+    "d": "Business animation platform",
+    "u": "Corporate animated videos",
+    "$": "$25+/mo"
+  },
+  {
+    "n": "Powtoon",
+    "p": "freemium",
+    "d": "Animated presentation videos",
+    "u": "Marketing animations",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Toonly",
+    "p": "paid",
+    "d": "Simple cartoon explainer tool",
+    "u": "Whiteboard-style videos",
+    "$": "Paid"
+  },
+  {
+    "n": "Moovly",
+    "p": "freemium",
+    "d": "Cloud animation and video maker",
+    "u": "Template animations",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Shuffll",
+    "p": "paid",
+    "d": "AI video production platform for brands",
+    "u": "Brand video series",
+    "$": "Paid"
+  },
+  {
+    "n": "Predis.ai",
+    "p": "freemium",
+    "d": "Social video and post generator",
+    "u": "Social media packages",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Revid.ai",
+    "p": "freemium",
+    "d": "Text to viral Shorts automation",
+    "u": "Faceless Shorts channels",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Invideo",
+    "p": "freemium",
+    "d": "5000+ templates, AI script writer",
+    "u": "Template-based client videos",
+    "$": "Free / $25+/mo"
+  },
+  {
+    "n": "Peech",
+    "p": "freemium",
+    "d": "Auto-branded marketing videos",
+    "u": "Brand-consistent content",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Raw Shorts",
+    "p": "freemium",
+    "d": "Text to whiteboard animation",
+    "u": "Educational videos",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Magisto",
+    "p": "paid",
+    "d": "AI auto-editing for marketing (Vimeo)",
+    "u": "Auto social videos",
+    "$": "Paid"
+  },
+  {
+    "n": "Reap",
+    "p": "freemium",
+    "d": "Long-form to Shorts with AI",
+    "u": "Content repurposing",
+    "$": "Freemium"
+  },
+  {
+    "n": "Chopcast",
+    "p": "freemium",
+    "d": "Podcast to clips with AI",
+    "u": "Podcast marketing service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Sonix",
+    "p": "freemium",
+    "d": "AI transcription for video workflows",
+    "u": "Subtitle/transcript service",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Rev.com AI",
+    "p": "paid",
+    "d": "AI + human captions and transcripts",
+    "u": "Captioning freelance",
+    "$": "Per minute"
+  },
+  {
+    "n": "Descript Overdub",
+    "p": "freemium",
+    "d": "AI voice cloning for corrections",
+    "u": "Fix audio without re-recording",
+    "$": "In Descript plans"
+  },
+  {
+    "n": "ElevenLabs",
+    "p": "freemium",
+    "d": "Realistic AI voice for narration",
+    "u": "Faceless video voiceovers",
+    "$": "10k chars free / $5+"
+  },
+  {
+    "n": "Edge TTS",
+    "p": "free",
+    "d": "Microsoft free neural text-to-speech",
+    "u": "Zero-cost narration",
+    "$": "Free"
+  },
+  {
+    "n": "Murf.ai",
+    "p": "freemium",
+    "d": "AI voiceover studio",
+    "u": "Commercial voiceovers",
+    "$": "Free trial / $19+"
+  },
+  {
+    "n": "Play.ht",
+    "p": "freemium",
+    "d": "AI voice generation API",
+    "u": "Audio content at scale",
+    "$": "Free / paid"
+  },
+  {
+    "n": "WellSaid Labs",
+    "p": "paid",
+    "d": "Enterprise AI voice",
+    "u": "Brand voice consistency",
+    "$": "Paid"
+  },
+  {
+    "n": "Resemble AI",
+    "p": "freemium",
+    "d": "Custom AI voice cloning",
+    "u": "Character/brand voices",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Pexels Video",
+    "p": "free",
+    "d": "Free stock video library",
+    "u": "B-roll for faceless videos",
+    "$": "Free"
+  },
+  {
+    "n": "Pixabay Video",
+    "p": "free",
+    "d": "Free stock footage and music",
+    "u": "Royalty-free B-roll",
+    "$": "Free"
+  },
+  {
+    "n": "Coverr",
+    "p": "free",
+    "d": "Free stock video for websites",
+    "u": "Background footage",
+    "$": "Free"
+  },
+  {
+    "n": "Mixkit",
+    "p": "free",
+    "d": "Free video clips and music",
+    "u": "Stock for editors",
+    "$": "Free"
+  },
+  {
+    "n": "Artgrid",
+    "p": "paid",
+    "d": "Premium stock footage subscription",
+    "u": "Pro client productions",
+    "$": "Paid subscription"
+  },
+  {
+    "n": "Storyblocks",
+    "p": "paid",
+    "d": "Unlimited stock video/audio",
+    "u": "Agency stock library",
+    "$": "$30+/mo"
+  },
+  {
+    "n": "Envato Elements",
+    "p": "paid",
+    "d": "Stock video, music, templates",
+    "u": "All-in-one creator assets",
+    "$": "$17+/mo"
+  },
+  {
+    "n": "FFmpeg",
+    "p": "free",
+    "d": "Command-line video processing",
+    "u": "Automate video pipelines",
+    "$": "Free open-source"
+  }
+]

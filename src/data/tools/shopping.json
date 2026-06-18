@@ -1,0 +1,786 @@
+[
+  {
+    "n": "Amazon Rufus",
+    "p": "free",
+    "d": "AI shopping assistant in Amazon app",
+    "u": "Amazon affiliate product reviews",
+    "$": "Free"
+  },
+  {
+    "n": "Google Shopping AI",
+    "p": "free",
+    "d": "AI product discovery in Google Search",
+    "u": "Google Shopping affiliate SEO",
+    "$": "Free"
+  },
+  {
+    "n": "Shopify Sidekick",
+    "p": "freemium",
+    "d": "AI assistant for Shopify store owners",
+    "u": "Shopify store setup service",
+    "$": "Shopify plans"
+  },
+  {
+    "n": "ChatGPT Shopping",
+    "p": "freemium",
+    "d": "Product search and compare in ChatGPT",
+    "u": "Affiliate product recommendation",
+    "$": "Plus / free"
+  },
+  {
+    "n": "Perplexity Shopping",
+    "p": "freemium",
+    "d": "AI product research with buy links",
+    "u": "Product review blog with links",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Klarna AI Assistant",
+    "p": "free",
+    "d": "AI shopping and payment assistant",
+    "u": "Deal finder content channel",
+    "$": "Free"
+  },
+  {
+    "n": "Pinterest Shopping AI",
+    "p": "free",
+    "d": "Visual AI product discovery",
+    "u": "Pinterest affiliate marketing",
+    "$": "Free"
+  },
+  {
+    "n": "Instagram Shopping AI",
+    "p": "free",
+    "d": "Meta AI product tags and shops",
+    "u": "Social commerce management",
+    "$": "Free"
+  },
+  {
+    "n": "TikTok Shop AI",
+    "p": "free",
+    "d": "AI product recommendations in TikTok",
+    "u": "TikTok affiliate live selling",
+    "$": "Free"
+  },
+  {
+    "n": "Honey (PayPal)",
+    "p": "free",
+    "d": "AI finds coupons and best prices",
+    "u": "Deal sharing affiliate content",
+    "$": "Free"
+  },
+  {
+    "n": "Capital One Shopping",
+    "p": "free",
+    "d": "Auto coupon and price comparison",
+    "u": "Browser extension referrals",
+    "$": "Free"
+  },
+  {
+    "n": "Rakuten",
+    "p": "free",
+    "d": "Cashback AI deal finder",
+    "u": "Cashback referral income",
+    "$": "Free"
+  },
+  {
+    "n": "CamelCamelCamel",
+    "p": "free",
+    "d": "Amazon price history tracker",
+    "u": "Deal alert newsletter business",
+    "$": "Free"
+  },
+  {
+    "n": "Keepa",
+    "p": "freemium",
+    "d": "Amazon price drop alerts and charts",
+    "u": "Amazon deal YouTube channel",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Slickdeals AI",
+    "p": "free",
+    "d": "Community deals with AI sorting",
+    "u": "Deal curation affiliate site",
+    "$": "Free"
+  },
+  {
+    "n": "Wirecutter (NYT)",
+    "p": "freemium",
+    "d": "AI-assisted product review engine",
+    "u": "Affiliate review site model",
+    "$": "Free / subscription"
+  },
+  {
+    "n": "Consumer Reports AI",
+    "p": "paid",
+    "d": "AI-enhanced product testing data",
+    "u": "Premium review content",
+    "$": "Subscription"
+  },
+  {
+    "n": "PriceRunner",
+    "p": "free",
+    "d": "AI price comparison across retailers",
+    "u": "Comparison shopping affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "Google Lens Shopping",
+    "p": "free",
+    "d": "Visual search to find products to buy",
+    "u": "Visual shopping guide content",
+    "$": "Free"
+  },
+  {
+    "n": "Snapchat Scan Shopping",
+    "p": "free",
+    "d": "Scan product to find and buy",
+    "u": "Social shopping tutorials",
+    "$": "Free"
+  },
+  {
+    "n": "eBay AI Search",
+    "p": "free",
+    "d": "Natural language product search on eBay",
+    "u": "eBay reselling and affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "Walmart AI Search",
+    "p": "free",
+    "d": "AI shopping assistant Walmart app",
+    "u": "Walmart affiliate content",
+    "$": "Free"
+  },
+  {
+    "n": "Target Circle AI",
+    "p": "free",
+    "d": "Personalized deals and recommendations",
+    "u": "Target deal content",
+    "$": "Free"
+  },
+  {
+    "n": "Instacart AI",
+    "p": "freemium",
+    "d": "Grocery shopping AI assistant",
+    "u": "Grocery delivery affiliate",
+    "$": "Free / fees"
+  },
+  {
+    "n": "DoorDash AI Ordering",
+    "p": "free",
+    "d": "AI restaurant and grocery suggestions",
+    "u": "Food delivery promo content",
+    "$": "Free"
+  },
+  {
+    "n": "Uber Eats AI",
+    "p": "free",
+    "d": "Personalized food order recommendations",
+    "u": "Food review affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "Flipkart AI Assistant",
+    "p": "free",
+    "d": "India shopping AI in Flipkart app",
+    "u": "Flipkart affiliate India",
+    "$": "Free"
+  },
+  {
+    "n": "Meesho AI Recommend",
+    "p": "free",
+    "d": "AI product picks for resellers",
+    "u": "Meesho reselling business",
+    "$": "Free"
+  },
+  {
+    "n": "Myntra AI Stylist",
+    "p": "free",
+    "d": "Fashion recommendation AI India",
+    "u": "Fashion affiliate content",
+    "$": "Free"
+  },
+  {
+    "n": "Nykaa AI Shop",
+    "p": "free",
+    "d": "Beauty shopping AI assistant India",
+    "u": "Beauty affiliate India",
+    "$": "Free"
+  },
+  {
+    "n": "Alibaba Accio AI",
+    "p": "free",
+    "d": "AI B2B sourcing assistant",
+    "u": "Import/export consulting",
+    "$": "Free"
+  },
+  {
+    "n": "1688 AI Search",
+    "p": "free",
+    "d": "AI product search on Alibaba China",
+    "u": "Dropshipping sourcing service",
+    "$": "Free"
+  },
+  {
+    "n": "AliExpress Choice AI",
+    "p": "free",
+    "d": "AI curated deals on AliExpress",
+    "u": "Dropshipping store products",
+    "$": "Free"
+  },
+  {
+    "n": "Oberlo AI (Shopify)",
+    "p": "freemium",
+    "d": "AI product import for dropshipping",
+    "u": "Dropshipping store setup",
+    "$": "Shopify app"
+  },
+  {
+    "n": "DSers",
+    "p": "freemium",
+    "d": "AI AliExpress dropshipping automation",
+    "u": "Manage dropship stores",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Spocket",
+    "p": "freemium",
+    "d": "US/EU supplier dropshipping AI picks",
+    "u": "Premium dropshipping niche",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Zendrop",
+    "p": "freemium",
+    "d": "AI product research for dropshippers",
+    "u": "Dropshipping coaching",
+    "$": "Free / paid"
+  },
+  {
+    "n": "AutoDS",
+    "p": "paid",
+    "d": "Automated dropshipping with AI",
+    "u": "Full dropship automation service",
+    "$": "$26+/mo"
+  },
+  {
+    "n": "Sell The Trend",
+    "p": "paid",
+    "d": "AI winning product finder",
+    "u": "Product research as a service",
+    "$": "$40+/mo"
+  },
+  {
+    "n": "Ecomhunt",
+    "p": "freemium",
+    "d": "Curated trending products daily",
+    "u": "Dropship product curation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Niche Scraper",
+    "p": "paid",
+    "d": "AI Shopify store and product spy",
+    "u": "Competitor research service",
+    "$": "Paid"
+  },
+  {
+    "n": "PPSPY",
+    "p": "paid",
+    "d": "Shopify store analytics AI",
+    "u": "E-commerce intel consulting",
+    "$": "Paid"
+  },
+  {
+    "n": "Dropispy",
+    "p": "paid",
+    "d": "Facebook ad product spy tool",
+    "u": "Ad research for dropshippers",
+    "$": "Paid"
+  },
+  {
+    "n": "AdSpy",
+    "p": "paid",
+    "d": "Social ad intelligence for products",
+    "u": "Winning product research gigs",
+    "$": "$149/mo"
+  },
+  {
+    "n": "BigSpy",
+    "p": "freemium",
+    "d": "Multi-platform ad spy tool",
+    "u": "E-com ad analysis service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Minea",
+    "p": "freemium",
+    "d": "AI finds winning dropship products",
+    "u": "Product research freelance",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Shine Commerce",
+    "p": "paid",
+    "d": "AI e-commerce product analytics",
+    "u": "Store optimization consulting",
+    "$": "Paid"
+  },
+  {
+    "n": "Prisync",
+    "p": "paid",
+    "d": "AI competitor price tracking",
+    "u": "Pricing strategy consulting",
+    "$": "Paid"
+  },
+  {
+    "n": "Competera",
+    "p": "paid",
+    "d": "AI retail price optimization",
+    "u": "Retail pricing freelance",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Revionics",
+    "p": "paid",
+    "d": "AI pricing for retailers",
+    "u": "Enterprise retail consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Dynamic Yield",
+    "p": "paid",
+    "d": "AI personalization for e-commerce",
+    "u": "Conversion optimization service",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Nosto",
+    "p": "paid",
+    "d": "AI product recommendations engine",
+    "u": "E-commerce personalization setup",
+    "$": "Paid"
+  },
+  {
+    "n": "Klevu",
+    "p": "paid",
+    "d": "AI site search for online stores",
+    "u": "Store search optimization",
+    "$": "Paid"
+  },
+  {
+    "n": "Algolia AI Search",
+    "p": "freemium",
+    "d": "Neural search for e-commerce",
+    "u": "Developer search integration",
+    "$": "Free tier / paid"
+  },
+  {
+    "n": "Constructor.io",
+    "p": "paid",
+    "d": "AI product discovery platform",
+    "u": "Enterprise search consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Bloomreach",
+    "p": "paid",
+    "d": "AI commerce experience cloud",
+    "u": "E-commerce AI consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Emplifi",
+    "p": "paid",
+    "d": "AI social commerce intelligence",
+    "u": "Social shop management",
+    "$": "Paid"
+  },
+  {
+    "n": "CommentSold",
+    "p": "paid",
+    "d": "AI live selling for boutiques",
+    "u": "Live selling setup service",
+    "$": "Paid"
+  },
+  {
+    "n": "Whatnot AI",
+    "p": "free",
+    "d": "AI live auction shopping platform",
+    "u": "Live selling on Whatnot",
+    "$": "Free / fees"
+  },
+  {
+    "n": "Poshmark AI",
+    "p": "free",
+    "d": "AI listing and pricing for resale",
+    "u": "Reselling business automation",
+    "$": "Free / fees"
+  },
+  {
+    "n": "Depop AI",
+    "p": "free",
+    "d": "Fashion resale with smart search",
+    "u": "Vintage reselling income",
+    "$": "Free / fees"
+  },
+  {
+    "n": "Mercari AI",
+    "p": "free",
+    "d": "Smart pricing suggestions for resale",
+    "u": "Flip items online for profit",
+    "$": "Free / fees"
+  },
+  {
+    "n": "Vinted AI",
+    "p": "free",
+    "d": "Secondhand fashion AI recommendations",
+    "u": "EU reselling business",
+    "$": "Free"
+  },
+  {
+    "n": "StockX AI Pricing",
+    "p": "free",
+    "d": "AI sneaker/streetwear market prices",
+    "u": "Sneaker reselling guides",
+    "$": "Free"
+  },
+  {
+    "n": "GOAT AI",
+    "p": "free",
+    "d": "Authenticated resale price AI",
+    "u": "Sneaker flip content",
+    "$": "Free"
+  },
+  {
+    "n": "Rebag Clair AI",
+    "p": "free",
+    "d": "Instant luxury bag buyout AI quote",
+    "u": "Luxury resale consulting",
+    "$": "Free"
+  },
+  {
+    "n": "The RealReal AI",
+    "p": "free",
+    "d": "Luxury consignment AI pricing",
+    "u": "Luxury resale affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "Vestiaire AI",
+    "p": "free",
+    "d": "Pre-owned fashion AI authentication",
+    "u": "Fashion resale content",
+    "$": "Free"
+  },
+  {
+    "n": "Scan & Shop apps",
+    "p": "free",
+    "d": "Barcode scan to compare prices",
+    "u": "Deal hunting service",
+    "$": "Free"
+  },
+  {
+    "n": "ShopSavvy",
+    "p": "free",
+    "d": "Barcode price comparison app",
+    "u": "Price comparison content",
+    "$": "Free"
+  },
+  {
+    "n": "BuyVia",
+    "p": "free",
+    "d": "Scan barcode for best online price",
+    "u": "Shopping deal newsletter",
+    "$": "Free"
+  },
+  {
+    "n": "Earny",
+    "p": "free",
+    "d": "AI refunds when prices drop",
+    "u": "Refer friends to Earny",
+    "$": "Free"
+  },
+  {
+    "n": "Paribus",
+    "p": "free",
+    "d": "Automatic price drop refunds",
+    "u": "Money-saving tips content",
+    "$": "Free"
+  },
+  {
+    "n": "Ibotta",
+    "p": "free",
+    "d": "AI cashback on groceries and retail",
+    "u": "Cashback referral income",
+    "$": "Free"
+  },
+  {
+    "n": "Fetch Rewards",
+    "p": "free",
+    "d": "Receipt scan AI for rewards",
+    "u": "Referral app income",
+    "$": "Free"
+  },
+  {
+    "n": "Dosh",
+    "p": "free",
+    "d": "Automatic cashback AI linking cards",
+    "u": "Passive cashback referrals",
+    "$": "Free"
+  },
+  {
+    "n": "TopCashback",
+    "p": "free",
+    "d": "Highest cashback rate aggregator",
+    "u": "Cashback guide affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "RetailMeNot",
+    "p": "free",
+    "d": "AI coupon and cashback finder",
+    "u": "Coupon site affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "Groupon AI Deals",
+    "p": "free",
+    "d": "Personalized local deal recommendations",
+    "u": "Local deal promotion",
+    "$": "Free"
+  },
+  {
+    "n": "Wish AI Feed",
+    "p": "free",
+    "d": "AI personalized cheap product feed",
+    "u": "Wish affiliate marketing",
+    "$": "Free"
+  },
+  {
+    "n": "Temu AI Recommend",
+    "p": "free",
+    "d": "Ultra-cheap product AI discovery",
+    "u": "Temu affiliate viral content",
+    "$": "Free"
+  },
+  {
+    "n": "Shein AI Stylist",
+    "p": "free",
+    "d": "Fast fashion AI recommendations",
+    "u": "Shein haul affiliate content",
+    "$": "Free"
+  },
+  {
+    "n": "Zalando AI",
+    "p": "free",
+    "d": "European fashion AI sizing",
+    "u": "EU fashion affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "ASOS AI Fit",
+    "p": "free",
+    "d": "Size recommendation AI fashion",
+    "u": "Fashion review channel",
+    "$": "Free"
+  },
+  {
+    "n": "Stitch Fix AI",
+    "p": "paid",
+    "d": "AI personal stylist subscription box",
+    "u": "Stitch Fix referral income",
+    "$": "Subscription"
+  },
+  {
+    "n": "Amazon Personalize",
+    "p": "paid",
+    "d": "AWS ML product recommendation API",
+    "u": "Build reco engines for stores",
+    "$": "Pay per use"
+  },
+  {
+    "n": "Rebuy Engine",
+    "p": "paid",
+    "d": "AI upsell for Shopify stores",
+    "u": "Shopify optimization service",
+    "$": "Paid"
+  },
+  {
+    "n": "Recharge AI",
+    "p": "paid",
+    "d": "Subscription commerce AI for Shopify",
+    "u": "Subscription box setup",
+    "$": "Paid"
+  },
+  {
+    "n": "Gorgias AI",
+    "p": "paid",
+    "d": "AI customer service for e-commerce",
+    "u": "Store support setup freelance",
+    "$": "Paid"
+  },
+  {
+    "n": "Tidio Lyro E-commerce",
+    "p": "freemium",
+    "d": "AI sales chatbot for online stores",
+    "u": "Chatbot setup for shops",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Octane AI Quiz",
+    "p": "paid",
+    "d": "AI product quiz for Shopify",
+    "u": "Quiz funnel building service",
+    "$": "Paid"
+  },
+  {
+    "n": "Juno AI Shopping",
+    "p": "freemium",
+    "d": "AI personal shopping assistant app",
+    "u": "Personal shopper service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Phia",
+    "p": "free",
+    "d": "AI finds if item is cheaper elsewhere",
+    "u": "Deal finder browser tool content",
+    "$": "Free"
+  },
+  {
+    "n": "Vetted AI",
+    "p": "free",
+    "d": "AI product review aggregator",
+    "u": "Product comparison affiliate site",
+    "$": "Free"
+  },
+  {
+    "n": "Cnet AI Product Reviews",
+    "p": "free",
+    "d": "AI-assisted tech product reviews",
+    "u": "Tech affiliate blog model",
+    "$": "Free"
+  },
+  {
+    "n": "Tom's Guide AI",
+    "p": "free",
+    "d": "AI-enhanced buying guides",
+    "u": "Affiliate review content",
+    "$": "Free"
+  },
+  {
+    "n": "Rtings AI Insights",
+    "p": "free",
+    "d": "Data-driven product testing AI",
+    "u": "Premium review site income",
+    "$": "Free / donation"
+  },
+  {
+    "n": "Fakespot",
+    "p": "freemium",
+    "d": "AI detects fake Amazon reviews",
+    "u": "Honest review channel trust",
+    "$": "Free / paid"
+  },
+  {
+    "n": "ReviewMeta",
+    "p": "free",
+    "d": "Amazon review analyzer AI",
+    "u": "Product research content",
+    "$": "Free"
+  },
+  {
+    "n": "Shopify Magic",
+    "p": "freemium",
+    "d": "AI product descriptions and emails",
+    "u": "Shopify store content service",
+    "$": "Shopify plans"
+  },
+  {
+    "n": "WooCommerce AI",
+    "p": "freemium",
+    "d": "WordPress store AI plugins",
+    "u": "WooCommerce setup freelance",
+    "$": "Free plugins / paid"
+  },
+  {
+    "n": "BigCommerce AI",
+    "p": "freemium",
+    "d": "AI tools for BigCommerce stores",
+    "u": "BigCommerce dev consulting",
+    "$": "Platform plans"
+  },
+  {
+    "n": "Squarespace Commerce AI",
+    "p": "freemium",
+    "d": "AI product and site generation",
+    "u": "Small store setup gigs",
+    "$": "Plans"
+  },
+  {
+    "n": "Wix eCommerce AI",
+    "p": "freemium",
+    "d": "AI store builder and products",
+    "u": "Quick online shop creation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Etsy AI Tools",
+    "p": "freemium",
+    "d": "Etsy seller AI listing optimization",
+    "u": "Etsy shop management service",
+    "$": "Free / apps paid"
+  },
+  {
+    "n": "eRank",
+    "p": "freemium",
+    "d": "Etsy SEO and trend AI research",
+    "u": "Etsy SEO consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Alura",
+    "p": "freemium",
+    "d": "Etsy product research AI tool",
+    "u": "Etsy niche research service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "EverBee",
+    "p": "freemium",
+    "d": "Etsy analytics and product AI",
+    "u": "Etsy store coaching",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Printify AI",
+    "p": "freemium",
+    "d": "AI design for print-on-demand",
+    "u": "POD store without inventory",
+    "$": "Free / per product"
+  },
+  {
+    "n": "Printful AI",
+    "p": "freemium",
+    "d": "AI mockup and design for POD",
+    "u": "Custom merch business",
+    "$": "Free / per order"
+  },
+  {
+    "n": "Redbubble AI Tags",
+    "p": "free",
+    "d": "AI-optimized tags for POD art",
+    "u": "POD artist passive income",
+    "$": "Free / commission"
+  },
+  {
+    "n": "Society6 AI",
+    "p": "free",
+    "d": "Art marketplace with smart discovery",
+    "u": "Art print passive income",
+    "$": "Free / commission"
+  }
+]

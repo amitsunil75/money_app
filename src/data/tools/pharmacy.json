@@ -1,0 +1,765 @@
+[
+  {
+    "n": "Marg ERP Pharmacy",
+    "p": "paid",
+    "d": "Indian pharmacy billing GST",
+    "u": "Medical store billing software",
+    "$": "License"
+  },
+  {
+    "n": "Medeil",
+    "p": "freemium",
+    "d": "Pharmacy POS India",
+    "u": "Small pharmacy billing",
+    "$": "Free / paid"
+  },
+  {
+    "n": "PharmacyPro",
+    "p": "paid",
+    "d": "Retail pharmacy management",
+    "u": "Inventory + billing India",
+    "$": "Subscription"
+  },
+  {
+    "n": "RedBook",
+    "p": "paid",
+    "d": "Pharmacy software India",
+    "u": "Drug license compliance billing",
+    "$": "License"
+  },
+  {
+    "n": "GOFRUGAL Pharmacy",
+    "p": "paid",
+    "d": "Expiry batch tracking AI alerts",
+    "u": "Reduce pharmacy wastage",
+    "$": "Paid"
+  },
+  {
+    "n": "Ecogreen",
+    "p": "paid",
+    "d": "Pharmacy ERP India",
+    "u": "Chain pharmacy management",
+    "$": "Paid"
+  },
+  {
+    "n": "WinPharm",
+    "p": "paid",
+    "d": "US pharmacy system reference",
+    "u": "Learn pharmacy workflow AI",
+    "$": "Paid"
+  },
+  {
+    "n": "PioneerRx",
+    "p": "paid",
+    "d": "Pharmacy workflow AI US",
+    "u": "Advanced pharmacy ops model",
+    "$": "Enterprise"
+  },
+  {
+    "n": "PharmacyKeeper",
+    "p": "paid",
+    "d": "Inventory control pharmacy",
+    "u": "Stock reorder automation",
+    "$": "Paid"
+  },
+  {
+    "n": "Rx30",
+    "p": "paid",
+    "d": "Pharmacy management cloud",
+    "u": "Multi-store pharmacy",
+    "$": "Paid"
+  },
+  {
+    "n": "Truepill API",
+    "p": "paid",
+    "d": "Telepharmacy fulfillment",
+    "u": "Online pharmacy backend",
+    "$": "API fees"
+  },
+  {
+    "n": "PharmEasy Partner",
+    "p": "freemium",
+    "d": "List pharmacy India online",
+    "u": "Delivery orders to store",
+    "$": "Commission"
+  },
+  {
+    "n": "1mg Partner",
+    "p": "freemium",
+    "d": "Online medicine orders India",
+    "u": "E-pharmacy channel revenue",
+    "$": "Commission"
+  },
+  {
+    "n": "Netmeds Partner",
+    "p": "freemium",
+    "d": "Tata e-pharmacy listing",
+    "u": "Expand pharmacy reach",
+    "$": "Commission"
+  },
+  {
+    "n": "Apollo 247 Partner",
+    "p": "freemium",
+    "d": "Digital pharmacy network",
+    "u": "Partner store deliveries",
+    "$": "Commission"
+  },
+  {
+    "n": "ChatGPT",
+    "p": "freemium",
+    "d": "OTC advice content NOT Rx",
+    "u": "Wellness blog educational only",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Claude",
+    "p": "freemium",
+    "d": "Draft SOP compliance docs",
+    "u": "Pharmacy policy documents",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Vyapar",
+    "p": "freemium",
+    "d": "Simple pharmacy billing India",
+    "u": "Micro pharmacy GST bills",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Tally",
+    "p": "paid",
+    "d": "Pharmacy accounts GST",
+    "u": "Financial compliance India",
+    "$": "License"
+  },
+  {
+    "n": "Zoho Inventory",
+    "p": "freemium",
+    "d": "Batch expiry tracking",
+    "u": "Near-expiry discount alerts",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Sortly",
+    "p": "freemium",
+    "d": "Visual shelf inventory",
+    "u": "Organize pharmacy stockroom",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "TradeGecko",
+    "p": "paid",
+    "d": "Wholesale pharmacy orders",
+    "u": "B2B medicine distribution",
+    "$": "Paid"
+  },
+  {
+    "n": "Oracle NetSuite",
+    "p": "paid",
+    "d": "Enterprise pharmacy ERP",
+    "u": "Large chain pharmacy",
+    "$": "Enterprise"
+  },
+  {
+    "n": "SAP Pharmacy Retail",
+    "p": "paid",
+    "d": "Chain pharmacy ERP",
+    "u": "National pharmacy chain",
+    "$": "Enterprise"
+  },
+  {
+    "n": "BD Rowa",
+    "p": "paid",
+    "d": "Automated pharmacy storage",
+    "u": "High-volume robot pharmacy",
+    "$": "Capital equipment"
+  },
+  {
+    "n": "ScriptPro",
+    "p": "paid",
+    "d": "Pharmacy automation robots",
+    "u": "Hospital pharmacy automation",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Omnicell",
+    "p": "paid",
+    "d": "Medication management AI",
+    "u": "Hospital pharmacy tech",
+    "$": "Enterprise"
+  },
+  {
+    "n": "FDB MedKnowledge",
+    "p": "paid",
+    "d": "Drug database interactions",
+    "u": "Safety check upsell service",
+    "$": "Subscription"
+  },
+  {
+    "n": "First Databank",
+    "p": "paid",
+    "d": "Drug interaction API",
+    "u": "Clinical decision support",
+    "$": "Paid"
+  },
+  {
+    "n": "Medscape",
+    "p": "freemium",
+    "d": "Drug reference for pharmacists",
+    "u": "Staff training resource",
+    "$": "Free / paid"
+  },
+  {
+    "n": "UpToDate",
+    "p": "paid",
+    "d": "Clinical reference",
+    "u": "Pharmacist continuing education",
+    "$": "Subscription"
+  },
+  {
+    "n": "Google Business Profile",
+    "p": "free",
+    "d": "Local pharmacy discovery",
+    "u": "Rank medicine shop near me",
+    "$": "Free"
+  },
+  {
+    "n": "JustDial Pharmacy",
+    "p": "paid",
+    "d": "Local leads India",
+    "u": "Phone orders local area",
+    "$": "Paid listing"
+  },
+  {
+    "n": "WhatsApp Business",
+    "p": "free",
+    "d": "Repeat customer orders",
+    "u": "Home delivery medicine orders",
+    "$": "Free"
+  },
+  {
+    "n": "Interakt",
+    "p": "freemium",
+    "d": "WhatsApp commerce pharmacy",
+    "u": "Catalog OTC products",
+    "$": "Paid plans"
+  },
+  {
+    "n": "ManyChat",
+    "p": "freemium",
+    "d": "Refill reminder bot",
+    "u": "Chronic medicine reorder alerts",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Mailchimp",
+    "p": "freemium",
+    "d": "Health tip newsletters",
+    "u": "OTC promo email campaigns",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Canva",
+    "p": "freemium",
+    "d": "Discount offer posters",
+    "u": "Festival pharmacy sales creative",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Meta Ads",
+    "p": "paid",
+    "d": "Local pharmacy ads",
+    "u": "OTC product promotion",
+    "$": "Ad spend"
+  },
+  {
+    "n": "Google Ads",
+    "p": "paid",
+    "d": "Search local pharmacy",
+    "u": "Capture near me searches",
+    "$": "Ad spend"
+  },
+  {
+    "n": "Semrush",
+    "p": "paid",
+    "d": "Local SEO pharmacy",
+    "u": "Organic local visibility",
+    "$": "Paid"
+  },
+  {
+    "n": "Podium",
+    "p": "paid",
+    "d": "Review generation",
+    "u": "Google reviews pharmacy",
+    "$": "Paid"
+  },
+  {
+    "n": "Birdeye",
+    "p": "paid",
+    "d": "Multi-location pharmacy reviews",
+    "u": "Chain reputation mgmt",
+    "$": "Paid"
+  },
+  {
+    "n": "Photoroom",
+    "p": "freemium",
+    "d": "OTC product catalog photos",
+    "u": "WhatsApp catalog images",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Shopify",
+    "p": "freemium",
+    "d": "Online OTC store",
+    "u": "E-pharmacy own website",
+    "$": "Monthly"
+  },
+  {
+    "n": "WooCommerce",
+    "p": "free",
+    "d": "WordPress pharmacy shop",
+    "u": "OTC e-commerce",
+    "$": "Hosting"
+  },
+  {
+    "n": "Dukaan",
+    "p": "freemium",
+    "d": "Quick online medicine catalog India",
+    "u": "Instant pharmacy storefront",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Razorpay",
+    "p": "paid",
+    "d": "Payment collection India",
+    "u": "UPI card payments pharmacy",
+    "$": "MDR"
+  },
+  {
+    "n": "Paytm Business",
+    "p": "free",
+    "d": "QR payments pharmacy",
+    "u": "Counter UPI collection",
+    "$": "Free"
+  },
+  {
+    "n": "PhonePe Business",
+    "p": "free",
+    "d": "Soundbox UPI pharmacy",
+    "u": "Payment alerts counter",
+    "$": "Free"
+  },
+  {
+    "n": "Shiprocket",
+    "p": "freemium",
+    "d": "Deliver medicine parcels India",
+    "u": "Home delivery logistics",
+    "$": "Per shipment"
+  },
+  {
+    "n": "Dunzo Partner",
+    "p": "freemium",
+    "d": "Hyperlocal delivery India",
+    "u": "30-min medicine delivery",
+    "$": "Commission"
+  },
+  {
+    "n": "Swiggy Instamart Partner",
+    "p": "freemium",
+    "d": "Quick commerce listing",
+    "u": "OTC on instant delivery apps",
+    "$": "Commission"
+  },
+  {
+    "n": "Blinkit Partner",
+    "p": "freemium",
+    "d": "Dark store pharmacy tie-up",
+    "u": "Quick commerce medicine OTC",
+    "$": "Commission"
+  },
+  {
+    "n": "Zomato Quick Partner",
+    "p": "freemium",
+    "d": "Instant delivery listing",
+    "u": "Urban pharmacy quick delivery",
+    "$": "Commission"
+  },
+  {
+    "n": "Practo Pharmacy",
+    "p": "freemium",
+    "d": "Prescription order platform India",
+    "u": "Doctor Rx fulfillment partner",
+    "$": "Commission"
+  },
+  {
+    "n": "Tata 1mg SaaS",
+    "p": "paid",
+    "d": "Pharmacy digitization India",
+    "u": "Full stack e-pharmacy enable",
+    "$": "Paid"
+  },
+  {
+    "n": "HealthPlix",
+    "p": "paid",
+    "d": "Clinic-pharmacy integration India",
+    "u": "Rx flow from doctors",
+    "$": "Paid"
+  },
+  {
+    "n": "DocEngage",
+    "p": "paid",
+    "d": "Pharmacy CRM India",
+    "u": "Repeat chronic patient CRM",
+    "$": "Paid"
+  },
+  {
+    "n": "PillPack (Amazon model)",
+    "p": "paid",
+    "d": "Pill packaging inspiration",
+    "u": "Chronic care packaging service",
+    "$": "N/A"
+  },
+  {
+    "n": "MedAdvisor",
+    "p": "paid",
+    "d": "Patient adherence app partner",
+    "u": "Refill reminder partnership",
+    "$": "Partnership"
+  },
+  {
+    "n": "RxSaver",
+    "p": "free",
+    "d": "Discount card affiliate US model",
+    "u": "Affiliate discount programs",
+    "$": "Commission"
+  },
+  {
+    "n": "GoodRx Affiliate",
+    "p": "free",
+    "d": "Prescription savings affiliate",
+    "u": "Content monetization caution",
+    "$": "Commission"
+  },
+  {
+    "n": "SingleCare",
+    "p": "free",
+    "d": "Rx discount affiliate",
+    "u": "Compare savings content",
+    "$": "Commission"
+  },
+  {
+    "n": "QuickBooks",
+    "p": "paid",
+    "d": "Pharmacy accounting",
+    "u": "P&L expense tracking",
+    "$": "Monthly"
+  },
+  {
+    "n": "Xero",
+    "p": "paid",
+    "d": "Cloud books pharmacy",
+    "u": "Accountant-ready reports",
+    "$": "Monthly"
+  },
+  {
+    "n": "FreshBooks",
+    "p": "paid",
+    "d": "Simple invoicing",
+    "u": "B2B hospital supply invoices",
+    "$": "Monthly"
+  },
+  {
+    "n": "Expensify",
+    "p": "freemium",
+    "d": "Scan supplier receipts",
+    "u": "Track distributor invoices",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Dext",
+    "p": "paid",
+    "d": "Receipt OCR accounting",
+    "u": "Auto bookkeeping entries",
+    "$": "Paid"
+  },
+  {
+    "n": "Microsoft Copilot Excel",
+    "p": "freemium",
+    "d": "Purchase sheet AI",
+    "u": "Reorder quantity formulas",
+    "$": "M365"
+  },
+  {
+    "n": "Google Sheets Gemini",
+    "p": "free",
+    "d": "Stock level alerts",
+    "u": "Free inventory sheet",
+    "$": "Free"
+  },
+  {
+    "n": "Power BI",
+    "p": "freemium",
+    "d": "Sales dashboard pharmacy",
+    "u": "Visualize daily revenue",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Looker Studio",
+    "p": "free",
+    "d": "Free pharmacy reports",
+    "u": "Owner daily dashboard",
+    "$": "Free"
+  },
+  {
+    "n": "Zapier",
+    "p": "freemium",
+    "d": "Low stock WhatsApp alert",
+    "u": "Automate reorder notifications",
+    "$": "Free / paid"
+  },
+  {
+    "n": "n8n",
+    "p": "free",
+    "d": "Custom pharmacy automations",
+    "u": "Integrate billing + delivery",
+    "$": "Free"
+  },
+  {
+    "n": "Notion AI",
+    "p": "freemium",
+    "d": "License expiry tracker",
+    "u": "Drug license renewal reminders",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Calendly",
+    "p": "freemium",
+    "d": "Health camp bookings",
+    "u": "Free BP check camp slots",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Typeform",
+    "p": "freemium",
+    "d": "Customer feedback forms",
+    "u": "Service quality surveys",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Hotjar",
+    "p": "freemium",
+    "d": "Online store UX",
+    "u": "Improve checkout flow",
+    "$": "Free / paid"
+  },
+  {
+    "n": "GA4",
+    "p": "free",
+    "d": "E-pharmacy analytics",
+    "u": "Track online orders",
+    "$": "Free"
+  },
+  {
+    "n": "Gorgias",
+    "p": "paid",
+    "d": "Customer support inbox",
+    "u": "Handle order status queries",
+    "$": "Paid"
+  },
+  {
+    "n": "Freshdesk",
+    "p": "freemium",
+    "d": "Ticket support pharmacy",
+    "u": "Delivery issue tracking",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Twilio",
+    "p": "paid",
+    "d": "SMS order ready alerts",
+    "u": "Pickup notification",
+    "$": "Per SMS"
+  },
+  {
+    "n": "Jasper",
+    "p": "paid",
+    "d": "OTC product descriptions",
+    "u": "E-com listing copy",
+    "$": "Paid"
+  },
+  {
+    "n": "Copy.ai",
+    "p": "freemium",
+    "d": "Marketing copy OTC",
+    "u": "Social promo text",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Buffer",
+    "p": "freemium",
+    "d": "Health awareness posts",
+    "u": "Seasonal flu vitamin promos",
+    "$": "Free / paid"
+  },
+  {
+    "n": "CapCut",
+    "p": "free",
+    "d": "Short promo videos OTC",
+    "u": "Instagram Reels pharmacy",
+    "$": "Free"
+  },
+  {
+    "n": "AdCreative.ai",
+    "p": "freemium",
+    "d": "Ad banners OTC products",
+    "u": "Facebook offer creatives",
+    "$": "Free credits"
+  },
+  {
+    "n": "Loyalty Lion",
+    "p": "paid",
+    "d": "Points loyalty program",
+    "u": "Repeat customer rewards",
+    "$": "Paid"
+  },
+  {
+    "n": "Smile.io",
+    "p": "freemium",
+    "d": "Loyalty for Shopify pharmacy",
+    "u": "Points on OTC purchases",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Yotpo",
+    "p": "paid",
+    "d": "Reviews for online pharmacy",
+    "u": "Social proof OTC products",
+    "$": "Paid"
+  },
+  {
+    "n": "Judge.me",
+    "p": "freemium",
+    "d": "Product reviews widget",
+    "u": "Trust on online store",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Sentry MD (ref)",
+    "p": "paid",
+    "d": "Cold chain monitoring",
+    "u": "Vaccine fridge IoT upsell",
+    "$": "Hardware"
+  },
+  {
+    "n": "Temptime",
+    "p": "paid",
+    "d": "Temperature monitoring pharma",
+    "u": "Compliance cold storage",
+    "$": "Paid"
+  },
+  {
+    "n": "Controlant",
+    "p": "paid",
+    "d": "Pharma supply chain IoT",
+    "u": "Distribution quality tracking",
+    "$": "Enterprise"
+  },
+  {
+    "n": "TraceLink",
+    "p": "paid",
+    "d": "Serialization track trace",
+    "u": "Regulatory compliance tech",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Antares Vision",
+    "p": "paid",
+    "d": "Pharma packaging inspection AI",
+    "u": "Manufacturing QC consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Viso AI Pharmacy",
+    "p": "paid",
+    "d": "Shelf monitoring computer vision",
+    "u": "Planogram compliance audit",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Aisles AI",
+    "p": "paid",
+    "d": "Retail shelf analytics",
+    "u": "OTC aisle optimization",
+    "$": "Paid"
+  },
+  {
+    "n": "Trax",
+    "p": "paid",
+    "d": "In-store shelf AI audit",
+    "u": "FMCG pharmacy shelf service",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Relex Solutions",
+    "p": "paid",
+    "d": "Demand forecasting retail pharma",
+    "u": "Reduce stockouts overstock",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Blue Yonder",
+    "p": "paid",
+    "d": "Supply chain AI pharmacy chains",
+    "u": "Enterprise replenishment",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Kinaxis",
+    "p": "paid",
+    "d": "Supply planning pharma",
+    "u": "Distributor planning consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Coupa",
+    "p": "paid",
+    "d": "Procurement spend analytics",
+    "u": "Optimize supplier purchases",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Procurify",
+    "p": "paid",
+    "d": "Purchase order workflow",
+    "u": "Control store buying",
+    "$": "Paid"
+  },
+  {
+    "n": "Precoro",
+    "p": "paid",
+    "d": "PO and invoice automation",
+    "u": "Streamline distributor orders",
+    "$": "Paid"
+  },
+  {
+    "n": "Bill.com",
+    "p": "paid",
+    "d": "Pay supplier bills online",
+    "u": "Automate AP pharmacy",
+    "$": "Paid"
+  },
+  {
+    "n": "Ramp",
+    "p": "freemium",
+    "d": "Corporate card expense AI",
+    "u": "Track pharmacy operating costs",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Brex",
+    "p": "freemium",
+    "d": "Business card + expense",
+    "u": "Purchase expense visibility",
+    "$": "Free / paid"
+  }
+]

@@ -1,0 +1,794 @@
+[
+  {
+    "n": "Ada Health",
+    "p": "freemium",
+    "d": "AI symptom assessment and health guide",
+    "u": "Health education content (not medical advice)",
+    "$": "Free / premium"
+  },
+  {
+    "n": "Babylon Health",
+    "p": "freemium",
+    "d": "AI triage and telehealth consultations",
+    "u": "Telehealth affiliate referrals",
+    "$": "Free / subscription"
+  },
+  {
+    "n": "Buoy Health",
+    "p": "free",
+    "d": "AI symptom checker with care guidance",
+    "u": "Health literacy blog content",
+    "$": "Free"
+  },
+  {
+    "n": "K Health",
+    "p": "freemium",
+    "d": "AI doctor chat based on millions of cases",
+    "u": "Telehealth referral content",
+    "$": "Free / visit fees"
+  },
+  {
+    "n": "Symptomate",
+    "p": "freemium",
+    "d": "AI symptom checker by Infermedica",
+    "u": "Health app review channel",
+    "$": "Free / B2B"
+  },
+  {
+    "n": "Infermedica",
+    "p": "paid",
+    "d": "AI symptom checker API for healthcare",
+    "u": "Build health triage apps",
+    "$": "Enterprise API"
+  },
+  {
+    "n": "Healthily (Your.MD)",
+    "p": "free",
+    "d": "AI personal health assistant",
+    "u": "Wellness content creation",
+    "$": "Free"
+  },
+  {
+    "n": "WebMD Symptom Checker",
+    "p": "free",
+    "d": "AI-assisted symptom lookup",
+    "u": "Health SEO content",
+    "$": "Free"
+  },
+  {
+    "n": "Mayo Clinic Symptom Checker",
+    "p": "free",
+    "d": "Trusted medical symptom AI tool",
+    "u": "Medical education content",
+    "$": "Free"
+  },
+  {
+    "n": "Cleveland Clinic AI",
+    "p": "free",
+    "d": "Health information AI search",
+    "u": "Health newsletter business",
+    "$": "Free"
+  },
+  {
+    "n": "Google Med-PaLM",
+    "p": "paid",
+    "d": "Google medical LLM research model",
+    "u": "Healthcare AI dev consulting",
+    "$": "Research/enterprise"
+  },
+  {
+    "n": "OpenAI HealthBench",
+    "p": "paid",
+    "d": "Medical AI evaluation framework",
+    "u": "Health AI product development",
+    "$": "API"
+  },
+  {
+    "n": "Abridge",
+    "p": "paid",
+    "d": "AI medical conversation documentation",
+    "u": "Clinic workflow consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Nuance DAX Copilot",
+    "p": "paid",
+    "d": "AI clinical documentation for doctors",
+    "u": "Healthcare IT consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Epic AI (Cosmos)",
+    "p": "paid",
+    "d": "AI in largest US hospital EHR system",
+    "u": "Hospital IT freelance",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Cerner AI (Oracle Health)",
+    "p": "paid",
+    "d": "AI clinical decision support EHR",
+    "u": "Health IT integration gigs",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Tempus AI",
+    "p": "paid",
+    "d": "AI precision medicine and oncology",
+    "u": "Biotech data consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "PathAI",
+    "p": "paid",
+    "d": "AI pathology diagnosis assistance",
+    "u": "Medical AI research freelance",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Paige AI",
+    "p": "paid",
+    "d": "AI digital pathology for cancer",
+    "u": "Healthcare AI content",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Aidoc",
+    "p": "paid",
+    "d": "AI radiology scan analysis",
+    "u": "Medical imaging AI consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Viz.ai",
+    "p": "paid",
+    "d": "AI stroke and care coordination",
+    "u": "Health tech sales consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Butterfly Network AI",
+    "p": "paid",
+    "d": "AI handheld ultrasound imaging",
+    "u": "Medical device content",
+    "$": "Device + software"
+  },
+  {
+    "n": "HeartFlow AI",
+    "p": "paid",
+    "d": "AI coronary artery analysis",
+    "u": "Cardiology tech education",
+    "$": "Clinical fees"
+  },
+  {
+    "n": "IDx-DR (Digital Diagnostics)",
+    "p": "paid",
+    "d": "FDA-approved AI diabetic eye screen",
+    "u": "Diabetes care content",
+    "$": "Clinical"
+  },
+  {
+    "n": "Zebra Medical Vision",
+    "p": "paid",
+    "d": "AI radiology findings detection",
+    "u": "Radiology AI consulting",
+    "u2": "",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Arterys",
+    "p": "paid",
+    "d": "AI medical imaging cloud platform",
+    "u": "Imaging AI freelance",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Qure.ai",
+    "p": "paid",
+    "d": "AI chest X-ray and head CT analysis",
+    "u": "Global health AI content",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Lunit INSIGHT",
+    "p": "paid",
+    "d": "AI cancer detection in imaging",
+    "u": "Oncology AI education",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Annalise.ai",
+    "p": "paid",
+    "d": "AI radiology decision support",
+    "u": "Radiology workflow consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Oxipit ChestEye",
+    "p": "paid",
+    "d": "Autonomous chest X-ray AI",
+    "u": "Medical AI blog content",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Google DeepMind Med",
+    "p": "paid",
+    "d": "AlphaFold and medical AI research",
+    "u": "Biotech AI consulting",
+    "$": "Research"
+  },
+  {
+    "n": "IBM Watson Health",
+    "p": "paid",
+    "d": "AI clinical and drug discovery",
+    "u": "Enterprise health AI gigs",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Microsoft Nuance Healthcare",
+    "p": "paid",
+    "d": "AI ambient clinical intelligence",
+    "u": "Healthcare SaaS consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Amazon HealthLake",
+    "p": "paid",
+    "d": "AI healthcare data lake AWS",
+    "u": "Health cloud architecture",
+    "$": "AWS usage"
+  },
+  {
+    "n": "Google Cloud Healthcare AI",
+    "p": "paid",
+    "d": "Medical imaging and NLP on GCP",
+    "u": "Health data engineering",
+    "$": "GCP usage"
+  },
+  {
+    "n": "Hippocratic AI",
+    "p": "paid",
+    "d": "Safety-focused medical LLM agents",
+    "u": "Healthcare agent development",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Glass Health AI",
+    "p": "freemium",
+    "d": "AI clinical decision support for doctors",
+    "u": "Medical education content",
+    "$": "Free / paid"
+  },
+  {
+    "n": "OpenEvidence",
+    "p": "freemium",
+    "d": "AI medical literature search for clinicians",
+    "u": "Medical research summaries",
+    "$": "Free / paid"
+  },
+  {
+    "n": "UpToDate AI",
+    "p": "paid",
+    "d": "AI-enhanced clinical reference",
+    "u": "Medical writing freelance",
+    "$": "Subscription"
+  },
+  {
+    "n": "Doximity GPT",
+    "p": "free",
+    "d": "AI medical writing for physicians",
+    "u": "Medical content ghostwriting",
+    "$": "Free for doctors"
+  },
+  {
+    "n": "Freed AI",
+    "p": "paid",
+    "d": "AI medical scribe for clinicians",
+    "u": "Clinic admin consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Suki AI",
+    "p": "paid",
+    "d": "Voice AI assistant for doctors",
+    "u": "Healthcare voice AI setup",
+    "$": "Subscription"
+  },
+  {
+    "n": "DeepScribe",
+    "p": "paid",
+    "d": "AI ambient medical scribe",
+    "u": "Medical documentation service",
+    "$": "Subscription"
+  },
+  {
+    "n": "Augmedix",
+    "p": "paid",
+    "d": "AI + human medical documentation",
+    "u": "Scribe service business",
+    "$": "Subscription"
+  },
+  {
+    "n": "Robin Healthcare",
+    "p": "paid",
+    "d": "AI medical scribe service",
+    "u": "Clinic outsourcing consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Notable Health",
+    "p": "paid",
+    "d": "AI healthcare workflow automation",
+    "u": "Hospital automation consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Olive AI",
+    "p": "paid",
+    "d": "AI revenue cycle automation hospitals",
+    "u": "Healthcare ops consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Akasa AI",
+    "p": "paid",
+    "d": "AI medical billing and coding",
+    "u": "Medical billing freelance",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Fathom AI",
+    "p": "paid",
+    "d": "AI medical coding automation",
+    "u": "Billing code review service",
+    "$": "Subscription"
+  },
+  {
+    "n": "Nabla Copilot",
+    "p": "freemium",
+    "d": "AI clinical note generator",
+    "u": "Telehealth setup consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Doximity Dialer AI",
+    "p": "free",
+    "d": "AI patient communication tools",
+    "u": "Telehealth content",
+    "$": "Free"
+  },
+  {
+    "n": "Teladoc AI",
+    "p": "paid",
+    "d": "AI-enhanced telehealth platform",
+    "u": "Telehealth affiliate",
+    "$": "Visit fees"
+  },
+  {
+    "n": "Amwell AI",
+    "p": "paid",
+    "d": "AI virtual care platform",
+    "u": "Digital health consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "MDLive AI",
+    "p": "paid",
+    "d": "AI triage for virtual urgent care",
+    "u": "Telehealth referral",
+    "$": "Visit fees"
+  },
+  {
+    "n": "Doctor on Demand",
+    "p": "paid",
+    "d": "AI-assisted video doctor visits",
+    "u": "Healthcare app reviews",
+    "$": "Visit fees"
+  },
+  {
+    "n": "Push Doctor",
+    "p": "paid",
+    "d": "UK AI telehealth platform",
+    "u": "UK health content",
+    "$": "Visit fees"
+  },
+  {
+    "n": "Practo AI",
+    "p": "freemium",
+    "d": "India doctor booking with AI search",
+    "u": "Practo affiliate India",
+    "$": "Free / fees"
+  },
+  {
+    "n": "1mg AI",
+    "p": "free",
+    "d": "India medicine and health AI assistant",
+    "u": "Pharmacy affiliate India",
+    "$": "Free"
+  },
+  {
+    "n": "PharmEasy AI",
+    "p": "free",
+    "d": "AI medicine ordering India",
+    "u": "Health affiliate content",
+    "$": "Free"
+  },
+  {
+    "n": "Apple Health AI",
+    "p": "free",
+    "d": "Health data insights on iPhone/Watch",
+    "u": "Fitness health content",
+    "$": "Free with device"
+  },
+  {
+    "n": "Google Fit AI",
+    "p": "free",
+    "d": "AI activity and health tracking",
+    "u": "Wellness app reviews",
+    "$": "Free"
+  },
+  {
+    "n": "Samsung Health AI",
+    "p": "free",
+    "d": "AI sleep, heart, and fitness coaching",
+    "u": "Wearable review affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "Fitbit AI (Google)",
+    "p": "freemium",
+    "d": "AI health metrics and coaching",
+    "u": "Fitness tracker affiliate",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Whoop AI Coach",
+    "p": "paid",
+    "d": "AI recovery and strain coaching",
+    "u": "Whoop referral content",
+    "$": "Subscription"
+  },
+  {
+    "n": "Oura Ring AI",
+    "p": "paid",
+    "d": "AI sleep and readiness scoring",
+    "u": "Oura affiliate reviews",
+    "$": "Device + sub"
+  },
+  {
+    "n": "Garmin Body Battery",
+    "p": "free",
+    "d": "AI energy level health metric",
+    "u": "Sports watch content",
+    "$": "With device"
+  },
+  {
+    "n": "Withings Health Mate AI",
+    "p": "freemium",
+    "d": "AI health scan from smart scales",
+    "u": "Health device affiliate",
+    "$": "Free app / devices"
+  },
+  {
+    "n": "Levels AI",
+    "p": "paid",
+    "d": "AI glucose and metabolic insights",
+    "u": "Metabolic health content",
+    "$": "Subscription"
+  },
+  {
+    "n": "January AI",
+    "p": "paid",
+    "d": "AI predicts blood sugar from food photo",
+    "u": "Diabetes wellness content",
+    "$": "Subscription"
+  },
+  {
+    "n": "Nutrisense AI",
+    "p": "paid",
+    "d": "AI CGM data analysis and coaching",
+    "u": "Nutrition coaching affiliate",
+    "$": "Subscription"
+  },
+  {
+    "n": "Noom AI",
+    "p": "paid",
+    "d": "AI behavioral weight loss coaching",
+    "u": "Noom affiliate marketing",
+    "$": "Subscription"
+  },
+  {
+    "n": "MyFitnessPal AI",
+    "p": "freemium",
+    "d": "AI meal scan and nutrition tracking",
+    "u": "Nutrition app affiliate",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Lose It! AI",
+    "p": "freemium",
+    "d": "AI food photo calorie tracking",
+    "u": "Weight loss content channel",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Cronometer AI",
+    "p": "freemium",
+    "d": "AI nutrition analysis detailed",
+    "u": "Precision nutrition consulting",
+    "$": "Free / Gold"
+  },
+  {
+    "n": "Yazio AI",
+    "p": "freemium",
+    "d": "AI meal planner and calorie counter",
+    "u": "Diet app review content",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "HealthifyMe AI",
+    "p": "freemium",
+    "d": "India AI nutrition and fitness coach",
+    "u": "HealthifyMe affiliate India",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Cult.fit AI",
+    "p": "freemium",
+    "d": "India AI fitness and health platform",
+    "u": "Fitness affiliate India",
+    "$": "Free / subscription"
+  },
+  {
+    "n": "Zepp AI Coach",
+    "p": "freemium",
+    "d": "AI fitness coaching from wearables",
+    "u": "Wearable review content",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Evidation",
+    "p": "freemium",
+    "d": "Earn rewards for health data sharing",
+    "u": "Passive health data income",
+    "$": "Free rewards"
+  },
+  {
+    "n": "Sweatcoin",
+    "p": "free",
+    "d": "AI-verified steps to earn coins",
+    "u": "Fitness reward app content",
+    "$": "Free"
+  },
+  {
+    "n": "Ladder AI Coach",
+    "p": "paid",
+    "d": "AI strength training coach app",
+    "u": "Fitness coaching affiliate",
+    "$": "Subscription"
+  },
+  {
+    "n": "Future AI Coach",
+    "p": "paid",
+    "d": "Remote AI+human fitness coaching",
+    "u": "Premium fitness referrals",
+    "$": "Subscription"
+  },
+  {
+    "n": "Freeletics AI Coach",
+    "p": "freemium",
+    "d": "AI bodyweight workout generator",
+    "u": "Fitness app affiliate",
+    "$": "Free / Coach"
+  },
+  {
+    "n": "Peloton AI",
+    "p": "paid",
+    "d": "AI workout recommendations",
+    "u": "Peloton affiliate content",
+    "$": "Subscription"
+  },
+  {
+    "n": "Apple Fitness+ AI",
+    "p": "paid",
+    "d": "AI personalized workout suggestions",
+    "u": "Apple fitness affiliate",
+    "$": "Subscription"
+  },
+  {
+    "n": "Flo Health AI",
+    "p": "freemium",
+    "d": "AI period and cycle tracking",
+    "u": "Women's health content",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Clue AI",
+    "p": "freemium",
+    "d": "Science-based cycle prediction AI",
+    "u": "Femtech affiliate marketing",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Natural Cycles AI",
+    "p": "paid",
+    "d": "FDA-cleared AI fertility tracking",
+    "u": "Fertility health content",
+    "$": "Subscription"
+  },
+  {
+    "n": "Ovia Health AI",
+    "p": "freemium",
+    "d": "AI fertility and pregnancy tracker",
+    "u": "Pregnancy content affiliate",
+    "$": "Free / employer"
+  },
+  {
+    "n": "BabyCenter AI",
+    "p": "free",
+    "d": "AI pregnancy week-by-week guide",
+    "u": "Parenting affiliate content",
+    "$": "Free"
+  },
+  {
+    "n": "Huckleberry AI",
+    "p": "freemium",
+    "d": "AI baby sleep schedule predictor",
+    "u": "Parenting app reviews",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Owlet Dream AI",
+    "p": "paid",
+    "d": "AI baby sleep and vitals monitor",
+    "u": "Baby tech affiliate",
+    "$": "Device + app"
+  },
+  {
+    "n": "Biofourmis",
+    "p": "paid",
+    "d": "AI remote patient monitoring",
+    "u": "RPM consulting services",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Current Health (Best Buy)",
+    "p": "paid",
+    "d": "AI hospital-at-home monitoring",
+    "u": "Home health tech content",
+    "$": "Enterprise"
+  },
+  {
+    "n": "BioBeat AI",
+    "p": "paid",
+    "d": "AI wearable hospital-grade vitals",
+    "u": "Medical wearable reviews",
+    "$": "Device"
+  },
+  {
+    "n": "AliveCor Kardia AI",
+    "p": "paid",
+    "d": "AI ECG in pocket for heart rhythm",
+    "u": "Heart health affiliate",
+    "$": "Device + sub"
+  },
+  {
+    "n": "Eko AI Stethoscope",
+    "p": "paid",
+    "d": "AI heart and lung sound analysis",
+    "u": "Medical device content",
+    "$": "Device"
+  },
+  {
+    "n": "TytoCare",
+    "p": "paid",
+    "d": "AI home exam kit with telehealth",
+    "u": "Home clinic affiliate",
+    "$": "Device"
+  },
+  {
+    "n": "Healthy.io",
+    "p": "paid",
+    "d": "AI urine test via smartphone camera",
+    "u": "At-home testing content",
+    "$": "Kit purchase"
+  },
+  {
+    "n": "Scanwell Health",
+    "p": "paid",
+    "d": "AI UTI and kidney test app",
+    "u": "Home diagnostic reviews",
+    "$": "Test kits"
+  },
+  {
+    "n": "Binah.ai",
+    "p": "paid",
+    "d": "AI vital signs from video selfie",
+    "u": "Health tech video content",
+    "$": "SDK/enterprise"
+  },
+  {
+    "n": "Shen.ai",
+    "p": "paid",
+    "d": "AI face scan vitals measurement",
+    "u": "Wellness tech consulting",
+    "$": "SDK"
+  },
+  {
+    "n": "InsideTracker AI",
+    "p": "paid",
+    "d": "AI blood biomarker recommendations",
+    "u": "Biohacking affiliate",
+    "$": "Test + sub"
+  },
+  {
+    "n": "Function Health AI",
+    "p": "paid",
+    "d": "AI analyzes 100+ lab tests",
+    "u": "Preventive health content",
+    "$": "Annual fee"
+  },
+  {
+    "n": "Viome AI",
+    "p": "paid",
+    "d": "AI gut microbiome food recommendations",
+    "u": "Gut health affiliate",
+    "$": "Test + sub"
+  },
+  {
+    "n": "Day Two",
+    "p": "paid",
+    "d": "AI personalized nutrition from microbiome",
+    "u": "Nutrition science content",
+    "$": "Test purchase"
+  },
+  {
+    "n": "Zoe Nutrition AI",
+    "p": "paid",
+    "d": "AI blood sugar response to food",
+    "u": "Personalized nutrition affiliate",
+    "$": "Program fee"
+  },
+  {
+    "n": "23andMe AI Health",
+    "p": "paid",
+    "d": "AI genetic health risk reports",
+    "u": "Genetics affiliate content",
+    "$": "Kit purchase"
+  },
+  {
+    "n": "AncestryDNA Health",
+    "p": "paid",
+    "d": "AI genetic traits and health insights",
+    "u": "DNA test affiliate",
+    "$": "Kit purchase"
+  },
+  {
+    "n": "Color Health AI",
+    "p": "paid",
+    "d": "AI genetic cancer risk screening",
+    "u": "Preventive health content",
+    "$": "Test fees"
+  },
+  {
+    "n": "Grail Galleri",
+    "p": "paid",
+    "d": "AI multi-cancer early detection blood test",
+    "u": "Oncology awareness content",
+    "$": "Clinical"
+  },
+  {
+    "n": "Freenome",
+    "p": "paid",
+    "d": "AI blood test for colorectal cancer",
+    "u": "Cancer screening education",
+    "$": "Clinical"
+  },
+  {
+    "n": "Vera AI Triage",
+    "p": "paid",
+    "d": "AI nurse triage phone system",
+    "u": "Clinic phone system setup",
+    "$": "Enterprise"
+  }
+]

@@ -1,0 +1,716 @@
+[
+  {
+    "n": "Looka",
+    "p": "freemium",
+    "d": "AI logo + full brand kit generator",
+    "u": "Sell logo packages ₹2k–15k",
+    "$": "Free preview / $20+ download"
+  },
+  {
+    "n": "Brandmark",
+    "p": "freemium",
+    "d": "Algorithmic logo with strong typography",
+    "u": "Minimalist logo gigs",
+    "$": "Free preview / paid PNG/SVG"
+  },
+  {
+    "n": "Tailor Brands",
+    "p": "freemium",
+    "d": "Logo, website, cards in one flow",
+    "u": "Full brand identity packages",
+    "$": "Free start / subscription"
+  },
+  {
+    "n": "Design.com",
+    "p": "freemium",
+    "d": "All-in-one brand identity platform",
+    "u": "Startup branding bundles",
+    "$": "Free / paid plans"
+  },
+  {
+    "n": "Recraft",
+    "p": "freemium",
+    "d": "Native SVG vector AI, brand kits",
+    "u": "Pro vector logos for clients",
+    "$": "Free / $12+/mo"
+  },
+  {
+    "n": "Logo Diffusion",
+    "p": "freemium",
+    "d": "AI logo with magic editor + vectorizer",
+    "u": "Unique logo design service",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Kittl",
+    "p": "freemium",
+    "d": "Branding, print, merchandise design",
+    "u": "Print-on-demand designs",
+    "$": "Free / $10+/mo"
+  },
+  {
+    "n": "Canva Brand Kit",
+    "p": "freemium",
+    "d": "Logo, colors, fonts in Canva Pro",
+    "u": "Brand template packages",
+    "$": "Pro ~$13/mo"
+  },
+  {
+    "n": "Adobe Firefly",
+    "p": "freemium",
+    "d": "Commercial-safe AI image generation",
+    "u": "Agency-safe brand assets",
+    "$": "Free credits / $10+/mo"
+  },
+  {
+    "n": "Ideogram",
+    "p": "freemium",
+    "d": "Best AI text-in-logo typography",
+    "u": "Wordmark logo design",
+    "$": "Free / paid plans"
+  },
+  {
+    "n": "Midjourney",
+    "p": "paid",
+    "d": "Artistic AI image generation",
+    "u": "Mood boards, concept art",
+    "$": "$10+/mo"
+  },
+  {
+    "n": "Leonardo AI",
+    "p": "freemium",
+    "d": "Game/concept art and brand visuals",
+    "u": "Brand illustration assets",
+    "$": "Free daily / paid"
+  },
+  {
+    "n": "Stable Diffusion",
+    "p": "free",
+    "d": "Open-source image model, self-host",
+    "u": "Unlimited local generation",
+    "$": "Free self-hosted"
+  },
+  {
+    "n": "DALL-E",
+    "p": "freemium",
+    "d": "OpenAI image generation in ChatGPT",
+    "u": "Quick concept exploration",
+    "$": "ChatGPT plans"
+  },
+  {
+    "n": "Adobe Illustrator AI",
+    "p": "paid",
+    "d": "Vector design with generative recolor",
+    "u": "Professional logo refinement",
+    "$": "CC subscription"
+  },
+  {
+    "n": "Figma AI",
+    "p": "freemium",
+    "d": "UI/brand design with AI features",
+    "u": "Brand guideline design",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Hatchful (Shopify)",
+    "p": "free",
+    "d": "Free logo maker for e-commerce",
+    "u": "Quick free logos for shops",
+    "$": "Free"
+  },
+  {
+    "n": "Wix Logo Maker",
+    "p": "freemium",
+    "d": "Questionnaire-based logo generator",
+    "u": "Fast logo prototypes",
+    "$": "Free / paid download"
+  },
+  {
+    "n": "LogoAI.com",
+    "p": "freemium",
+    "d": "AI logo with brand mockups",
+    "u": "Starter brand packages",
+    "$": "Free preview / paid"
+  },
+  {
+    "n": "BrandCrowd",
+    "p": "freemium",
+    "d": "Huge customizable logo template library",
+    "u": "Budget logo customization",
+    "$": "Free browse / paid"
+  },
+  {
+    "n": "Fiverr Logo Maker",
+    "p": "freemium",
+    "d": "AI logo + human designer option",
+    "u": "Hybrid logo service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Turbologo",
+    "p": "freemium",
+    "d": "Simple AI logo generator",
+    "u": "Quick logo drafts",
+    "$": "Free preview / paid"
+  },
+  {
+    "n": "Zyro AI Logo",
+    "p": "free",
+    "d": "Hostinger free logo tool",
+    "u": "Free logo for websites",
+    "$": "Free"
+  },
+  {
+    "n": "Namecheap Logo Maker",
+    "p": "freemium",
+    "d": "Logo tool with domain bundle",
+    "u": "Domain + logo packages",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Renderforest",
+    "p": "freemium",
+    "d": "Logo, intro, mockup generator",
+    "u": "Brand intro packages",
+    "$": "Free watermark / paid"
+  },
+  {
+    "n": "Placeit",
+    "p": "paid",
+    "d": "Mockups, logos, video templates",
+    "u": "Product mockup service",
+    "$": "$15+/mo"
+  },
+  {
+    "n": "VistaCreate",
+    "p": "freemium",
+    "d": "Brand design and animation",
+    "u": "Social brand templates",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Mojomox",
+    "p": "freemium",
+    "d": "Modern brand identity generator",
+    "u": "Tech startup branding",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Logopony",
+    "p": "freemium",
+    "d": "Dynamic logo variations AI",
+    "u": "Logo variation packages",
+    "$": "Free preview / paid"
+  },
+  {
+    "n": "Logaster",
+    "p": "freemium",
+    "d": "Logo and brand identity online",
+    "u": "Small business branding",
+    "$": "Free / paid"
+  },
+  {
+    "n": "DesignEvo",
+    "p": "freemium",
+    "d": "10000+ logo icon templates",
+    "u": "Template logo customization",
+    "$": "Free low-res / paid"
+  },
+  {
+    "n": "Namelix",
+    "p": "free",
+    "d": "AI business name generator",
+    "u": "Naming consultation add-on",
+    "$": "Free"
+  },
+  {
+    "n": "NameMesh",
+    "p": "free",
+    "d": "Domain and name availability checker",
+    "u": "Brand naming research",
+    "$": "Free"
+  },
+  {
+    "n": "Brandfolder",
+    "p": "paid",
+    "d": "Digital asset management for brands",
+    "u": "Brand asset organization",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Frontify",
+    "p": "paid",
+    "d": "Brand guidelines and DAM platform",
+    "u": "Enterprise brand systems",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Bynder",
+    "p": "paid",
+    "d": "Enterprise brand asset management",
+    "u": "Large brand operations",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Corebook",
+    "p": "paid",
+    "d": "Online brand guidelines builder",
+    "u": "Brand guideline PDFs",
+    "$": "Paid"
+  },
+  {
+    "n": "Coolors",
+    "p": "freemium",
+    "d": "AI color palette generator",
+    "u": "Brand color schemes",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Khroma",
+    "p": "free",
+    "d": "AI learns your color preferences",
+    "u": "Personalized palettes",
+    "$": "Free"
+  },
+  {
+    "n": "Huemint",
+    "p": "free",
+    "d": "AI color palette for brands/UI",
+    "u": "Website brand colors",
+    "$": "Free"
+  },
+  {
+    "n": "Fontjoy",
+    "p": "free",
+    "d": "AI font pairing generator",
+    "u": "Brand typography pairs",
+    "$": "Free"
+  },
+  {
+    "n": "WhatTheFont",
+    "p": "free",
+    "d": "Identify fonts from images",
+    "u": "Brand font research",
+    "$": "Free"
+  },
+  {
+    "n": "Google Fonts",
+    "p": "free",
+    "d": "Free web font library",
+    "u": "Brand typography setup",
+    "$": "Free"
+  },
+  {
+    "n": "Adobe Fonts",
+    "p": "paid",
+    "d": "Premium fonts with CC subscription",
+    "u": "Pro brand typography",
+    "$": "With CC"
+  },
+  {
+    "n": "Pigment",
+    "p": "free",
+    "d": "Beautiful color palette tool",
+    "u": "Brand color exploration",
+    "$": "Free"
+  },
+  {
+    "n": "Color Hunt",
+    "p": "free",
+    "d": "Curated color palette gallery",
+    "u": "Palette inspiration",
+    "$": "Free"
+  },
+  {
+    "n": "Jasper Brand Voice",
+    "p": "paid",
+    "d": "Train AI on brand tone",
+    "u": "Consistent brand copy",
+    "$": "Jasper plans"
+  },
+  {
+    "n": "Writer Brand AI",
+    "p": "paid",
+    "d": "Enterprise brand voice AI",
+    "u": "Corporate brand writing",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Designify",
+    "p": "freemium",
+    "d": "Auto product photo enhancement",
+    "u": "Brand product shots",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Flair AI",
+    "p": "freemium",
+    "d": "AI product photography staging",
+    "u": "E-commerce brand photos",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Pebblely",
+    "p": "freemium",
+    "d": "AI product background generator",
+    "u": "Product catalog images",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Booth.ai",
+    "p": "freemium",
+    "d": "AI product photo generation",
+    "u": "Synthetic product shots",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Claid.ai",
+    "p": "freemium",
+    "d": "AI product image enhancement API",
+    "u": "Bulk product photo service",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Designs.ai",
+    "p": "freemium",
+    "d": "Logo, video, mockup AI suite",
+    "u": "All-in-one brand creation",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "MarkMaker",
+    "p": "free",
+    "d": "Generative logo mark exploration",
+    "u": "Logo concept brainstorming",
+    "$": "Free"
+  },
+  {
+    "n": "Logo.com",
+    "p": "freemium",
+    "d": "Simple online logo builder",
+    "u": "Budget logo service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "SmashingLogo",
+    "p": "freemium",
+    "d": "Animated logo generator",
+    "u": "Animated brand intros",
+    "$": "Free / paid"
+  },
+  {
+    "n": "FreeLogoDesign",
+    "p": "freemium",
+    "d": "Free logo maker online",
+    "u": "Entry-level logos",
+    "$": "Free low-res / paid"
+  },
+  {
+    "n": "Vectorizer.ai",
+    "p": "freemium",
+    "d": "Raster to SVG vector conversion",
+    "u": "Logo vectorization service",
+    "$": "Free preview / paid"
+  },
+  {
+    "n": "Vector Magic",
+    "p": "paid",
+    "d": "Desktop vector tracing tool",
+    "u": "Clean logo vectors",
+    "$": "~$10/mo"
+  },
+  {
+    "n": "Inkscape",
+    "p": "free",
+    "d": "Free open-source vector editor",
+    "u": "Manual logo refinement",
+    "$": "Free"
+  },
+  {
+    "n": "Affinity Designer",
+    "p": "paid",
+    "d": "Professional vector design",
+    "u": "Logo design freelance",
+    "$": "One-time purchase"
+  },
+  {
+    "n": "Sketch",
+    "p": "paid",
+    "d": "Mac UI/brand design tool",
+    "u": "Digital brand systems",
+    "$": "Subscription"
+  },
+  {
+    "n": "Penpot",
+    "p": "free",
+    "d": "Open-source design platform",
+    "u": "Free brand design tool",
+    "$": "Free"
+  },
+  {
+    "n": "Lunacy",
+    "p": "free",
+    "d": "Free Figma-like design with AI",
+    "u": "Free brand mockups",
+    "$": "Free"
+  },
+  {
+    "n": "Naming Force",
+    "p": "paid",
+    "d": "Crowdsourced business naming",
+    "u": "Brand naming contests",
+    "$": "Per contest"
+  },
+  {
+    "n": "Squadhelp",
+    "p": "paid",
+    "d": "Crowdsourced naming and logos",
+    "u": "Premium naming service",
+    "$": "Contest fees"
+  },
+  {
+    "n": "BrandBucket",
+    "p": "paid",
+    "d": "Premium brandable domain names",
+    "u": "Domain flipping/branding",
+    "$": "Per domain"
+  },
+  {
+    "n": "Hostinger AI",
+    "p": "freemium",
+    "d": "AI website + logo builder",
+    "u": "Website + brand bundles",
+    "$": "Hosting plans"
+  },
+  {
+    "n": "Jimdo Logo",
+    "p": "freemium",
+    "d": "Logo maker with site builder",
+    "u": "Small business web+brand",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Squarespace Logo",
+    "p": "freemium",
+    "d": "Logo tool for Squarespace sites",
+    "u": "Premium site branding",
+    "$": "With subscription"
+  },
+  {
+    "n": "GoDaddy Logo",
+    "p": "freemium",
+    "d": "Logo maker with domain",
+    "u": "Domain bundle branding",
+    "$": "Free start / paid"
+  },
+  {
+    "n": "Microsoft Designer",
+    "p": "free",
+    "d": "Free AI design and social posts",
+    "u": "Free brand social assets",
+    "$": "Free"
+  },
+  {
+    "n": "GPT Image (ChatGPT)",
+    "p": "freemium",
+    "d": "Logo concept generation via chat",
+    "u": "Logo ideation sessions",
+    "$": "ChatGPT plans"
+  },
+  {
+    "n": "Nano Banana (Gemini)",
+    "p": "free",
+    "d": "Google Gemini image generation",
+    "u": "Free logo concepts",
+    "$": "Free in Gemini"
+  },
+  {
+    "n": "Photoroom Brand",
+    "p": "freemium",
+    "d": "Brand-consistent product photos",
+    "u": "Brand photo templates",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Simplified",
+    "p": "freemium",
+    "d": "AI design, video, copy for brands",
+    "u": "All-in-one brand content",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Ucraft",
+    "p": "freemium",
+    "d": "Logo maker and website builder",
+    "u": "Landing + logo combos",
+    "$": "Free / paid"
+  },
+  {
+    "n": "GraphicSprings",
+    "p": "freemium",
+    "d": "Logo maker with editor",
+    "u": "Customizable logo templates",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Tailwind Brand",
+    "p": "freemium",
+    "d": "Social media brand templates",
+    "u": "Consistent social branding",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Relay.app",
+    "p": "freemium",
+    "d": "Brand workflow automation",
+    "u": "Brand ops consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Brand.ai",
+    "p": "paid",
+    "d": "AI brand management platform",
+    "u": "Enterprise brand governance",
+    "$": "Paid"
+  },
+  {
+    "n": "Colibri",
+    "p": "paid",
+    "d": "Brand asset management",
+    "u": "Multi-brand management",
+    "$": "Paid"
+  },
+  {
+    "n": "Brandwatch",
+    "p": "paid",
+    "d": "Brand monitoring and analytics",
+    "u": "Brand reputation service",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Stylify Me",
+    "p": "free",
+    "d": "Extract colors/fonts from any site",
+    "u": "Competitor brand analysis",
+    "$": "Free"
+  },
+  {
+    "n": "Relume",
+    "p": "paid",
+    "d": "AI sitemap and wireframe for brands",
+    "u": "Brand website planning",
+    "$": "Paid"
+  },
+  {
+    "n": "Durable",
+    "p": "freemium",
+    "d": "AI website + brand in 30 seconds",
+    "u": "Instant business websites",
+    "$": "Free / paid"
+  },
+  {
+    "n": "10Web",
+    "p": "freemium",
+    "d": "AI WordPress site builder",
+    "u": "Branded WordPress sites",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Framer AI",
+    "p": "freemium",
+    "d": "AI website design for brands",
+    "u": "Premium brand websites",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Webflow AI",
+    "p": "freemium",
+    "d": "AI-assisted brand web design",
+    "u": "Custom brand sites",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Brandmark Palette",
+    "p": "free",
+    "d": "Auto color palette from logo",
+    "u": "Quick brand color extraction",
+    "$": "Free"
+  },
+  {
+    "n": "LogoMakr",
+    "p": "freemium",
+    "d": "Simple drag-drop logo editor",
+    "u": "DIY logo editing",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Tailor Logo",
+    "p": "freemium",
+    "d": "Part of Tailor Brands ecosystem",
+    "u": "Subscription brand assets",
+    "$": "Subscription"
+  },
+  {
+    "n": "Canva Magic Studio",
+    "p": "freemium",
+    "d": "Full AI design suite for brands",
+    "u": "Brand social media kits",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Adobe Express Brand",
+    "p": "freemium",
+    "d": "Quick branded content creation",
+    "u": "Marketing brand assets",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Craiyon",
+    "p": "free",
+    "d": "Free AI image generation",
+    "u": "Budget concept art",
+    "$": "Free / paid remove ads"
+  },
+  {
+    "n": "NightCafe",
+    "p": "freemium",
+    "d": "Multi-model AI art platform",
+    "u": "Brand art exploration",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Artbreeder",
+    "p": "freemium",
+    "d": "Blend and evolve AI images",
+    "u": "Unique brand mascots",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Brandpad",
+    "p": "paid",
+    "d": "Brand guideline documentation",
+    "u": "Professional brand books",
+    "$": "Paid"
+  },
+  {
+    "n": "Zeroheight",
+    "p": "freemium",
+    "d": "Design system documentation",
+    "u": "Brand design systems",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Abstract",
+    "p": "paid",
+    "d": "Design version control for teams",
+    "u": "Brand design collaboration",
+    "$": "Paid"
+  },
+  {
+    "n": "Zeplin",
+    "p": "freemium",
+    "d": "Design handoff for brand assets",
+    "u": "Dev-ready brand specs",
+    "$": "Free / paid"
+  }
+]

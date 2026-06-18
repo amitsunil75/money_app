@@ -1,0 +1,758 @@
+[
+  {
+    "n": "Pearl AI",
+    "p": "paid",
+    "d": "FDA-cleared AI dental X-ray analysis",
+    "u": "Dental AI education content",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Overjet AI",
+    "p": "paid",
+    "d": "AI dental imaging and claims analysis",
+    "u": "Dental tech consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "VideaHealth",
+    "p": "paid",
+    "d": "AI detects cavities and bone loss on X-rays",
+    "u": "Dentistry AI blog",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Diagnocat AI",
+    "p": "paid",
+    "d": "AI 3D CBCT dental scan analysis",
+    "u": "Dental imaging freelance",
+    "$": "Subscription"
+  },
+  {
+    "n": "DentalMonitoring",
+    "p": "paid",
+    "d": "AI remote orthodontic monitoring",
+    "u": "Ortho tech affiliate content",
+    "$": "Clinic subscription"
+  },
+  {
+    "n": "SmileDirectClub AI",
+    "p": "paid",
+    "d": "AI clear aligner treatment planning",
+    "u": "Aligner review content",
+    "$": "Treatment fee"
+  },
+  {
+    "n": "Invisalign ClinCheck AI",
+    "p": "paid",
+    "d": "AI 3D orthodontic treatment simulation",
+    "u": "Ortho patient education",
+    "$": "Clinic"
+  },
+  {
+    "n": "Align Technology AI",
+    "p": "paid",
+    "d": "AI digital orthodontics platform",
+    "u": "Dental industry consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Denti.AI",
+    "p": "paid",
+    "d": "AI auto-charting and X-ray analysis",
+    "u": "Dental practice software setup",
+    "$": "Subscription"
+  },
+  {
+    "n": "VideaAI Voice",
+    "p": "paid",
+    "d": "AI dental voice perio charting",
+    "u": "Dental admin consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Bola AI",
+    "p": "paid",
+    "d": "AI dental voice assistant for charting",
+    "u": "Practice efficiency consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Adaptyx AI Dental",
+    "p": "paid",
+    "d": "AI dental practice analytics",
+    "u": "Dental marketing consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Dental Intelligence",
+    "p": "paid",
+    "d": "AI KPI dashboard for dental practices",
+    "u": "Dental business coaching",
+    "$": "Subscription"
+  },
+  {
+    "n": "RevenueWell AI",
+    "p": "paid",
+    "d": "AI dental patient communication",
+    "u": "Dental marketing setup",
+    "$": "Subscription"
+  },
+  {
+    "n": "Lighthouse 360 AI",
+    "p": "paid",
+    "d": "AI dental recall and reminders",
+    "u": "Patient retention consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Weave AI",
+    "p": "paid",
+    "d": "AI phone and patient engagement dental",
+    "u": "Dental front desk automation",
+    "$": "Subscription"
+  },
+  {
+    "n": "NexHealth AI",
+    "p": "paid",
+    "d": "AI patient experience platform dental",
+    "u": "Dental SaaS setup freelance",
+    "$": "Subscription"
+  },
+  {
+    "n": "Pear Practice AI",
+    "p": "paid",
+    "d": "AI dental scheduling and reminders",
+    "u": "Practice admin service",
+    "$": "Subscription"
+  },
+  {
+    "n": "Curve Dental AI",
+    "p": "paid",
+    "d": "Cloud dental PMS with AI features",
+    "u": "Dental software consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Dentrix AI Analytics",
+    "p": "paid",
+    "d": "AI practice insights in Dentrix",
+    "u": "Dentrix setup consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Eaglesoft AI",
+    "p": "paid",
+    "d": "AI-enhanced Patterson dental software",
+    "u": "Dental IT freelance",
+    "$": "Subscription"
+  },
+  {
+    "n": "Open Dental AI Plugins",
+    "p": "freemium",
+    "d": "Open-source dental PMS AI add-ons",
+    "u": "Dental software customization",
+    "$": "Free OSS / paid"
+  },
+  {
+    "n": "CareStack AI",
+    "p": "paid",
+    "d": "AI cloud dental practice platform",
+    "u": "DSO tech consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "tab32 AI",
+    "p": "paid",
+    "d": "AI cloud dental EHR and billing",
+    "u": "Dental cloud migration service",
+    "$": "Subscription"
+  },
+  {
+    "n": "DentalRobot AI",
+    "p": "paid",
+    "d": "AI insurance verification dental",
+    "u": "Billing automation consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "Vyne Dental AI",
+    "p": "paid",
+    "d": "AI dental claims and eligibility",
+    "u": "Revenue cycle freelance",
+    "$": "Enterprise"
+  },
+  {
+    "n": "DentalXChange AI",
+    "p": "paid",
+    "d": "AI electronic claims processing",
+    "u": "Dental billing setup",
+    "$": "Transaction fees"
+  },
+  {
+    "n": "Zylo AI Dental",
+    "p": "paid",
+    "d": "AI orthodontic case analysis",
+    "u": "Ortho consulting content",
+    "$": "Subscription"
+  },
+  {
+    "n": "ArchForm AI",
+    "p": "paid",
+    "d": "AI in-house aligner design software",
+    "u": "Ortho lab tech consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "ClearCorrect AI",
+    "p": "paid",
+    "d": "AI clear aligner treatment planning",
+    "u": "Aligner comparison content",
+    "$": "Clinic"
+  },
+  {
+    "n": "SureSmile AI",
+    "p": "paid",
+    "d": "AI robotic wire bending orthodontics",
+    "u": "Advanced ortho education",
+    "$": "Clinical"
+  },
+  {
+    "n": "3Shape AI Dental",
+    "p": "paid",
+    "d": "AI CAD/CAM dental design software",
+    "u": "Dental lab tech consulting",
+    "$": "License"
+  },
+  {
+    "n": "exocad AI",
+    "p": "paid",
+    "d": "AI dental restoration design",
+    "u": "Lab design freelance",
+    "$": "License"
+  },
+  {
+    "n": "Medit AI Scan",
+    "p": "paid",
+    "d": "AI intraoral 3D scanning",
+    "u": "Digital dentistry content",
+    "$": "Scanner purchase"
+  },
+  {
+    "n": "iTero AI (Align)",
+    "p": "paid",
+    "d": "AI intraoral scanner and simulation",
+    "u": "Scanner review affiliate",
+    "$": "Scanner"
+  },
+  {
+    "n": "Trios AI (3Shape)",
+    "p": "paid",
+    "d": "AI color and scan dental intraoral",
+    "u": "Dental tech reviews",
+    "$": "Scanner"
+  },
+  {
+    "n": "Primescan AI (Dentsply)",
+    "p": "paid",
+    "d": "AI AI-assisted dental scanning",
+    "u": "Equipment affiliate content",
+    "$": "Scanner"
+  },
+  {
+    "n": "CEREC AI (Dentsply)",
+    "p": "paid",
+    "d": "AI same-day crown milling",
+    "u": "Chairside CAD/CAM education",
+    "$": "System purchase"
+  },
+  {
+    "n": "Planmeca AI",
+    "p": "paid",
+    "d": "AI CBCT and CAD/CAM integration",
+    "u": "Imaging equipment content",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Carestream AI Dental",
+    "p": "paid",
+    "d": "AI dental imaging software",
+    "u": "Radiology setup consulting",
+    "$": "License"
+  },
+  {
+    "n": "Dexis AI Imaging",
+    "p": "paid",
+    "d": "AI dental radiograph enhancement",
+    "u": "Imaging software freelance",
+    "$": "License"
+  },
+  {
+    "n": "Apteryx AI XrayVision",
+    "p": "paid",
+    "d": "AI dental image management",
+    "u": "Dental IT setup",
+    "$": "License"
+  },
+  {
+    "n": "SmileView (Invisalign)",
+    "p": "free",
+    "d": "AI smile simulation before/after",
+    "u": "Ortho marketing content",
+    "$": "Free app"
+  },
+  {
+    "n": "DentalMonitoring App",
+    "p": "paid",
+    "d": "Patient AI scan from phone for ortho",
+    "u": "Remote ortho affiliate",
+    "$": "Treatment"
+  },
+  {
+    "n": "Smile Direct AI Scan",
+    "p": "paid",
+    "d": "AI at-home dental impression scan",
+    "u": "At-home aligner reviews",
+    "$": "Kit"
+  },
+  {
+    "n": "Byte AI Impression",
+    "p": "paid",
+    "d": "AI at-home aligner impression kit",
+    "u": "Aligner affiliate content",
+    "$": "Kit"
+  },
+  {
+    "n": "Candid AI",
+    "p": "paid",
+    "d": "AI remote orthodontic monitoring",
+    "u": "Tele-ortho content",
+    "$": "Treatment"
+  },
+  {
+    "n": "NewSmile AI",
+    "p": "paid",
+    "d": "AI clear aligner treatment remote",
+    "u": "Budget aligner affiliate",
+    "$": "Treatment"
+  },
+  {
+    "n": "ALIGNERCO AI",
+    "p": "paid",
+    "d": "AI at-home aligner planning",
+    "u": "Affordable aligner reviews",
+    "$": "Treatment"
+  },
+  {
+    "n": "Spark Aligners AI",
+    "p": "paid",
+    "d": "AI clear aligner with smart tracking",
+    "u": "Aligner comparison blog",
+    "$": "Clinical"
+  },
+  {
+    "n": "SureSmile Simulator",
+    "p": "free",
+    "d": "AI orthodontic outcome preview",
+    "u": "Patient education videos",
+    "$": "Free"
+  },
+  {
+    "n": "Dental AI (Second Opinion)",
+    "p": "freemium",
+    "d": "AI second opinion on dental X-rays",
+    "u": "Patient education platform",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Toothlens AI",
+    "p": "paid",
+    "d": "AI dental photo caries detection",
+    "u": "Preventive dental content",
+    "$": "Clinic tool"
+  },
+  {
+    "n": "DentalAI Assist",
+    "p": "paid",
+    "d": "AI radiograph pathology detection",
+    "u": "Dental AI newsletter",
+    "$": "Subscription"
+  },
+  {
+    "n": "Kapanu AI Smile",
+    "p": "paid",
+    "d": "AI cosmetic dentistry simulation",
+    "u": "Cosmetic dental marketing",
+    "$": "Clinic software"
+  },
+  {
+    "n": "SmileFy AI",
+    "p": "paid",
+    "d": "AI digital smile design platform",
+    "u": "Cosmetic case presentation",
+    "$": "Subscription"
+  },
+  {
+    "n": "Exocad Smile Creator AI",
+    "p": "paid",
+    "d": "AI aesthetic dental design",
+    "u": "Lab design service",
+    "$": "License"
+  },
+  {
+    "n": "DSD App (Digital Smile Design)",
+    "p": "paid",
+    "d": "AI-guided smile design protocol",
+    "u": "Cosmetic dentistry courses",
+    "$": "App + training"
+  },
+  {
+    "n": "InstaRisa AI",
+    "p": "paid",
+    "d": "AI facial analysis for smile design",
+    "u": "Smile design consulting",
+    "$": "Software"
+  },
+  {
+    "n": "Bellus3D AI Face",
+    "p": "freemium",
+    "d": "3D face scan for dental planning",
+    "u": "Digital dentistry content",
+    "$": "Free app / pro"
+  },
+  {
+    "n": "Dental Wings AI",
+    "p": "paid",
+    "d": "AI CAD/CAM dental workflows",
+    "u": "Lab technician consulting",
+    "$": "License"
+  },
+  {
+    "n": "Amann Girrbach AI",
+    "p": "paid",
+    "d": "AI dental milling and design",
+    "u": "Lab equipment content",
+    "$": "Equipment"
+  },
+  {
+    "n": "Ivoclar AI Workflow",
+    "p": "paid",
+    "d": "AI dental material and design",
+    "u": "Restorative dentistry edu",
+    "$": "License"
+  },
+  {
+    "n": "Glidewell AI",
+    "p": "paid",
+    "d": "AI dental lab design and mill",
+    "u": "Lab outsourcing content",
+    "$": "Lab fees"
+  },
+  {
+    "n": "SprintRay AI",
+    "p": "paid",
+    "d": "AI 3D print dental workflows",
+    "u": "3D print dental freelance",
+    "$": "Printer + software"
+  },
+  {
+    "n": "Formlabs Dental AI",
+    "p": "paid",
+    "d": "AI resin 3D printing dental",
+    "u": "Print lab setup consulting",
+    "$": "Printer"
+  },
+  {
+    "n": "Carbon Dental AI",
+    "p": "paid",
+    "d": "AI continuous 3D print dental",
+    "u": "Advanced lab tech content",
+    "$": "Enterprise"
+  },
+  {
+    "n": "LuxCreo AI Dental",
+    "p": "paid",
+    "d": "AI direct print aligners and guards",
+    "u": "Print-on-demand dental",
+    "$": "System"
+  },
+  {
+    "n": "NightShift AI",
+    "p": "paid",
+    "d": "AI custom night guard design",
+    "u": "Night guard e-commerce",
+    "$": "Per product"
+  },
+  {
+    "n": "ProSomnus AI",
+    "p": "paid",
+    "d": "AI sleep apnea oral appliance",
+    "u": "Sleep dentistry content",
+    "$": "Clinical"
+  },
+  {
+    "n": "SOVA AI Guard",
+    "p": "paid",
+    "d": "AI-fit custom mouthguard",
+    "u": "Sports dental product affiliate",
+    "$": "Product"
+  },
+  {
+    "n": "Quip AI Dental",
+    "p": "paid",
+    "d": "AI smart toothbrush and coaching",
+    "u": "Oral care affiliate",
+    "$": "Subscription"
+  },
+  {
+    "n": "Oral-B iO AI",
+    "p": "paid",
+    "d": "AI toothbrush with position detection",
+    "u": "Dental product reviews",
+    "$": "Device"
+  },
+  {
+    "n": "Sonicare AI SenseIQ",
+    "p": "paid",
+    "d": "AI adaptive brushing technology",
+    "u": "Oral care affiliate content",
+    "$": "Device"
+  },
+  {
+    "n": "Kolibree AI",
+    "p": "paid",
+    "d": "AI kids smart toothbrush games",
+    "u": "Kids dental content",
+    "$": "Device"
+  },
+  {
+    "n": "Hum by Colgate AI",
+    "p": "freemium",
+    "d": "AI toothbrush with app coaching",
+    "u": "Smart toothbrush affiliate",
+    "$": "Device"
+  },
+  {
+    "n": "Dental.com AI",
+    "p": "freemium",
+    "d": "AI teledentistry platform",
+    "u": "Teledentistry setup consulting",
+    "$": "Free / paid"
+  },
+  {
+    "n": "MouthWatch AI",
+    "p": "paid",
+    "d": "AI intraoral camera tele-dentistry",
+    "u": "Remote dental consulting",
+    "$": "Device + platform"
+  },
+  {
+    "n": "Teledentix AI",
+    "p": "paid",
+    "d": "AI virtual dental consultation",
+    "u": "Telehealth dental affiliate",
+    "$": "Platform"
+  },
+  {
+    "n": "Virtudent AI",
+    "p": "paid",
+    "d": "AI workplace dental screening",
+    "u": "Corporate dental content",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Toothpic AI",
+    "p": "freemium",
+    "d": "AI dental photo triage app",
+    "u": "Dental health app reviews",
+    "$": "Free / paid"
+  },
+  {
+    "n": "DentalChat AI",
+    "p": "freemium",
+    "d": "AI dental Q&A chatbot",
+    "u": "Build dental info chatbots",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Zocdoc Dental AI",
+    "p": "free",
+    "d": "AI dentist search and booking",
+    "u": "Dental booking affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "Practo Dental AI",
+    "p": "free",
+    "d": "India AI dentist finder",
+    "u": "India dental affiliate",
+    "$": "Free"
+  },
+  {
+    "n": "DocASAP Dental AI",
+    "p": "free",
+    "d": "AI dental appointment scheduling",
+    "u": "Healthcare booking content",
+    "$": "Free"
+  },
+  {
+    "n": "LocalMed Dental AI",
+    "p": "paid",
+    "d": "AI online dental scheduling widget",
+    "u": "Dental website setup service",
+    "$": "Subscription"
+  },
+  {
+    "n": "PatientPop AI",
+    "p": "paid",
+    "d": "AI dental practice marketing",
+    "u": "Dental SEO consulting",
+    "$": "Subscription"
+  },
+  {
+    "n": "DentalHQ AI",
+    "p": "paid",
+    "d": "AI dental reputation management",
+    "u": "Review management service",
+    "$": "Subscription"
+  },
+  {
+    "n": "Birdeye Dental AI",
+    "p": "paid",
+    "d": "AI review and patient experience",
+    "u": "Dental marketing freelance",
+    "$": "Subscription"
+  },
+  {
+    "n": "Solutionreach AI",
+    "p": "paid",
+    "d": "AI patient communication dental",
+    "u": "Recall system setup",
+    "$": "Subscription"
+  },
+  {
+    "n": "Legwork AI Dental",
+    "p": "paid",
+    "d": "AI dental marketing automation",
+    "u": "New patient acquisition service",
+    "$": "Subscription"
+  },
+  {
+    "n": "ProSites Dental AI",
+    "p": "paid",
+    "d": "AI dental website builder",
+    "u": "Dental web design freelance",
+    "$": "Subscription"
+  },
+  {
+    "n": "DentalDesign AI",
+    "p": "paid",
+    "d": "AI-generated dental website content",
+    "u": "Dental content writing",
+    "$": "Service"
+  },
+  {
+    "n": "ChatGPT Dental Content",
+    "p": "freemium",
+    "d": "AI writes dental blog and social",
+    "u": "Dental marketing copywriting",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Gemini Dental Education",
+    "p": "free",
+    "d": "AI explains dental procedures",
+    "u": "Patient education videos",
+    "$": "Free"
+  },
+  {
+    "n": "Claude Dental SOPs",
+    "p": "freemium",
+    "d": "AI creates dental office procedures",
+    "u": "Practice management consulting",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Robotic Dentistry (Neocis)",
+    "p": "paid",
+    "d": "AI-guided dental implant robot",
+    "u": "Advanced dental tech content",
+    "$": "Clinical"
+  },
+  {
+    "n": "Yomi Robot (Neocis)",
+    "p": "paid",
+    "d": "FDA-cleared dental surgery robot",
+    "u": "Dental innovation education",
+    "$": "Clinical"
+  },
+  {
+    "n": "Perceptive AI Robot",
+    "p": "paid",
+    "d": "AI autonomous dental procedures research",
+    "u": "Future dentistry content",
+    "$": "Research"
+  },
+  {
+    "n": "Heartland Dental AI",
+    "p": "paid",
+    "d": "AI analytics for DSO practices",
+    "u": "DSO consulting freelance",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Aspen Dental AI",
+    "p": "paid",
+    "d": "AI scheduling and patient flow",
+    "u": "Chain dental ops content",
+    "$": "Internal"
+  },
+  {
+    "n": "Pacific Dental AI",
+    "p": "paid",
+    "d": "AI-supported multi-location dental",
+    "u": "Dental group consulting",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Tooth AI Reminder",
+    "p": "freemium",
+    "d": "AI brushing and floss reminder apps",
+    "u": "Oral hygiene app reviews",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Brush DJ AI",
+    "p": "free",
+    "d": "AI timed brushing music app",
+    "u": "Kids oral health content",
+    "$": "Free"
+  },
+  {
+    "n": "DentalMonitoring Go",
+    "p": "freemium",
+    "d": "Consumer AI aligner tracking",
+    "u": "Aligner patient content",
+    "$": "Free / treatment"
+  },
+  {
+    "n": "AI Cavity Detector Apps",
+    "p": "freemium",
+    "d": "Consumer AI tooth photo check apps",
+    "u": "Oral health awareness blog",
+    "$": "Varies"
+  },
+  {
+    "n": "Philips Zoom AI",
+    "p": "paid",
+    "d": "AI teeth whitening simulation",
+    "u": "Cosmetic dental affiliate",
+    "$": "Clinic treatment"
+  },
+  {
+    "n": "Opalescence AI Shade",
+    "p": "free",
+    "d": "AI whitening shade guide",
+    "u": "Whitening product content",
+    "$": "Free"
+  }
+]

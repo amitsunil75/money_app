@@ -1,0 +1,730 @@
+[
+  {
+    "n": "Adobe Photoshop AI",
+    "p": "paid",
+    "d": "Generative Fill, Expand, neural filters",
+    "u": "Pro photo editing freelance",
+    "$": "CC ~$23/mo"
+  },
+  {
+    "n": "Adobe Lightroom AI",
+    "p": "paid",
+    "d": "AI masking, denoise, adaptive presets",
+    "u": "Photo editing presets service",
+    "$": "CC / $10/mo"
+  },
+  {
+    "n": "Photoroom",
+    "p": "freemium",
+    "d": "Background removal, product shots",
+    "u": "E-commerce photo cleanup",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Remove.bg",
+    "p": "freemium",
+    "d": "One-click background removal",
+    "u": "Bulk BG removal service",
+    "$": "Free low-res / API paid"
+  },
+  {
+    "n": "Canva Photo Editor",
+    "p": "freemium",
+    "d": "AI photo edit inside Canva",
+    "u": "Social photo packages",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Luminar Neo",
+    "p": "paid",
+    "d": "AI sky replace, portrait, relight",
+    "u": "Landscape/portrait editing",
+    "$": "~$15/mo or buy"
+  },
+  {
+    "n": "Topaz Photo AI",
+    "p": "paid",
+    "d": "AI sharpen, denoise, upscale",
+    "u": "Photo restoration service",
+    "$": "~$199 one-time"
+  },
+  {
+    "n": "Remini",
+    "p": "freemium",
+    "d": "AI photo enhance and unblur",
+    "u": "Photo enhancement gigs",
+    "$": "Free limited / paid"
+  },
+  {
+    "n": "FaceApp",
+    "p": "freemium",
+    "d": "AI face transformations",
+    "u": "Fun social content",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Picsart",
+    "p": "freemium",
+    "d": "All-in-one mobile photo AI editor",
+    "u": "Mobile photo editing service",
+    "$": "Free / Gold"
+  },
+  {
+    "n": "Fotor",
+    "p": "freemium",
+    "d": "Online AI photo editor",
+    "u": "Quick online edits",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Pixlr",
+    "p": "freemium",
+    "d": "Browser Photoshop alternative",
+    "u": "Free client photo edits",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "BeFunky",
+    "p": "freemium",
+    "d": "Easy online photo editor",
+    "u": "Simple edit service",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Snapseed",
+    "p": "free",
+    "d": "Google free mobile photo editor",
+    "u": "Mobile editing workflow",
+    "$": "Free"
+  },
+  {
+    "n": "Photopea",
+    "p": "free",
+    "d": "Free browser Photoshop clone",
+    "u": "Zero-cost pro editing",
+    "$": "Free / ad-free paid"
+  },
+  {
+    "n": "Autoenhance.ai",
+    "p": "freemium",
+    "d": "Real estate photo AI enhancement",
+    "u": "Property photo editing",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Clipdrop",
+    "p": "freemium",
+    "d": "AI cleanup, relight, remove objects",
+    "u": "Quick photo fixes",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Cleanup.pictures",
+    "p": "freemium",
+    "d": "Remove objects from photos AI",
+    "u": "Object removal service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Magic Eraser (Google)",
+    "p": "free",
+    "d": "Object removal in Google Photos",
+    "u": "Mobile photo cleanup",
+    "$": "Free"
+  },
+  {
+    "n": "Let's Enhance",
+    "p": "freemium",
+    "d": "AI upscale photos up to 16x",
+    "u": "Image upscaling service",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Upscale.media",
+    "p": "freemium",
+    "d": "Free AI image upscaler",
+    "u": "Quick upscale gigs",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Gigapixel AI",
+    "p": "paid",
+    "d": "Topaz AI upscaling software",
+    "u": "Print-quality enlargement",
+    "$": "In Topaz Photo AI"
+  },
+  {
+    "n": "Real-ESRGAN",
+    "p": "free",
+    "d": "Open-source AI upscaler",
+    "u": "Free unlimited upscaling",
+    "$": "Free"
+  },
+  {
+    "n": "GFPGAN",
+    "p": "free",
+    "d": "AI face restoration open-source",
+    "u": "Old photo face repair",
+    "$": "Free"
+  },
+  {
+    "n": "CodeFormer",
+    "p": "free",
+    "d": "Robust face restoration AI",
+    "u": "Damaged photo restoration",
+    "$": "Free"
+  },
+  {
+    "n": "Hotpot.ai",
+    "p": "freemium",
+    "d": "AI photo tools suite online",
+    "u": "Various photo micro-services",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Phot.AI",
+    "p": "freemium",
+    "d": "AI photo editor and generator",
+    "u": "AI photo manipulation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Evoto",
+    "p": "paid",
+    "d": "AI portrait retouching batch editor",
+    "u": "Wedding photo editing",
+    "$": "Credit packs"
+  },
+  {
+    "n": "Retouch4me",
+    "p": "paid",
+    "d": "AI retouch plugins for Photoshop",
+    "u": "Pro portrait retouching",
+    "$": "Per plugin"
+  },
+  {
+    "n": "Imagen AI",
+    "p": "paid",
+    "d": "AI learns your editing style",
+    "u": "Batch photo editing service",
+    "$": "Subscription"
+  },
+  {
+    "n": "Aftershoot",
+    "p": "paid",
+    "d": "AI photo culling and editing",
+    "u": "Photographer workflow speed",
+    "$": "$15+/mo"
+  },
+  {
+    "n": "ON1 Photo RAW",
+    "p": "paid",
+    "d": "AI masking, denoise, sky swap",
+    "u": "Alternative to Lightroom",
+    "$": "Subscription/buy"
+  },
+  {
+    "n": "DxO PhotoLab",
+    "p": "paid",
+    "d": "AI noise reduction and optics",
+    "u": "Pro RAW editing",
+    "$": "Paid"
+  },
+  {
+    "n": "Capture One AI",
+    "p": "paid",
+    "d": "Pro tethering and AI masking",
+    "u": "Studio photography editing",
+    "$": "Subscription"
+  },
+  {
+    "n": "Radiant Photo",
+    "p": "paid",
+    "d": "AI auto photo optimization",
+    "u": "One-click photo polish",
+    "$": "Paid"
+  },
+  {
+    "n": "PortraitPro",
+    "p": "paid",
+    "d": "AI portrait retouching software",
+    "u": "Portrait editing service",
+    "$": "~$80+"
+  },
+  {
+    "n": "FaceTune",
+    "p": "freemium",
+    "d": "Mobile portrait retouching",
+    "u": "Influencer photo editing",
+    "$": "Free / VIP"
+  },
+  {
+    "n": "Airbrush",
+    "p": "freemium",
+    "d": "Easy mobile photo retouch",
+    "u": "Selfie editing service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Lensa",
+    "p": "freemium",
+    "d": "AI avatar and portrait magic",
+    "u": "AI portrait packages",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Prisma",
+    "p": "freemium",
+    "d": "Artistic photo filter AI",
+    "u": "Art filter commissions",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Adobe Generative Fill",
+    "p": "paid",
+    "d": "AI inpaint/expand in Photoshop",
+    "u": "Advanced compositing gigs",
+    "$": "With Photoshop"
+  },
+  {
+    "n": "Runway Inpaint",
+    "p": "freemium",
+    "d": "Video/photo object removal AI",
+    "u": "Creative compositing",
+    "$": "Runway credits"
+  },
+  {
+    "n": "DALL-E Edit",
+    "p": "freemium",
+    "d": "AI edit regions of photos",
+    "u": "Creative photo edits",
+    "$": "ChatGPT plans"
+  },
+  {
+    "n": "Recraft Edit",
+    "p": "freemium",
+    "d": "Inpainting and recolor AI",
+    "u": "Brand asset editing",
+    "$": "Recraft plans"
+  },
+  {
+    "n": "Pixelcut",
+    "p": "freemium",
+    "d": "AI background and product photos",
+    "u": "Product listing photos",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Cutout.pro",
+    "p": "freemium",
+    "d": "BG remove, enhance, cartoonize",
+    "u": "Multi-tool photo service",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Slazzer",
+    "p": "freemium",
+    "d": "Background removal API",
+    "u": "Bulk marketplace photos",
+    "$": "Free / API paid"
+  },
+  {
+    "n": "Erase.bg",
+    "p": "freemium",
+    "d": "Free background remover",
+    "u": "Quick BG removal",
+    "$": "Free / paid HD"
+  },
+  {
+    "n": "Change.bg",
+    "p": "freemium",
+    "d": "Replace photo backgrounds AI",
+    "u": "Background replacement service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Profilepicture.ai",
+    "p": "paid",
+    "d": "AI professional headshots",
+    "u": "Headshot generation service",
+    "$": "Per package"
+  },
+  {
+    "n": "Aragon.ai",
+    "p": "paid",
+    "d": "AI professional headshot generator",
+    "u": "LinkedIn headshot packages",
+    "$": "~$29+"
+  },
+  {
+    "n": "HeadshotPro",
+    "p": "paid",
+    "d": "Corporate AI headshots",
+    "u": "Team headshot service",
+    "$": "~$29+"
+  },
+  {
+    "n": "Secta.ai",
+    "p": "paid",
+    "d": "AI headshots from selfies",
+    "u": "Professional photo service",
+    "$": "Per package"
+  },
+  {
+    "n": "BetterPic",
+    "p": "paid",
+    "d": "Studio-quality AI headshots",
+    "u": "Premium headshot gigs",
+    "$": "Per package"
+  },
+  {
+    "n": "ProPhotos.ai",
+    "p": "paid",
+    "d": "Realistic AI headshots",
+    "u": "Executive headshots",
+    "$": "Per package"
+  },
+  {
+    "n": "InstaHeadshots",
+    "p": "paid",
+    "d": "Quick AI headshot generation",
+    "u": "Social profile photos",
+    "$": "Per package"
+  },
+  {
+    "n": "Tryitonai",
+    "p": "paid",
+    "d": "AI headshot from phone photos",
+    "u": "Affordable headshots",
+    "$": "Per package"
+  },
+  {
+    "n": "Botika",
+    "p": "freemium",
+    "d": "AI fashion model for clothing",
+    "u": "Fashion e-commerce photos",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Zmo.ai",
+    "p": "freemium",
+    "d": "AI fashion model generator",
+    "u": "Clothing brand photography",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Vue.ai",
+    "p": "paid",
+    "d": "Enterprise retail image AI",
+    "u": "Large catalog editing",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Adobe Express Photo",
+    "p": "freemium",
+    "d": "Quick AI photo edits online",
+    "u": "Fast social photo edits",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Microsoft Designer",
+    "p": "free",
+    "d": "AI image edit and generation",
+    "u": "Free photo creatives",
+    "$": "Free"
+  },
+  {
+    "n": "Google Photos Magic Editor",
+    "p": "freemium",
+    "d": "Move objects, sky, erase",
+    "u": "Mobile photo magic edits",
+    "$": "Free / Google One"
+  },
+  {
+    "n": "Meitu",
+    "p": "free",
+    "d": "Popular Asian photo beauty AI",
+    "u": "Beauty photo editing",
+    "$": "Free / VIP"
+  },
+  {
+    "n": "BeautyPlus",
+    "p": "freemium",
+    "d": "Selfie beautification AI",
+    "u": "Portrait touch-up service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "VSCO",
+    "p": "freemium",
+    "d": "Photo filters and editing",
+    "u": "Aesthetic photo presets",
+    "$": "Free / membership"
+  },
+  {
+    "n": "TouchRetouch",
+    "p": "paid",
+    "d": "Remove objects from photos",
+    "u": "Clean photo service",
+    "$": "One-time app purchase"
+  },
+  {
+    "n": "Polarr",
+    "p": "freemium",
+    "d": "Advanced mobile photo editor",
+    "u": "Mobile preset editing",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Darktable",
+    "p": "free",
+    "d": "Open-source RAW photo editor",
+    "u": "Free pro photo pipeline",
+    "$": "Free"
+  },
+  {
+    "n": "GIMP",
+    "p": "free",
+    "d": "Free Photoshop alternative + plugins",
+    "u": "Zero-cost editing",
+    "$": "Free"
+  },
+  {
+    "n": "RawTherapee",
+    "p": "free",
+    "d": "Free RAW photo processor",
+    "u": "Photographer free stack",
+    "$": "Free"
+  },
+  {
+    "n": "Affinity Photo",
+    "p": "paid",
+    "d": "One-time purchase pro editor",
+    "u": "Pro editing without subscription",
+    "$": "One-time ~$70"
+  },
+  {
+    "n": "Pixelmator Pro",
+    "p": "paid",
+    "d": "Mac AI photo editor",
+    "u": "Mac photo editing",
+    "$": "One-time purchase"
+  },
+  {
+    "n": "PhotoScape X",
+    "p": "freemium",
+    "d": "All-in-one photo editor",
+    "u": "Batch photo editing",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Mylio Photos",
+    "p": "freemium",
+    "d": "AI photo organization",
+    "u": "Photo library management",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Excire Foto",
+    "p": "paid",
+    "d": "AI photo search and culling",
+    "u": "Photographer library service",
+    "$": "Paid"
+  },
+  {
+    "n": "Skylum Aperty",
+    "p": "paid",
+    "d": "AI portrait editor",
+    "u": "Portrait-focused editing",
+    "$": "Paid"
+  },
+  {
+    "n": "Movavi Picverse",
+    "p": "paid",
+    "d": "AI photo editor for beginners",
+    "u": "Simple edit service",
+    "$": "Paid"
+  },
+  {
+    "n": "Inpaint",
+    "p": "paid",
+    "d": "Remove objects from photos desktop",
+    "u": "Object removal freelance",
+    "$": "One-time purchase"
+  },
+  {
+    "n": "HitPaw Photo Enhancer",
+    "p": "paid",
+    "d": "AI upscale and denoise",
+    "u": "Photo quality improvement",
+    "$": "Paid"
+  },
+  {
+    "n": "DVDFab Photo Enhancer",
+    "p": "paid",
+    "d": "AI photo quality upscaler",
+    "u": "Old photo enhancement",
+    "$": "Paid"
+  },
+  {
+    "n": "Media.io",
+    "p": "freemium",
+    "d": "Online AI photo enhancer",
+    "u": "Quick online enhancement",
+    "$": "Free / paid"
+  },
+  {
+    "n": "PicWish",
+    "p": "freemium",
+    "d": "BG remove, enhance, retouch API",
+    "u": "API photo service business",
+    "$": "Free / paid"
+  },
+  {
+    "n": "BgEraser",
+    "p": "freemium",
+    "d": "AI background eraser online",
+    "u": "Simple BG removal",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Adobe Firefly Image",
+    "p": "freemium",
+    "d": "Generative AI image editing",
+    "u": "Commercial-safe edits",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Stable Diffusion Inpaint",
+    "p": "free",
+    "d": "Open-source inpainting",
+    "u": "Free advanced editing",
+    "$": "Free local"
+  },
+  {
+    "n": "DragGAN",
+    "p": "free",
+    "d": "Research AI photo manipulation",
+    "u": "Experimental edits",
+    "$": "Free"
+  },
+  {
+    "n": "Magnific AI",
+    "p": "paid",
+    "d": "AI upscale with hallucinated detail",
+    "u": "Premium upscaling service",
+    "$": "Subscription"
+  },
+  {
+    "n": "Krea.ai",
+    "p": "freemium",
+    "d": "Real-time AI image enhancement",
+    "u": "Creative photo generation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Playground AI",
+    "p": "freemium",
+    "d": "Free AI image creation/editing",
+    "u": "Creative photo assets",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "SeaArt",
+    "p": "freemium",
+    "d": "AI art and photo platform",
+    "u": "Creative commissions",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "Deep Art Effects",
+    "p": "freemium",
+    "d": "Turn photos into art AI",
+    "u": "Artistic photo products",
+    "$": "Free / paid"
+  },
+  {
+    "n": "GoArt",
+    "p": "freemium",
+    "d": "Photo to painting AI effects",
+    "u": "Print-on-demand art",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Fotor AI Avatar",
+    "p": "freemium",
+    "d": "AI avatar from photos",
+    "u": "Avatar creation service",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Lightroom Mobile AI",
+    "p": "freemium",
+    "d": "Mobile AI selective edits",
+    "u": "On-go photo editing",
+    "$": "Free / Premium"
+  },
+  {
+    "n": "Samsung Galaxy AI Photo",
+    "p": "free",
+    "d": "Generative edit on Galaxy phones",
+    "u": "Mobile edit demonstrations",
+    "$": "With device"
+  },
+  {
+    "n": "Apple Photos Clean Up",
+    "p": "free",
+    "d": "Object removal on iPhone/Mac",
+    "u": "Apple user photo edits",
+    "$": "With device"
+  },
+  {
+    "n": "ImagenAI",
+    "p": "paid",
+    "d": "Personal AI editing profile",
+    "u": "Wedding photographer batches",
+    "$": "Monthly"
+  },
+  {
+    "n": "FilterPixel",
+    "p": "paid",
+    "d": "AI photo culling for weddings",
+    "u": "Photo selection service",
+    "$": "Paid"
+  },
+  {
+    "n": "Narrative Select",
+    "p": "paid",
+    "d": "AI photo culling software",
+    "u": "Photographer efficiency",
+    "$": "Paid"
+  },
+  {
+    "n": "Perfectly Clear",
+    "p": "paid",
+    "d": "Automatic photo correction AI",
+    "u": "Batch auto-correction",
+    "$": "Paid"
+  },
+  {
+    "n": "Anthropics PortraitPro Body",
+    "p": "paid",
+    "d": "Full body portrait AI edit",
+    "u": "Body retouching service",
+    "$": "Paid"
+  },
+  {
+    "n": "ACDSee Photo Studio",
+    "p": "paid",
+    "d": "AI keywording and editing",
+    "u": "Photo library + edit",
+    "$": "Paid"
+  },
+  {
+    "n": "Mosaic Lightroom Presets AI",
+    "p": "paid",
+    "d": "AI-suggested editing presets",
+    "u": "Preset selling business",
+    "$": "Paid"
+  }
+]

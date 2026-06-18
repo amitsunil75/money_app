@@ -1,0 +1,751 @@
+[
+  {
+    "n": "Shopify POS",
+    "p": "paid",
+    "d": "AI inventory alerts, smart reorder, unified online+store",
+    "u": "Retail shop billing + e-com sync",
+    "$": "₹2k+/mo"
+  },
+  {
+    "n": "Square for Retail",
+    "p": "freemium",
+    "d": "POS, inventory, AI sales insights",
+    "u": "Small shop checkout + analytics",
+    "$": "Free / 2.6% fee"
+  },
+  {
+    "n": "Vyapar",
+    "p": "freemium",
+    "d": "Indian billing, GST, stock, barcode billing",
+    "u": "Kirana/retail billing app",
+    "$": "Free / ₹699/yr"
+  },
+  {
+    "n": "Khatabook",
+    "p": "freemium",
+    "d": "Digital ledger, credit tracking, reminders",
+    "u": "Shop customer credit management",
+    "$": "Free / paid features"
+  },
+  {
+    "n": "Marg ERP",
+    "p": "paid",
+    "d": "Retail ERP, purchase, GST, multi-store",
+    "u": "Hardware/retail inventory control",
+    "$": "Paid license"
+  },
+  {
+    "n": "Gofrugal",
+    "p": "paid",
+    "d": "Retail POS, expiry tracking, purchase AI",
+    "u": "Grocery/retail chain ops",
+    "$": "Subscription"
+  },
+  {
+    "n": "Zoho Inventory",
+    "p": "freemium",
+    "d": "Stock, purchase orders, reorder points",
+    "u": "Retail purchase automation",
+    "$": "Free / paid plans"
+  },
+  {
+    "n": "inFlow Inventory",
+    "p": "freemium",
+    "d": "Barcode, purchase, low-stock alerts",
+    "u": "Hardware shop stock tracking",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Sortly",
+    "p": "freemium",
+    "d": "Visual inventory with QR labels",
+    "u": "Hardware/tools shop organization",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Lightspeed Retail",
+    "p": "paid",
+    "d": "POS + AI reporting for multi-location",
+    "u": "Retail chain management",
+    "$": "Monthly plans"
+  },
+  {
+    "n": "Canva for Retail",
+    "p": "freemium",
+    "d": "Sale posters, shelf tags, social promos",
+    "u": "Shop festival offer creatives",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "ChatGPT",
+    "p": "freemium",
+    "d": "Product descriptions, WhatsApp replies, offers",
+    "u": "Write shop promos in local language",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Google Merchant Center",
+    "p": "free",
+    "d": "List products on Google Shopping",
+    "u": "Local retail online discovery",
+    "$": "Free"
+  },
+  {
+    "n": "Meta Business Suite",
+    "p": "free",
+    "d": "Schedule posts, ads, WhatsApp catalog",
+    "u": "Retail shop Instagram/Facebook sales",
+    "$": "Free"
+  },
+  {
+    "n": "WhatsApp Business API",
+    "p": "freemium",
+    "d": "Catalog, broadcast, order replies AI",
+    "u": "Shop orders via WhatsApp",
+    "$": "Free app / API paid"
+  },
+  {
+    "n": "Photoroom",
+    "p": "freemium",
+    "d": "Product photo background remove",
+    "u": "Catalog photos for retail",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Claude",
+    "p": "freemium",
+    "d": "Supplier emails, price lists, SOP docs",
+    "u": "Retail admin automation",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Jasper",
+    "p": "paid",
+    "d": "Marketing copy for retail campaigns",
+    "u": "Seasonal sale ad copy",
+    "$": "Paid plans"
+  },
+  {
+    "n": "Buffer",
+    "p": "freemium",
+    "d": "Schedule retail social posts",
+    "u": "Daily shop offers on social",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Hootsuite",
+    "p": "freemium",
+    "d": "Multi-platform retail social",
+    "u": "Manage shop social presence",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Google Analytics 4",
+    "p": "free",
+    "d": "Track online store traffic",
+    "u": "Retail website performance",
+    "$": "Free"
+  },
+  {
+    "n": "Hotjar",
+    "p": "freemium",
+    "d": "Heatmaps for shop website",
+    "u": "Improve retail e-com UX",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Tally Prime",
+    "p": "paid",
+    "d": "Accounting, GST, inventory India",
+    "u": "Retail shop books + stock",
+    "$": "License"
+  },
+  {
+    "n": "Busy Accounting",
+    "p": "paid",
+    "d": "Indian SME billing and inventory",
+    "u": "Retail GST billing",
+    "$": "License"
+  },
+  {
+    "n": "QuickBooks Commerce",
+    "p": "paid",
+    "d": "Inventory + B2B wholesale orders",
+    "u": "Retail wholesale side business",
+    "$": "Monthly"
+  },
+  {
+    "n": "TradeGecko (QuickBooks)",
+    "p": "paid",
+    "d": "Multi-channel inventory sync",
+    "u": "Sell retail on Amazon+shop",
+    "$": "Paid"
+  },
+  {
+    "n": "Cin7",
+    "p": "paid",
+    "d": "Inventory orchestration retail",
+    "u": "Multi-store stock sync",
+    "$": "Enterprise"
+  },
+  {
+    "n": "SkuVault",
+    "p": "paid",
+    "d": "Warehouse + retail inventory AI",
+    "u": "Large retail backroom control",
+    "$": "Paid"
+  },
+  {
+    "n": "Fishbowl Inventory",
+    "p": "paid",
+    "d": "Manufacturing + retail stock",
+    "u": "Hardware shop parts tracking",
+    "$": "Paid"
+  },
+  {
+    "n": "Odoo POS",
+    "p": "freemium",
+    "d": "Open ERP with retail POS module",
+    "u": "All-in-one shop system",
+    "$": "Free OSS / paid cloud"
+  },
+  {
+    "n": "Loyverse POS",
+    "p": "free",
+    "d": "Free POS with inventory",
+    "u": "Small retail zero software cost",
+    "$": "Free / add-ons"
+  },
+  {
+    "n": "Poster POS",
+    "p": "freemium",
+    "d": "Cafe/retail POS cloud",
+    "u": "Quick retail billing",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "Ginesys Retail",
+    "p": "paid",
+    "d": "Indian fashion/retail ERP",
+    "u": "Apparel retail chains",
+    "$": "Enterprise"
+  },
+  {
+    "n": "RetailGraph",
+    "p": "paid",
+    "d": "Pharmacy-adjacent retail billing India",
+    "u": "General retail billing",
+    "$": "License"
+  },
+  {
+    "n": "Reachware",
+    "p": "paid",
+    "d": "Retail analytics and footfall",
+    "u": "Optimize shop layout promos",
+    "$": "Paid"
+  },
+  {
+    "n": "FootfallCam",
+    "p": "paid",
+    "d": "AI people counting for stores",
+    "u": "Measure retail promo ROI",
+    "$": "Hardware+software"
+  },
+  {
+    "n": "Trax Retail",
+    "p": "paid",
+    "d": "Shelf image recognition AI",
+    "u": "FMCG retail audit service",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Pencil AI Ads",
+    "p": "freemium",
+    "d": "Generate retail ad creatives",
+    "u": "Facebook ads for local shop",
+    "$": "Free trial / paid"
+  },
+  {
+    "n": "AdCreative.ai",
+    "p": "freemium",
+    "d": "AI ad banners for products",
+    "u": "Retail festival ad variants",
+    "$": "Free credits / paid"
+  },
+  {
+    "n": "ManyChat",
+    "p": "freemium",
+    "d": "WhatsApp/IG shop automations",
+    "u": "Retail order bot flows",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Interakt",
+    "p": "freemium",
+    "d": "WhatsApp commerce India",
+    "u": "Retail catalog on WhatsApp",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Gallabox",
+    "p": "freemium",
+    "d": "WhatsApp CRM for retail",
+    "u": "Repeat customer messaging",
+    "$": "Paid plans"
+  },
+  {
+    "n": "Zoho CRM",
+    "p": "freemium",
+    "d": "Customer follow-up for retail B2B",
+    "u": "Wholesale retail client tracking",
+    "$": "Free / paid"
+  },
+  {
+    "n": "HubSpot CRM",
+    "p": "free",
+    "d": "Free CRM for shop leads",
+    "u": "Corporate gift order clients",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Notion AI",
+    "p": "freemium",
+    "d": "SOPs, staff rosters, checklists",
+    "u": "Retail shop operations docs",
+    "$": "Free / Plus"
+  },
+  {
+    "n": "Google Sheets + Gemini",
+    "p": "free",
+    "d": "AI formulas for stock sheets",
+    "u": "Free inventory tracking",
+    "$": "Free"
+  },
+  {
+    "n": "Microsoft Copilot Excel",
+    "p": "freemium",
+    "d": "Purchase sheet automation",
+    "u": "Retail reorder calculations",
+    "$": "M365"
+  },
+  {
+    "n": "Barcode Generator AI",
+    "p": "free",
+    "d": "Bulk barcode labels for SKUs",
+    "u": "Retail product labeling",
+    "$": "Free tools"
+  },
+  {
+    "n": "Label LIVE",
+    "p": "freemium",
+    "d": "AI product label design",
+    "u": "Private label retail products",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Prediko",
+    "p": "paid",
+    "d": "AI inventory forecasting Shopify",
+    "u": "Retail demand prediction",
+    "$": "Paid"
+  },
+  {
+    "n": "Inventory Planner",
+    "p": "paid",
+    "d": "Reorder recommendations",
+    "u": "Reduce retail dead stock",
+    "$": "Paid"
+  },
+  {
+    "n": "Brightpearl",
+    "p": "paid",
+    "d": "Retail ops platform AI insights",
+    "u": "Omnichannel retail",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Vend by Lightspeed",
+    "p": "paid",
+    "d": "Cloud retail POS analytics",
+    "u": "Boutique retail management",
+    "$": "Monthly"
+  },
+  {
+    "n": "Shopify Sidekick",
+    "p": "freemium",
+    "d": "AI assistant for store tasks",
+    "u": "Retail online store help",
+    "$": "Shopify plans"
+  },
+  {
+    "n": "WooCommerce AI plugins",
+    "p": "freemium",
+    "d": "Product AI for WordPress shops",
+    "u": "Local retail website",
+    "$": "Free / paid plugins"
+  },
+  {
+    "n": "Rokt",
+    "p": "paid",
+    "d": "Post-purchase upsell AI",
+    "u": "Increase retail basket size online",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Dynamic Yield",
+    "p": "paid",
+    "d": "Personalized retail offers",
+    "u": "Premium retail e-com",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Bloomreach",
+    "p": "paid",
+    "d": "Retail search and merchandising AI",
+    "u": "Large catalog retail sites",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Constructor.io",
+    "p": "paid",
+    "d": "AI product search for retail",
+    "u": "Hardware shop website search",
+    "$": "Paid"
+  },
+  {
+    "n": "Vue.ai",
+    "p": "paid",
+    "d": "Visual AI for retail tagging",
+    "u": "Auto-tag product catalog",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Stitch Fix AI (model)",
+    "p": "paid",
+    "d": "Personalization inspiration",
+    "u": "Learn apparel retail AI",
+    "$": "N/A reference"
+  },
+  {
+    "n": "Amazon Seller Central AI",
+    "p": "free",
+    "d": "Listing optimization tools",
+    "u": "Retail also selling on Amazon",
+    "$": "Free with seller account"
+  },
+  {
+    "n": "Flipkart Seller Hub",
+    "p": "free",
+    "d": "Indian marketplace listing tools",
+    "u": "Retail expand to Flipkart",
+    "$": "Free"
+  },
+  {
+    "n": "Meesho Supplier",
+    "p": "free",
+    "d": "Social commerce for retailers",
+    "u": "Retail wholesale to resellers",
+    "$": "Free"
+  },
+  {
+    "n": "IndiaMART Lead Manager",
+    "p": "freemium",
+    "d": "B2B leads for retail suppliers",
+    "u": "Hardware shop B2B sales",
+    "$": "Free / paid leads"
+  },
+  {
+    "n": "JustDial Business",
+    "p": "paid",
+    "d": "Local listing and leads India",
+    "u": "Retail shop local discovery",
+    "$": "Paid listings"
+  },
+  {
+    "n": "Sulekha Business",
+    "p": "freemium",
+    "d": "Local business visibility India",
+    "u": "Shop local SEO presence",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Google Business Profile AI",
+    "p": "free",
+    "d": "Gemini post ideas for local biz",
+    "u": "Retail shop Google Maps promos",
+    "$": "Free"
+  },
+  {
+    "n": "Semrush Local",
+    "p": "paid",
+    "d": "Local SEO for retail stores",
+    "u": "Rank 'hardware shop near me'",
+    "$": "Paid"
+  },
+  {
+    "n": "BrightLocal",
+    "p": "paid",
+    "d": "Local SEO audit and tracking",
+    "u": "Multi-branch retail SEO",
+    "$": "Paid"
+  },
+  {
+    "n": "Podium",
+    "p": "paid",
+    "d": "Review requests via SMS AI",
+    "u": "Get retail Google reviews",
+    "$": "Paid"
+  },
+  {
+    "n": "Birdeye",
+    "p": "paid",
+    "d": "Reputation management local",
+    "u": "Retail review automation",
+    "$": "Paid"
+  },
+  {
+    "n": "Reputation.com",
+    "p": "paid",
+    "d": "Multi-location review AI replies",
+    "u": "Retail chain reputation",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Yelp for Business",
+    "p": "freemium",
+    "d": "Local retail discovery US/global",
+    "u": "Retail tourist area shops",
+    "$": "Free / ads"
+  },
+  {
+    "n": "Foursquare for Business",
+    "p": "freemium",
+    "d": "Location marketing",
+    "u": "Drive footfall to retail",
+    "$": "Free / paid"
+  },
+  {
+    "n": "CapCut",
+    "p": "free",
+    "d": "Shop tour Reels, offer videos",
+    "u": "Retail social video promos",
+    "$": "Free"
+  },
+  {
+    "n": "Canva Video",
+    "p": "freemium",
+    "d": "Sale announcement videos",
+    "u": "Retail festival video ads",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "ElevenLabs",
+    "p": "freemium",
+    "d": "Voiceover for shop ads regional",
+    "u": "Retail radio-style social ads",
+    "$": "Free chars / paid"
+  },
+  {
+    "n": "Pictory",
+    "p": "freemium",
+    "d": "Text to product promo video",
+    "u": "Retail offer videos fast",
+    "$": "Trial / paid"
+  },
+  {
+    "n": "Zapier",
+    "p": "freemium",
+    "d": "Connect POS to Sheets/CRM",
+    "u": "Retail workflow automation",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Make.com",
+    "p": "freemium",
+    "d": "Visual automation for shops",
+    "u": "Auto low-stock WhatsApp alerts",
+    "$": "Free / paid"
+  },
+  {
+    "n": "n8n",
+    "p": "free",
+    "d": "Self-host retail automations",
+    "u": "Custom shop integrations",
+    "$": "Free self-host"
+  },
+  {
+    "n": "Power BI",
+    "p": "freemium",
+    "d": "Retail sales dashboards",
+    "u": "Visualize shop daily sales",
+    "$": "Free / Pro"
+  },
+  {
+    "n": "Tableau",
+    "p": "paid",
+    "d": "Advanced retail analytics",
+    "u": "Multi-store retail BI consulting",
+    "$": "Paid"
+  },
+  {
+    "n": "Looker Studio",
+    "p": "free",
+    "d": "Free retail report dashboards",
+    "u": "Shop owner sales reports",
+    "$": "Free"
+  },
+  {
+    "n": "Dukaan",
+    "p": "freemium",
+    "d": "Indian instant online store",
+    "u": "Retail shop go online in minutes",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Bikayi",
+    "p": "freemium",
+    "d": "WhatsApp-first shop India",
+    "u": "Small retail digital catalog",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Dotpe",
+    "p": "freemium",
+    "d": "QR ordering and billing India",
+    "u": "Retail contactless billing",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Pine Labs",
+    "p": "paid",
+    "d": "POS machines + software India",
+    "u": "Card payments for retail",
+    "$": "Device + MDR"
+  },
+  {
+    "n": "Paytm for Business",
+    "p": "freemium",
+    "d": "QR, soundbox, settlement",
+    "u": "Retail UPI payments",
+    "$": "Free QR / fees"
+  },
+  {
+    "n": "PhonePe Business",
+    "p": "free",
+    "d": "UPI QR and business dashboard",
+    "u": "Shop digital payments",
+    "$": "Free"
+  },
+  {
+    "n": "Razorpay POS",
+    "p": "paid",
+    "d": "Payments + invoicing India",
+    "u": "Retail payment collection",
+    "$": "MDR fees"
+  },
+  {
+    "n": "Instamojo",
+    "p": "freemium",
+    "d": "Online store + payment links",
+    "u": "Retail sell online without website",
+    "$": "Free / fees"
+  },
+  {
+    "n": "Shiprocket",
+    "p": "freemium",
+    "d": "Shipping for retail e-com India",
+    "u": "Deliver retail online orders",
+    "$": "Free / per shipment"
+  },
+  {
+    "n": "Delhivery",
+    "p": "paid",
+    "d": "Logistics for retail shipments",
+    "u": "Retail parcel dispatch",
+    "$": "Per shipment"
+  },
+  {
+    "n": "ShipStation",
+    "p": "paid",
+    "d": "Multi-carrier shipping labels",
+    "u": "Retail e-com fulfillment",
+    "$": "Monthly"
+  },
+  {
+    "n": "AfterShip",
+    "p": "freemium",
+    "d": "Order tracking for customers",
+    "u": "Retail delivery transparency",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Returnly",
+    "p": "paid",
+    "d": "Returns management retail",
+    "u": "Reduce retail return friction",
+    "$": "Paid"
+  },
+  {
+    "n": "Loop Returns",
+    "p": "paid",
+    "d": "AI returns portal e-commerce",
+    "u": "Retail online returns UX",
+    "$": "Paid"
+  },
+  {
+    "n": "Gorgias",
+    "p": "paid",
+    "d": "AI helpdesk for shop support",
+    "u": "Retail customer service inbox",
+    "$": "Paid"
+  },
+  {
+    "n": "Zendesk AI",
+    "p": "paid",
+    "d": "Support tickets for retail",
+    "u": "Shop customer query handling",
+    "$": "Paid"
+  },
+  {
+    "n": "Freshdesk",
+    "p": "freemium",
+    "d": "Free tier helpdesk",
+    "u": "Small retail support",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Tidio",
+    "p": "freemium",
+    "d": "Website chatbot for shops",
+    "u": "Retail website live chat AI",
+    "$": "Free / paid"
+  },
+  {
+    "n": "Drift",
+    "p": "paid",
+    "d": "Conversational sales chat",
+    "u": "B2B retail lead capture",
+    "$": "Paid"
+  },
+  {
+    "n": "LivePerson",
+    "p": "paid",
+    "d": "Enterprise retail chat AI",
+    "u": "Large retail customer chat",
+    "$": "Enterprise"
+  },
+  {
+    "n": "Algolia",
+    "p": "freemium",
+    "d": "Search API for product catalogs",
+    "u": "Fast retail site search",
+    "$": "Free tier / paid"
+  },
+  {
+    "n": "Search.io",
+    "p": "paid",
+    "d": "AI retail site search",
+    "u": "Improve shop findability",
+    "$": "Paid"
+  }
+]
